@@ -1,0 +1,302 @@
+[
+  {
+    "html_file": "source01.html",
+    "text_file": "source01.txt",
+    "documents": 10,
+    "characters": 526055,
+    "html_bytes": 567151,
+    "text_bytes": 565419,
+    "first_title": "226_7810捷創 永豐",
+    "last_title": "830_高盛专家会：人形机器人2027年出货有望翻倍至20万台，触觉数据将是最稀缺资源"
+  },
+  {
+    "html_file": "source02.html",
+    "text_file": "source02.txt",
+    "documents": 24,
+    "characters": 526069,
+    "html_bytes": 715232,
+    "text_bytes": 708501,
+    "first_title": "050_2026年11月23日匯率利率資訊",
+    "last_title": "787_聯邦銀行卓越金融洞察(週)_20261123"
+  },
+  {
+    "html_file": "source03.html",
+    "text_file": "source03.txt",
+    "documents": 26,
+    "characters": 526042,
+    "html_bytes": 660460,
+    "text_bytes": 655200,
+    "first_title": "013_1802台玻 中信託",
+    "last_title": "804_谷歌推出Gemini AI智能体，正面迎战Meta与OpenAI"
+  },
+  {
+    "html_file": "source04.html",
+    "text_file": "source04.txt",
+    "documents": 24,
+    "characters": 526081,
+    "html_bytes": 677699,
+    "text_bytes": 672777,
+    "first_title": "035_20261116【投研報告】市場快訊_輝達產品時程恐因領導層變動遞延，台股供應鏈重挫",
+    "last_title": "793_英国とＥＵの関係改善が新たな段階へ ～貿易障壁の削減で合意、ＥＵ再加盟も将来の選択肢に～"
+  },
+  {
+    "html_file": "source05.html",
+    "text_file": "source05.txt",
+    "documents": 26,
+    "characters": 526487,
+    "html_bytes": 731923,
+    "text_bytes": 727536,
+    "first_title": "016_2026-11-24_［みずほ経済インサイト］総選挙で揺れるスペイン政治_a2d7896e",
+    "last_title": "832_ＡＩバブル測定器としての台湾輸出受注（26 年10 月）"
+  },
+  {
+    "html_file": "source06.html",
+    "text_file": "source06.txt",
+    "documents": 26,
+    "characters": 526528,
+    "html_bytes": 677693,
+    "text_bytes": 673160,
+    "first_title": "099_2027年の日本経済展望 ～複合危機下の構造転換と着実な「実質賃金プラス定着」が試される正念場～",
+    "last_title": "759_米ＦＯＭＣ（26年12月）－市場予想通り、政策金利を引き上げ。27年の政策金利見通しを大幅に上方修正"
+  },
+  {
+    "html_file": "source07.html",
+    "text_file": "source07.txt",
+    "documents": 26,
+    "characters": 526432,
+    "html_bytes": 738011,
+    "text_bytes": 732494,
+    "first_title": "001_10月FD-ID指数 ～川上のコスト上昇圧力が根強く、川下の価格上昇率も再加速～",
+    "last_title": "823_震荡市中的“避风港”！高盛：中资银行股明年将继续跑赢大盘，预期总回报率上看8%"
+  },
+  {
+    "html_file": "source08.html",
+    "text_file": "source08.txt",
+    "documents": 25,
+    "characters": 526076,
+    "html_bytes": 752761,
+    "text_bytes": 745833,
+    "first_title": "023_2026-12-01_［みずほ経済マンスリー］みずほ経済マンスリー（2026年11月）_f4824f39",
+    "last_title": "816_量で縮まり、価格で膨らむ製造業－値上げで利潤確保も、生産性が低下。実質賃金の上昇に懸念"
+  },
+  {
+    "html_file": "source09.html",
+    "text_file": "source09.txt",
+    "documents": 27,
+    "characters": 526053,
+    "html_bytes": 751482,
+    "text_bytes": 746732,
+    "first_title": "045_2026年10月投資月報",
+    "last_title": "819_長短金利差縮小と11 月米ＣＰＩ"
+  },
+  {
+    "html_file": "source10.html",
+    "text_file": "source10.txt",
+    "documents": 27,
+    "characters": 526076,
+    "html_bytes": 719222,
+    "text_bytes": 713970,
+    "first_title": "043_20261211【投研報告】市場快訊_AI融資疑慮疊加升息壓力，美股下挫",
+    "last_title": "818_铝市遭遇1980年代以来最强逼空！LME第三次出手干预"
+  },
+  {
+    "html_file": "source11.html",
+    "text_file": "source11.txt",
+    "documents": 30,
+    "characters": 526078,
+    "html_bytes": 708385,
+    "text_bytes": 702977,
+    "first_title": "006_115年11月賦稅收入初步統計 (2026-12-11)",
+    "last_title": "791_英伟达“只租不卖”转型的启示"
+  },
+  {
+    "html_file": "source12.html",
+    "text_file": "source12.txt",
+    "documents": 28,
+    "characters": 526719,
+    "html_bytes": 714829,
+    "text_bytes": 707087,
+    "first_title": "010_11月美国CPI数据点评：美国核心通胀压力仍偏高",
+    "last_title": "833_ＣＯＰ３１が浮き彫りにした気候変動対策を巡る国際協調の限界 ～包括合意の不成立を経て、日本に求められる役割を考える～"
+  },
+  {
+    "html_file": "source13.html",
+    "text_file": "source13.txt",
+    "documents": 31,
+    "characters": 526054,
+    "html_bytes": 723255,
+    "text_bytes": 717361,
+    "first_title": "004_115年10月賦稅收入初步統計 (2026-11-11)",
+    "last_title": "808_賃金の基調はなお良好、実質賃金もプラス継続（26年10月毎月勤労統計） ～物価上昇が懸念材料。27年初の実質賃金のマイナス転化リスクに警戒～"
+  },
+  {
+    "html_file": "source14.html",
+    "text_file": "source14.txt",
+    "documents": 29,
+    "characters": 526149,
+    "html_bytes": 712271,
+    "text_bytes": 704503,
+    "first_title": "041_20261205【投研報告】市場快訊_AI變現疑慮疊加經濟風險，美股承壓",
+    "last_title": "825_韓国、ＡＩ・半導体ブームが促す中銀の追加利上げ再開 ～景気拡大の陰でインフレと不動産高騰への懸念がくすぶる、中銀はタカ派姿勢を維持へ～"
+  },
+  {
+    "html_file": "source15.html",
+    "text_file": "source15.txt",
+    "documents": 29,
+    "characters": 526085,
+    "html_bytes": 741084,
+    "text_bytes": 733802,
+    "first_title": "018_2026-11-26_［みずほ経済インサイト］2026年冬季ボーナス予測_e1b608b5",
+    "last_title": "820_防御股究竟是避风港还是泡沫？高盛交易台策略部门左右互搏"
+  },
+  {
+    "html_file": "source16.html",
+    "text_file": "source16.txt",
+    "documents": 29,
+    "characters": 526872,
+    "html_bytes": 739678,
+    "text_bytes": 734234,
+    "first_title": "026_2026-12-04_［日銀短観予測］製造業の景況感は改善、非製造業は小幅悪化を予想_ac12cbac",
+    "last_title": "826_韓国の若者はなぜ株式投資に乗り出すのか－遠のくマイホーム、雇用の不安、レバレッジ取引の落とし穴－"
+  },
+  {
+    "html_file": "source17.html",
+    "text_file": "source17.txt",
+    "documents": 30,
+    "characters": 526069,
+    "html_bytes": 661058,
+    "text_bytes": 655450,
+    "first_title": "146_261207_ms_1h-dec-panel-px",
+    "last_title": "824_韓国、AI･半導体需要を追い風に累計輸出額は初の１兆ドル突破（Asia Weekly） ～アジア新興国では生活必需品の物価下落でインフレ率_b9683e1c"
+  },
+  {
+    "html_file": "source18.html",
+    "text_file": "source18.txt",
+    "documents": 31,
+    "characters": 526069,
+    "html_bytes": 721384,
+    "text_bytes": 716541,
+    "first_title": "012_1477聚陽 統一",
+    "last_title": "801_证券时报：资本市场何以事关经济发展大局？"
+  },
+  {
+    "html_file": "source19.html",
+    "text_file": "source19.txt",
+    "documents": 29,
+    "characters": 526085,
+    "html_bytes": 735209,
+    "text_bytes": 730300,
+    "first_title": "017_2026-11-24_［みずほ経済ウィークリー］みずほ経済ウィークリー 11月24日_41078dcc",
+    "last_title": "802_证监会：坚持稳字当头，加力发挥“国家队”稳市作用，支持新型消费、现代服务业以及传统产业等领域优质企业融资发展"
+  },
+  {
+    "html_file": "source20.html",
+    "text_file": "source20.txt",
+    "documents": 30,
+    "characters": 526044,
+    "html_bytes": 720689,
+    "text_bytes": 715704,
+    "first_title": "073_2026年12月份中央经济工作会议点评：突出扩大内需，适配科技变革",
+    "last_title": "798_談股論金：壓軸大戲登場，Anthropic點燃新一輪AI投資熱潮"
+  },
+  {
+    "html_file": "source21.html",
+    "text_file": "source21.txt",
+    "documents": 29,
+    "characters": 526816,
+    "html_bytes": 693440,
+    "text_bytes": 687974,
+    "first_title": "005_115年11月海關進出口貿易初步統計 (2026-12-09)",
+    "last_title": "797_談股論金：AI資本支出成長趨緩，記憶體供需反轉風險升溫_"
+  },
+  {
+    "html_file": "source22.html",
+    "text_file": "source22.txt",
+    "documents": 29,
+    "characters": 526056,
+    "html_bytes": 827964,
+    "text_bytes": 822460,
+    "first_title": "008_115年9月17日央行理監事會後記者會參考資料",
+    "last_title": "800_談股論金：駭客攻擊連環爆，資安成投資新寵"
+  },
+  {
+    "html_file": "source23.html",
+    "text_file": "source23.txt",
+    "documents": 29,
+    "characters": 526055,
+    "html_bytes": 697827,
+    "text_bytes": 692225,
+    "first_title": "003_115年10月海關進出口貿易初步統計 (2026-11-09)",
+    "last_title": "811_贾跃亭放弃造车、转战机器人！法拉第未来宣布业务大转向，12年已烧掉40亿美元"
+  },
+  {
+    "html_file": "source24.html",
+    "text_file": "source24.txt",
+    "documents": 31,
+    "characters": 526089,
+    "html_bytes": 874970,
+    "text_bytes": 869605,
+    "first_title": "007_115年6月18日央行理監事會後記者會參考資料",
+    "last_title": "831_黄仁勋的矿工们，开始借不到钱了"
+  },
+  {
+    "html_file": "source25.html",
+    "text_file": "source25.txt",
+    "documents": 31,
+    "characters": 526070,
+    "html_bytes": 700804,
+    "text_bytes": 694503,
+    "first_title": "021_2026-12-01_［みずほ経済インサイト］再び動き出したトランプ関税_eae56b84",
+    "last_title": "774_美国中期选举后AI算力基建重构与铜需求传导"
+  },
+  {
+    "html_file": "source26.html",
+    "text_file": "source26.txt",
+    "documents": 30,
+    "characters": 526061,
+    "html_bytes": 763119,
+    "text_bytes": 757458,
+    "first_title": "027_2026-12-08_［QE解説］年率▲0.8％と1次速報から下方修正（7～9月期2次QE）_715d2247",
+    "last_title": "834_ＥＣＢ新体制に多彩な実力派 ～物価安定と金融安定の両立が課題～"
+  },
+  {
+    "html_file": "source27.html",
+    "text_file": "source27.txt",
+    "documents": 30,
+    "characters": 526054,
+    "html_bytes": 693146,
+    "text_bytes": 687433,
+    "first_title": "002_10月企業向けサービス価格指数 ～前年比＋4.2％、国際運輸以外でも伸びが拡大～",
+    "last_title": "806_豪ドル安を促してきたRBAの利下げ観測は「行き過ぎ」か ～根強いインフレ圧力が豪ドル相場を下支えするも、米ドル高圧力が上値を抑える展開へ～"
+  },
+  {
+    "html_file": "source28.html",
+    "text_file": "source28.txt",
+    "documents": 30,
+    "characters": 526087,
+    "html_bytes": 719419,
+    "text_bytes": 712567,
+    "first_title": "024_2026-12-04_［みずほ経済EXPRESS］AIブームの恩恵を享受する台湾と韓国_2986ba22",
+    "last_title": "829_韩股从高点暴跌44%，李在明喊话：现在是最便宜的买点"
+  },
+  {
+    "html_file": "source29.html",
+    "text_file": "source29.txt",
+    "documents": 29,
+    "characters": 526881,
+    "html_bytes": 700572,
+    "text_bytes": 694942,
+    "first_title": "009_11月企業物価指数 ～前年比＋7.7％、エネルギー関連を中心に伸びが加速～",
+    "last_title": "817_金融市場で進むインド資産見直しの動き、景気も堅調だが死角はないか ～原油高の一服や投資資金の回帰が追い風も、インフレの高_8c11fe10"
+  },
+  {
+    "html_file": "source30.html",
+    "text_file": "source30.txt",
+    "documents": 29,
+    "characters": 526071,
+    "html_bytes": 800115,
+    "text_bytes": 795697,
+    "first_title": "037_20261121【投研報告】市場快訊_輝達會計調查疑慮升溫，全球股市承壓、避險需求攀升",
+    "last_title": "778_美联储12月会议解读：美联储延续加息，点阵图指向明年再加息两次"
+  }
+]
