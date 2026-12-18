@@ -1,4 +1,4 @@
-name: 單獨合併 PDF 與 NotebookLM HTML
+name: 單獨產生 NotebookLM HTML
 
 on:
   workflow_dispatch:
@@ -27,28 +27,24 @@ jobs:
           python -m pip install --upgrade pip
           pip install pypdf
 
-      - name: 執行合併程式
-        run: python merge_pdfs.py
-
       - name: 產生 NotebookLM HTML sources
         run: python build_merged_plain_text_html.py
 
       - name: 檢查產出 PDF 大小
         run: python check_generated_pdf_sizes.py
 
-      - name: 將合併與 HTML 檔案推回倉庫
+      - name: 將 HTML 檔案推回倉庫
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git rm -r --cached --quiet --ignore-unmatch merged_pdfs/
           git add merged_plain_text_html/
-          git add build_merged_plain_text_html.py boilerplate_filter.py merge_pdfs.py check_generated_pdf_sizes.py
+          git add build_merged_plain_text_html.py boilerplate_filter.py check_generated_pdf_sizes.py
 
           if git diff --cached --quiet; then
             echo "No changes to commit"
             exit 0
           fi
 
-          git commit -m "Manual trigger: Auto-merge PDFs and NotebookLM HTML"
+          git commit -m "Manual trigger: Rebuild NotebookLM HTML"
           git pull --rebase --autostash origin main
           git push

@@ -47,23 +47,3 @@ jobs:
           assert ing, "ING Think: no recent articles"
           print(f"Verified ING Think: {len(ing)} articles")
           PY
-      - name: Verify malformed source PDF can be merged
-        run: |
-          python - <<'PY'
-          from pathlib import Path
-          from urllib.parse import quote
-          import requests
-          from pypdf import PdfReader
-          from merge_pdfs import write_merged_pdf
-
-          title = "8月工业企业利润数据点评：利润分化格局持续，成本压力上行.pdf"
-          url = "https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/" + quote(title)
-          response = requests.get(url, timeout=45)
-          response.raise_for_status()
-          source = Path("/tmp/wanlian-source.pdf")
-          source.write_bytes(response.content)
-          output = Path("/tmp/wanlian-merged.pdf")
-          write_merged_pdf([str(source)], str(output))
-          assert len(PdfReader(output).pages) == len(PdfReader(source).pages) == 7
-          print("Verified Wanlian PDF merge: 7 pages")
-          PY

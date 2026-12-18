@@ -51,9 +51,6 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.AITEST }}
           TINYFISH_API_KEY: ${{ secrets.TINYFISH_API_KEY }}
 
-      - name: Merge PDFs by Source
-        run: python merge_pdfs.py
-
       - name: Build NotebookLM HTML sources
         run: python build_merged_plain_text_html.py
 
@@ -65,11 +62,8 @@ jobs:
           git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
 
-          # merged_pdfs/ is no longer committed (each run re-merged ~0.9 GB of PDFs and bloated history);
-          # it is uploaded as an Actions artifact instead.
-          git rm -r --cached --quiet --ignore-unmatch merged_pdfs/
           git add .gitignore data/ index.html "all report pdf/" merged_plain_text_html/
-          git add build_merged_plain_text_html.py boilerplate_filter.py merge_pdfs.py check_generated_pdf_sizes.py
+          git add build_merged_plain_text_html.py boilerplate_filter.py check_generated_pdf_sizes.py
 
           if git diff --cached --quiet; then
             echo "No changes to commit"
@@ -103,15 +97,6 @@ jobs:
               f"(latest: {latest}; retained reports may be used during source outages)."
           )
           PY
-
-      - name: Upload merged PDFs
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: merged-pdfs-${{ github.run_id }}
-          path: merged_pdfs/
-          if-no-files-found: warn
-          retention-days: 7
 
       - name: Upload report list CSV
         if: always()
