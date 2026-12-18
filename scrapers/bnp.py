@@ -1,172 +1,125 @@
-import os
 import re
 import urllib.parse
-import xml.etree.ElementTree as ET
-from email.utils import parsedate_to_datetime
-from playwright.sync_api import sync_playwright
-from playwright_stealth import Stealth
 from datetime import datetime
 
+import requests
+from bs4 import BeautifulSoup
+
 # ==========================================
-# 🛠️ 輔助工具：解析 RSS 標準日期格式
+# BNP Paribas Economic Research
+# 網站改版後 RSS 只回傳空的 <channel>，文章也不再提供 PDF。
+# 改成從首頁與「全部地區」列表收集文章連結，回傳網頁型報告，
+# 由 main.py 的「網頁轉 PDF」流程存成 PDF。
 # ==========================================
-def parse_rss_date(date_str):
+BASE_URL = "https://economic-research.bnpparibas.com"
+LIST_URLS = (
+    f"{BASE_URL}/en",
+    f"{BASE_URL}/en/zone/all",
+)
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml",
+    "Accept-Language": "en-US,en;q=0.9",
+}
+MAX_ARTICLES = 30
+# 影音內容沒有可轉印的文字
+SKIP_SLUG_KEYWORDS = ("podcast", "ecotv", "video")
+
+
+def clean_text(text):
+    return re.sub(r"\s+", " ", text).strip() if text else ""
+
+
+def collect_article_urls(session):
+    urls = []
+    for list_url in LIST_URLS:
+        try:
+            resp = session.get(list_url, headers=HEADERS, timeout=30)
+        except requests.RequestException as e:
+            print(f"  ⚠️ 列表頁載入失敗: {list_url} ({str(e)[:40]})")
+            continue
+        if resp.status_code != 200:
+            print(f"  ⚠️ 列表頁載入失敗: {list_url} (HTTP {resp.status_code})")
+            continue
+
+        soup = BeautifulSoup(resp.text, "html.parser")
+        for a in soup.find_all("a", href=True):
+            full_url = urllib.parse.urljoin(BASE_URL, a["href"]).split("#")[0].split("?")[0]
+            path = urllib.parse.urlparse(full_url).path
+            if not path.lower().startswith("/en/articles/"):
+                continue
+            # 同一篇文章有 /en/articles/ 與 /en/Articles/ 兩種寫法，統一成小寫路徑比對
+            normalized = BASE_URL + path.replace("/en/Articles/", "/en/articles/")
+            if any(keyword in path.lower() for keyword in SKIP_SLUG_KEYWORDS):
+                continue
+            if normalized not in urls:
+                urls.append(normalized)
+    return urls
+
+
+def parse_article(session, url):
+    resp = session.get(url, headers=HEADERS, timeout=30)
+    if resp.status_code != 200:
+        return None
+    soup = BeautifulSoup(resp.text, "html.parser")
+
+    title_tag = soup.find("meta", property="og:title")
+    title = clean_text(title_tag["content"]) if title_tag and title_tag.get("content") else ""
+    if not title and soup.find("h1"):
+        title = clean_text(soup.find("h1").get_text(" "))
+    if not title:
+        return None
+
+    date_str = None
+    published = soup.find("meta", property="og:article:published_time")
+    if published and published.get("content"):
+        date_str = published["content"][:10]
     if not date_str:
-        return datetime.now().strftime("%Y-%m-%d")
+        time_tag = soup.select_one(".article-header-date time[datetime], time[datetime]")
+        if time_tag:
+            date_str = time_tag["datetime"][:10]
     try:
-        # 自動處理 "Mon, 02 Mar 2026 00:00:00 GMT" 轉換為 "2026-03-02"
-        dt = parsedate_to_datetime(date_str)
-        return dt.strftime("%Y-%m-%d")
-    except Exception:
-        return datetime.now().strftime("%Y-%m-%d")
+        datetime.strptime(date_str or "", "%Y-%m-%d")
+    except ValueError:
+        date_str = "未知日期"
 
-# ==========================================
-# 🕷️ 主爬蟲程式 (BNP Paribas 統一輸出版)
-# ==========================================
+    return title, date_str
+
+
 def scrape():
-    print("🔍 正在爬取 BNP Paribas (法國巴黎銀行) - 🚀 啟動 RSS 訂閱與統一輸出模式...")
+    print("🔍 正在爬取 BNP Paribas (法國巴黎銀行) - 文章列表 + 網頁轉 PDF 模式...")
     reports = []
-    seen_pdfs = set()
-    download_path = os.path.abspath("all report pdf")
-    os.makedirs(download_path, exist_ok=True)
-    
-    # 12 個 RSS 訂閱來源
-    rss_feeds = [
-        "https://economic-research.bnpparibas.com/RSS/en-US/Eco-Flash",
-        "https://economic-research.bnpparibas.com/RSS/en-US/Eco-Perspectives",
-        "https://economic-research.bnpparibas.com/RSS/en-US/Eco-Week",
-        "https://economic-research.bnpparibas.com/RSS/en-US/Eco-Emerging",
-        "https://economic-research.bnpparibas.com/RSS/en-US/Eco-Charts",
-        "https://economic-research.bnpparibas.com/RSS/en-US/Charts-of-the-Week",
-        "https://economic-research.bnpparibas.com/RSS/en-US/Eco-Brief",
-        "https://economic-research.bnpparibas.com/RSS/en-US/Eco-Pulse",
-        "https://economic-research.bnpparibas.com/RSS/en-US/Special-Edition",
-        "https://economic-research.bnpparibas.com/RSS/en-US/Scenario-and-forecasts",
-        "https://economic-research.bnpparibas.com/RSS/en-US/Eco-Insight",
-        "https://economic-research.bnpparibas.com/RSS/en-US/Tariff-tracker"
-    ]
-    
-    base_url = "https://economic-research.bnpparibas.com"
-    
-    try:
-        with sync_playwright() as p:
-            browser = p.chromium.launch(headless=True)
-            context = browser.new_context(
-                user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
-                accept_downloads=True
-            )
-            page = context.new_page()
-            Stealth().apply_stealth_sync(page)
-            
-            for feed_url in rss_feeds:
-                cat_name = feed_url.split("/")[-1].replace("-", " ")
-                print(f"\n  🌐 正在解析 RSS 分類: {cat_name}...")
-                
-                try:
-                    # 1. 抓取 RSS XML
-                    response = context.request.get(feed_url)
-                    if response.status != 200:
-                        print(f"    ⚠️ RSS 載入失敗 (HTTP {response.status})")
-                        continue
-                        
-                    xml_content = response.text()
-                    root = ET.fromstring(xml_content)
-                    items = root.findall(".//item")
-                    
-                    # 每個 RSS 分類安全取前 5 篇最新報告
-                    top_items = items[:5]
-                    print(f"    🎯 鎖定前 {len(top_items)} 篇...")
-                    
-                    for item in top_items:
-                        title_el = item.find("title")
-                        link_el = item.find("link")
-                        pubdate_el = item.find("pubDate")
-                        
-                        raw_title = title_el.text.strip() if title_el is not None else "Unknown Title"
-                        article_url = link_el.text.strip() if link_el is not None else ""
-                        pub_date_str = pubdate_el.text.strip() if pubdate_el is not None else ""
-                        
-                        final_date = parse_rss_date(pub_date_str)
-                        safe_title = re.sub(r'[\\/*?:"<>|]', "_", f"{raw_title} ({final_date})").strip()
-                        local_filename = f"{safe_title}.pdf"
-                        save_path = os.path.join(download_path, local_filename)
-                        
-                        if not article_url:
-                            continue
-                        if "/Media-Library/" in article_url:
-                            print(f"    ↪️ 非 PDF 媒體內容，略過: {raw_title[:40]}")
-                            continue
-                            
-                        print(f"    🔎 進入文章尋找 PDF: {raw_title[:25]}... ({final_date})")
-                        
-                        try:
-                            # 進入文章內頁 (重試機制)
-                            for attempt in range(2):
-                                try:
-                                    page.goto(article_url, wait_until="domcontentloaded", timeout=20000)
-                                    page.wait_for_timeout(1000)
-                                    break
-                                except Exception:
-                                    if attempt == 1: raise
-                            
-                            # 2. 🌟 核心：透過 user 指定的 <link rel="alternate"> 格式直接替換出 PDF 網址
-                            pdf_link = page.evaluate("""
-                                () => {
-                                    // 尋找 alternate 標籤，並將 /html/ 替換為 /pdf/
-                                    let altLink = document.querySelector('link[rel="alternate"][hreflang="en"]');
-                                    if (altLink && altLink.href && altLink.href.includes('/html/')) {
-                                        return altLink.href.replace('/html/', '/pdf/');
-                                    }
-                                    
-                                    // 備案：直接尋找頁面上的 PDF 連結
-                                    let pdfBtn = document.querySelector('a[href*="/pdf/"], a[href$=".pdf"]');
-                                    if (pdfBtn) {
-                                        return pdfBtn.href;
-                                    }
-                                    return null;
-                                }
-                            """)
-                            
-                            if pdf_link:
-                                pdf_url = urllib.parse.urljoin(base_url, pdf_link)
-                                
-                                if pdf_url in seen_pdfs: 
-                                    print(f"      ⏩ [跳過] 檔案已處理過")
-                                    continue
-                                seen_pdfs.add(pdf_url)
-                                
-                                # 3. 執行物理下載
-                                pdf_res = context.request.get(pdf_url, headers={"Referer": article_url})
-                                if pdf_res.status == 200 and b'%PDF' in pdf_res.body()[:10]:
-                                    with open(save_path, "wb") as f:
-                                        f.write(pdf_res.body())
-                                        
-                                    reports.append({
-                                        "Source": "BNP Paribas", # 🌟 統一標記，不分類
-                                        "Date": final_date,
-                                        "Name": f"{raw_title} ({final_date})",
-                                        "Link": pdf_url, 
-                                        "Type": "PDF"
-                                    })
-                                    print(f"      ✅ [實體下載成功]")
-                                else:
-                                    print(f"      ❌ [下載失敗] 檔案無效或遭阻擋 (HTTP {pdf_res.status})")
-                            else:
-                                print(f"      ❌ [跳過] 頁面內找不到您指定的 PDF 連結結構")
-                                
-                        except Exception as e:
-                            print(f"      ⚠️ 處理文章超時: {str(e)[:25]}")
-                            
-                except Exception as e:
-                    print(f"    ⚠️ 解析 RSS 失敗: {str(e)[:25]}")
-                    
-            browser.close()
-            
-    except Exception as e:
-        print(f"  ❌ BNP Paribas 爬取總體異常: {e}")
+    session = requests.Session()
 
-    print(f"  ✅ 任務結束：總共實體收錄 {len(reports)} 篇 BNP Paribas 報告")
+    article_urls = collect_article_urls(session)
+    if not article_urls:
+        print("  ⚠️ 找不到任何文章連結，網站結構可能又改了。")
+    else:
+        print(f"  🎯 找到 {len(article_urls)} 篇文章，取前 {min(len(article_urls), MAX_ARTICLES)} 篇解析...")
+
+    for url in article_urls[:MAX_ARTICLES]:
+        try:
+            parsed = parse_article(session, url)
+        except requests.RequestException as e:
+            print(f"    ⚠️ 文章載入失敗: {str(e)[:40]}")
+            continue
+        if not parsed:
+            print(f"    ⚠️ 文章解析失敗: {url}")
+            continue
+
+        title, date_str = parsed
+        reports.append({
+            "Source": "BNP Paribas",
+            "Date": date_str,
+            "Name": f"{title} ({date_str})",
+            "Link": url,
+            "Type": "HTML",  # main.py 會把網頁轉成 PDF
+        })
+        print(f"    🌐 收錄: [{date_str}] {title[:50]}")
+
+    print(f"  ✅ 任務結束：總共收錄 {len(reports)} 篇 BNP Paribas 報告")
     return reports
+
 
 if __name__ == "__main__":
     scrape()

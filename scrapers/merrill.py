@@ -39,8 +39,34 @@ def extract_as_of_date(pdf_bytes):
     return f"{int(m.group(3))}-{month:02d}-{int(m.group(2)):02d}"
 
 # ==========================================
-# 🕷️ ML Viewpoint (每月一篇) 探測：網址月份格式如 Apr2026 / May2026
+# 🕷️ ML Viewpoint (每月一篇) 探測
+# 檔名格式不固定：月份可能是縮寫或全名 (Apr2026 / June2026)，
+# 後綴可能是 _eComm、_eComm_ada、_ada 或沒有後綴。
 # ==========================================
+VIEWPOINT_BASE = "https://mlaem.fs.ml.com/content/dam/ML/ecomm/pdf/ML_Viewpoint_"
+VIEWPOINT_SUFFIXES = ("_eComm", "_eComm_ada", "_ada", "")
+
+
+def viewpoint_candidate_urls(target):
+    month_tags = []
+    for tag in (target.strftime("%b%Y"), target.strftime("%B%Y")):
+        if tag not in month_tags:
+            month_tags.append(tag)
+    for tag in month_tags:
+        for suffix in VIEWPOINT_SUFFIXES:
+            yield f"{VIEWPOINT_BASE}{tag}{suffix}.pdf"
+
+
+def fetch_pdf(url, headers):
+    try:
+        res = requests.get(url, headers=headers, timeout=15)
+    except requests.exceptions.RequestException:
+        return None
+    if res.status_code == 200 and res.content[:4] == b"%PDF":
+        return res.content
+    return None
+
+
 def scrape_viewpoint(headers):
     print("🔍 正在爬取 Merrill Lynch (美林) - ML Viewpoint (過去 6 個月)...")
     reports = []
@@ -50,30 +76,25 @@ def scrape_viewpoint(headers):
     for i in range(7):
         # 往前回推 i 個月 (用每月 1 號避免跨月誤差)
         target = (today.replace(day=1) - timedelta(days=i * 30)).replace(day=1)
-        month_tag = target.strftime("%b%Y")  # 例如 Apr2026
+        month_tag = target.strftime("%b%Y")  # 名稱固定用縮寫，例如 Apr2026
         if month_tag in seen_months:
             continue
         seen_months.add(month_tag)
 
-        url = f"https://mlaem.fs.ml.com/content/dam/ML/ecomm/pdf/ML_Viewpoint_{month_tag}_eComm.pdf"
-
-        try:
-            res = requests.get(url, headers=headers, timeout=15)
-            if res.status_code == 200 and (
-                'application/pdf' in res.headers.get('Content-Type', '').lower()
-                or res.content[:4] == b'%PDF'
-            ):
-                date_str = extract_as_of_date(res.content) or target.strftime("%Y-%m-%d")
-                reports.append({
-                    "Source": "Merrill Lynch (Viewpoint)",
-                    "Date": date_str,
-                    "Name": f"Viewpoint ({month_tag})",
-                    "Link": url,
-                    "Type": "PDF"
-                })
-                print(f"    ✅ 命中目標: 發現 {month_tag} 的 Viewpoint 報告！(寶誥日期 {date_str})")
-        except requests.exceptions.RequestException:
-            pass
+        for url in viewpoint_candidate_urls(target):
+            content = fetch_pdf(url, headers)
+            if not content:
+                continue
+            date_str = extract_as_of_date(content) or target.strftime("%Y-%m-%d")
+            reports.append({
+                "Source": "Merrill Lynch (Viewpoint)",
+                "Date": date_str,
+                "Name": f"Viewpoint ({month_tag})",
+                "Link": url,
+                "Type": "PDF"
+            })
+            print(f"    ✅ 命中目標: 發現 {month_tag} 的 Viewpoint 報告！(寶誥日期 {date_str})")
+            break
 
     print(f"  ✅ ML Viewpoint 最終成功收錄 {len(reports)} 篇【真實 PDF 報告】")
     return reports

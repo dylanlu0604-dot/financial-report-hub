@@ -369,7 +369,7 @@ def main():
                             
                             try:
                                 page.evaluate("""
-                                    const junk = document.querySelectorAll('header, footer, nav, aside, .ad, .sidebar, iframe');
+                                    const junk = document.querySelectorAll('header, footer, nav, aside, .ad, .sidebar, iframe, #onetrust-consent-sdk, #onetrust-banner-sdk, #CybotCookiebotDialog, .cookie-banner, [aria-label="Cookie banner"]');
                                     junk.forEach(el => el.style.display = 'none');
                                 """)
                             except: pass
