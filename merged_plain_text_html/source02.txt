@@ -3,11 +3,11 @@
 NotebookLM import text with Markdown headings for each report, source PDF, and page boundary.
 
 ---
-## Document 060: 2026年11月9日國際經濟金融週報
+## Document 064: 2026年11月9日國際經濟金融週報
 
 Source PDF: all report pdf/2026年11月9日國際經濟金融週報.pdf
-Report source: Unknown
-Date: 未知日期
+Report source: Mega Bank (國際經濟金融週報)
+Date: 2026-11-09
 Pages: 10
 Extraction status: ok
 
@@ -378,7 +378,292 @@ RatingDog 綜合產出指數為 52，較 9 月的 52.4 回落，為近三個月�
 CPI 年增率仍將高於 2%，且漲幅可能較 10 月擴大。
 
 ---
-## Document 174: 3023信邦 台新
+## Document 096: 2026年德勤黑色星期五-网络星期一调查：购物者参与度上升，但消费支出持平
+
+Source PDF: all report pdf/2026年德勤黑色星期五-网络星期一调查：购物者参与度上升，但消费支出持平.pdf
+Report source: 德勤
+Date: 2026-12-17
+Pages: 20
+Extraction status: ok
+
+### Page 1
+
+2026年德勤黑色星期
+五-网络星期一调查
+购物者参与度上升，但消费支出持平
+
+### Page 5
+
+速查表
+消费趋势 购物旅程 消费者偏好
+预计BFCM参与率将从2025年的82%上升⾄87%，达到
+⾃2016年计划参与率76%以来的⼗年新⾼。
+根据受访者反馈，线上零售商（71%）和⼤型综合超市（68%
+）仍是最受欢迎的购物⽬的地，⽽百货商店（46%）的吸引⼒
+有所上升，仓储式会员店以33%的⽐例与折扣零售商持平。
+预计BFCM⾸选购买品类：服装和配饰遥遥领先（76%），其次是电⼦产品
+（58%）以及玩具和爱好类（57%）。与此同时，礼品卡（48%）、健
+康与养⽣（28%）以及宠物⽤品（24%）的占⽐有所下滑。
+预计BFCM平均消费⾦额为624美元，与去年基本持平。
+促销活动吸引受访者前往实体店购物：54%的⼈表⽰⿊⾊星期五的店
+内优惠⼒度最⼤，⽽67%的店内购物者会携带同伴前往。 半数的受访消费者（51%）计划为⾃⼰购买礼物，但预
+计⽀出可能从2025年的240美元降⾄208美元。低收⼊群体的预算更多：收⼊低于5万美元的受访者计
+划⽀出增加17%，达到433美元，⽽收⼊在10万⾄19.9万
+
+### Page 7
+
+BFCM参与率达到十年来的最高点
+BFCM参与意向上升至87%，但计划支出基本持平，为624美元
+平均预期⽀出 平均参与率
+平均预期BFCM⽀出和参与率1
+50%
+同⽐持平
+与去年相⽐，已购买礼物的价格上涨
+了的⽐例，2025年为47%
+$650 $624$622
+$567
+$500
+$448$427 $420 $415 $401$400 87%
+82%81% 81% 80% 79%78%
+76% 76%
+72%
+74%
+71%
+的被调查购物者中，有71%的人推迟部分购买到“黑色
+星期五网络星期一”（BFCM），因为他们期待更划算
+的交易3
+2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026
+注释：问题：（1）“在⿊⾊星期五⾄⽹络星期⼀购物期间，您预计在礼物（给他⼈和⾃⼰的）上花费⼤约多少钱？”（样本数 = 1,043）；（2）“考虑到您已购买的节⽇礼物，今年假⽇季的价格与去年（2025年）假⽇季相⽐如何？”（样本数 = 851）；（3）“您在多⼤程度上同意以下陈述？”（样本数 = 1,043）。
+
+### Page 8
+
+中等收入群体计划对“黑色星期五/网络星期一”（BFCM）消费采取更为谨慎的态度
+年收入10万美元至19.9万美元的受访者是唯一计划缩减开支的收入群体，他们指出日常生活成本上升
+20262025
+按家庭收⼊划分的预期BFCM平均消费额¹
+84%的受访者将⽇常⽣活成本上升列
+为减少⽀出的⾸要原因，这与他们9
+⽉份的预期相⽐²
+同⽐增⻓5%
+1080美元54%的受访者将今年节⽇需求增多
+列为增加⽀出的⾸要原因，这与他
+们9⽉份的预期相⽐²
+1032美元同⽐下降7%
+$829同⽐持平 $773
+同⽐增⻓17%
+$565 $553
+$433
+$371
+低于$50K 5万美元至9.9万美元 10万美元至19.9万美元 20万美元及以上
+备注：问题：（1）“您预计在⿊⾊星期五⾄⽹络星期⼀购物期间，在礼物（送给他⼈的和给⾃⼰的）上花费⼤约多少钱？”（总样本数n=1,043 [319⼈收⼊低于5万美元；345⼈收⼊在5万⾄9.9万美元；
+282⼈收⼊在10万⾄19.9万美元；97⼈收⼊在20万美元及以上]）；（2）“与⼀两个⽉前相⽐，您计划在假期中花费更多或更少的原因是什么？”（n=275⼈表⽰将花费更多，235⼈表⽰将花费更少）。
+
+### Page 9
+
+Z世代拥抱黑色星期五网络星
+期一，计划更多进店购物、使
+用科技并为自己购买礼物
+从科技使用到店内购物，Z世代受访者在所有黑色星期五网络星期一购物行为中领先，且有四成愿意承担债务以最大化体验
+Z世代 其他世代
+Z世代购物⾏为与其他世代的对⽐
+92%
+94%
+使⽤社交媒体完成⾄少⼀项购物任务
+66%
+的Z世代计划在⿊⾊星期五⽹络星期⼀购物，⽽其他世代的这⼀
+⽐例为87%¹
+73%计划为⾃⼰购买礼物
+47%
+72%
+$752
+计划在⿊⾊星期五到店购物
+50%
+Z世代平均计划支出，较2025年的609美
+元增长23%，约占BFCM总支出的21%*
+48%削减其他开⽀以资助BFCM
+37%
+40%
+72%
+计划使⽤先买后付
+27%
+的Z世代计划在⿊⾊星期五到店购物，⽽其他世代这⼀⽐例
+为50%
+46%的Z世代⿊⾊星期五到店购物者将避免运费和配送延误作为到店购物的原因，⽽其他世代这⼀⽐例为27%
+注：*这些是德勤基于年度消费者调查预测的计算结果。平均预期⿊五⽹⼀消费包括在⿊五⽹⼀购物期间⽤于礼物（送他⼈和⾃⼰）的⽀出。问题：（1）“您是否计划在即将到来的⿊
+
+### Page 10
+
+受访者计划将大部分BF
+CM预算用于线上消费
+黑色星期五在实体店和线上都受到更大关注，而网络星期一仍是最受欢迎的线上购物日
+20262025
+按渠道划分的活动⽇购物预期1
+实体店 线上
+61% 选择线上购物的主要原因
+：避开拥挤的实体零售店
+，节省时间和精⼒
+16% 23%
+感恩节
+预计的BFCM支出中有多少可能发生在线上，而线
+下为39%1
+15% 24%
+72%的Z世代购
+物者计划在⿊⾊
+星期五到店购物
+49% 48%
+⿊⾊星期五
+76%
+53% 55%
+将利用十一月更早开始的优惠* 38% 27% 星期六。
+39% 30%
+58%
+22%23%
+周⽇
+24%25%
+在十月促销活动日购买节日用品的人2
+54%30%
+⽹络星期⼀
+60%32%
+备注：*选择同意或⾮常同意的⼈数占⽐（n = 1,200）。问题：（1）“您预计在哪⼏天到店/在线购物？”（n = 1,200）（2）“您是否在任何⼗⽉促销活动⽇为节⽇礼物（为⾃⼰或他⼈）购物？”(n = 1,200）。
+来源：2026年德勤⿊⾊星期五⾄⽹络星期⼀调查。
+
+### Page 11
+
+黑色星期五购物者若带人同
+行进店购物，预计将花费更
+多
+优惠吸引消费者进店，结伴而来的受访者计划购物次数更多、购物篮更大
+在⿊⾊星期五进店购物的原因2
+店内优惠是最佳选择 54%
+仅限店内的开门抢购优惠 52%
+当天的兴奋感 40%
+黑色星期五至网络星期一期间进店购物者占比1 与家人和朋友一起购物 39%
+年度假期传统的一部分 36%
+67% 28% 避免在线运费、延误 32%
+与某⼈⼀起 仅独⾃⼀⼈
+与他⼈⼀起购物对⽐独⾃购物1
+平均消费*
+与人一起 独自。
+$664 $590
+55%
+表示店内专属优惠能让购物更具社交性与⼈⼀起 仅独⾃ 37%
+33%
+计划三天或更多天到店购物
+计划在黑色星期五到店购物，按代际划分： 22%
+32%
+72% Z世代 计划五个或更多商品类别
+21%65% 千禧一代。
+52% X世代
+33% 婴儿潮一代。
+注：*德勤基于年度消费者调查预测的计算。问题：（1）“您预计在⿊⾊星期五⾄⽹络星期⼀期间会在店内购物的是谁？”（n = 939）（不包括尚未确定的5%）；
+
+### Page 12
+
+接受调查的、同时使用社交媒体和生成式AI的BFCM购物者计划花费比两者都不使用的人多61%
+随着使用每种科技工具，计划花费增加，而总体平均为624美元
+两者都不使⽤ 使⽤⼀种⼯具 同时使⽤社交媒体和⽣成式AI
++45美元 +244美元
+476美元 521美元 765美元
+平均计划支出* 平均计划支出* 平均计划支出*+9% +47%
+19%的购物者 35%的购物者 46%的购物者
+使⽤⼀种⼯具，按类型
+前3大任务 前3项任务
+仅社交媒体 仅生成式AI39.5% 寻找优惠
+31.5% 比较价格 24.0% 研究
+评价 19.5% 礼物建议
+$478 $62138.9% 发现礼物创意 26.9% 研究评
+价 25%的购物者 11%的购物者
+注：问题：“您计划在以下⿊⾊星期五⾄⽹络星期⼀购物活动中使⽤哪些⼯具？”（n = 1,043：[不使⽤⼯具 = 195；仅使⽤任⼀⼯具 = 370；同时使⽤两种⼯具 = 478；仅使⽤社交媒体 = 258；仅使⽤⽣成式⼈⼯智能 =
+112]）。
+来源：2026年德勤⿊⾊星期五⾄⽹络星期⼀调查。
+
+### Page 16
+
+自我赠礼意向保持稳定，但受访购物者降低了预算
+诱人的优惠鼓励自我赠礼，同时购物者也视BFCM为放纵或奖励自己的机会
+计划在BFCM期间⾃我赠礼1 ⾃我赠礼的原因3
+20262025
+57%
+大幅折扣和促销
+58%
+年轻一代更可能自我赠礼并计划花费更多：
+不 是
+43%
+51%49% 适合挥霍一下买点好东西的好时机73%，268美元 Z世代 38%
+对⽐2025年的49% 60%，2.33亿美元 千禧一代 48%，
+1.72亿美元
+⽽2025年这⼀⽐例为51%
+X世代
+39%31%，1.2亿美元 婴儿潮一代
+为自己预留了一些礼物预算
+35%
+35%
+因成就或努力工作而奖励自己
+35%
+平均计划为自己购买礼物的花费
+2
+$208
+31%
+每年犒劳自己的传统
+对⽐2025年的$240 28%
+注：问题：（1）“你计划在这个⿊⾊星期五⾄⽹络星期⼀期间为⾃⼰购买礼物吗？”（n=1,200）（2）“你计划在这个⿊⾊星期五⾄⽹络星期⼀期间为⾃⼰购买礼物的预算是多少？”（n=
+606）（3）“你计划在这个⿊⾊星期五⾄⽹络星期⼀期间为⾃⼰购买礼物的原因是什么？”（n=606）。
+
+### Page 17
+
+更高的包邮门槛可能导致
+更多退货
+接受调查的购物者中，愿意花费超过50美元以获得包邮的，退货可能性要大得多
+订购多个版本以退货2预计会退回部分商品4
+按包邮消费意愿划分的退货预期3和捆绑购买⾏为*
+55%
+49%
+38%
+的黑色星期五/网络星期一在线购物者会接受50美元
+的包邮最低消费，但只有26%同意75美元的门槛1
+34%
+19%
+47%
+的黑色星期五至网络星期一购物者表示，不断上涨的运费可能促使他
+们转向到店购物或自提2
+愿意满足50美元最低消费 不愿满足50美元最低消费
+28%
+预计退货的购物者中，有这一比例的人表示他
+们可能会在购买后发现同款产品更便宜3 注：*捆绑购买是指订购同⼀产品的多种款式（如不同尺码、颜⾊或⻛格），但只打算保留其中⼀件。
+退货数据为预期值，并⾮实际退货。问题：（1）“考虑到您在⿊⾊星期五⾄⽹络星期⼀的线上订单，您愿意购买的最低⾦额是多少才能享受免运费？”（n = 1,024
+）（2）“您在多⼤程度上同意或不同意以下说法？”（n = 1,043）（3）“您预计会退回在⿊⾊星期五⾄⽹络星期⼀期间购买的部分商品，原因是什么？”（n = 50
+
+### Page 18
+
+正如年轻一代正在重塑黑色
+星期五网络购物节，他们也
+将改写感恩节的传统
+感恩节的菜单是安全的，但年轻一代预示着变化
+按世代划分，预计在通常的主持者卸任*后会出现每种变化的受访者⽐例
+60%
+58%，客人会带更多食物
+51%，更换餐具
+50%
+47%，更多朋友，更少亲戚
+41%，餐点变得更精致；40%，庆
+祝天数增加；38%，更注重有趣的
+活动
+当感恩节现在的主持者不再担任这个⻆⾊时…… 40%
+78% 43%
+32%，在餐厅庆祝
+然⽽…… 30%
+期望⼤部分传统菜肴
+仍会被提供*
+不知道谁会接⼿主持
+，增加了不确定性*
+20%
+10%
+婴儿潮一代及以上 X世代 千禧一代 Z世代
+注：*同意/⾮常同意，不包括100名不参加聚会的受访者（n = 1,100：Z世代 = 182；千禧⼀代 = 306；X世代 = 309；
+婴⼉潮⼀代 = 303）。婴⼉潮⼀代及以上包括婴⼉潮⼀代和⽼年⼈（62岁以上）。问题：“想象未来⼀个时刻，您或通常主持您主要感恩节庆祝活动的⼈不再担任该⻆⾊。您在多⼤程度上同意或不同意以下陈述？”
+
+---
+## Document 178: 3023信邦 台新
 
 Source PDF: all report pdf/3023信邦 台新.pdf
 Report source: line報告備份
@@ -648,237 +933,7 @@ Operating 11.5 10.4 9.7 10.0 ROA 11.51 9.89 12.37 15.50
 Net 10.4 10.0 9.4 9.4 ROE 23.98 19.39 21.33 23.22
 
 ---
-## Document 193: 6166凌華 群益
-
-Source PDF: all report pdf/6166凌華 群益.pdf
-Report source: line報告備份
-Date: 2026-12-08
-Pages: 6
-Extraction status: ok
-
-### Page 1
-
-個股報告 
-                                        2026 年 12 月 8 日
-
-1 群益投顧 
-研究員：顏兆祥 mike.yen@cim.capital.com.tw 
-前日收盤價 93.60 元
-目標價 
-3 個月 108.00 元
-12 個月 108.00 元
-
-近期報告日期、評等及前日股價 
-11/25/2026 Buy 81.80
-08/05/2026 Trading Buy 126.50
-05/13/2026 Buy 101.50
-04/21/2026 Buy 78.50
-04/17/2026 Buy 70.50
-
-公司基本資訊 
-目前股本(百萬元) 2,182
-市值( 億元) 204
-目前每股淨值( 元 ) 34.97
-外資持股比(%) 18.86
-投信持股比(%) 0.16
-董監持股比(%) 20.11
-融資餘額(張 ) 2,745
-現金股息配發率(%) 51.02
-
-產品組合
-
-股價相對大盤走勢
-
-凌華(6166 TT) Buy
-
-2027 年展望正向，股價超跌投資價值浮現，建議 Buy 
-投資建議：考量 2027 年營收有望維持雙位數以上的成長，股價
-受系統性風險拖累而修正，惟基本面並未同步惡化，投資價值
-浮現，故給予 Buy 投資建議，目標價 108 元。 
-3Q26 毛利率因調漲價格和產品組合改善，而較 2Q26 提升：凌
-華 3Q26 營收為 44.85 億元，QOQ +0.57%， YOY +45.47%；毛
-利率為 33.79%，較 2Q26 增加 1.55 個百分點，主要是因為調漲
-價格以及產品組合改善；稅後純益為 3.73 億元，QOQ +10.55%，
-YOY +33.04%；稅後 EPS 1.71 元。 
-2027 年因博弈、醫療、Edge AI 和機器人需求強勁，營收有望
-維持高成長：展望 4Q26 和 2027 年，4Q26 預估將維持往年的旺
-季水準，營收 QOQ 個位數成長，為 2026 年營收最高的一季。
-2027 年考量博弈、醫療、Edge AI 和機器人營收 YOY 都高雙位
-數成長，故預估 2027 年整體營收 YOY 有望接近 20%的成長。 
-記憶體和 CPU 方面，公司積極備貨，雖然交期拉長，不過對整
-體營運影響有限，且陸續向客戶調漲價格，未來毛利率有望逐
-步回升至 34~35%的水準。 
-11/05/2026 凌華宣布發行第二次無擔保轉換公司債，發行金額
-為 25 億元，採競價拍賣方式對外公開承銷，為期三年，主要是
-為了未來幾個大型專案的資金需求。 
-綜合以上，預估 2026 年營收 170.74 億元，YOY +44.68%；稅後
-純益 14.97 億元，YOY +192.70%；稅後 EPS 6.86 元。預估 2027
-年營收 204.09 億元，YOY +19.54%；稅後純益 19.78 億元，YOY 
-+32.11%；稅後 EPS 9.06 元。
-
-(百萬元) 2026F 2027F 2028F 3Q25 4Q25 1Q26 2Q26 3Q26 4Q26F 1Q27F 2Q27F 3Q27F 
-營業收入淨額 17,074 20,409 22,963 3,083 3,116 3,444 4,459 4,485 4,686 4,517 5,156 5,259 
-營業毛利淨額 5,836 6,966 7,949 1,132 1,143 1,293 1,438 1,515 1,590 1,543 1,759 1,795 
-營業利益 2,023 2,660 3,192 266 203 417 482 540 583 536 673 698 
-稅後純益 1,497 1,978 2,380 280 180 343 337 373 444 409 467 530 
-稅後 EPS(元) 6.86 9.06 10.91 1.28 0.83 1.57 1.55 1.71 2.04 1.87 2.14 2.43 
-毛利率(%) 34.18% 34.13% 34.62% 36.71% 36.68% 37.55% 32.24% 33.79% 33.93% 34.15% 34.12% 34.12% 
-營業利益率(%) 11.85% 13.03% 13.90% 8.63% 6.53% 12.12% 10.81% 12.03% 12.45% 11.87% 13.05% 13.27% 
-稅後純益率(%) 8.77% 9.69% 10.36% 9.09% 5.78% 9.95% 7.56% 8.32% 9.48% 9.05% 9.07% 10.08% 
-營業收入 YoY/QoQ(%) 44.68% 19.54% 12.51% 5.34% 1.08% 10.51% 29.49% 0.57% 4.48% -3.61% 14.15% 2.00% 
-稅後純益 YoY/QoQ(%) 192.70% 32.11% 20.33% N.A -35.71% 90.07% -1.51% 10.55% 19.15% -8.02% 14.37% 13.43% 
-註：稅後純益係指本期淨利歸屬於母公司業主；稅後 EPS 以股本 21.82 億元計算。
-
-### Page 2
-
-個股報告 
-                                        2026 年 12 月 8 日
-
-2 群益投顧 
-  ESG(Environment, Social, Governance)：
-
-### Page 3
-
-個股報告 
-                                        2026 年 12 月 8 日
-
-3 群益投顧
-
-Forward PE Band
-
-資料來源：CMoney，群益預估彙整
-
-Forward PB Band
-
-資料來源：CMoney，群益預估彙整
-
-### Page 4
-
-個股報告 
-                                        2026 年 12 月 8 日
-
-4 群益投顧 
-資產負債表 2013          損益表       
-(百萬元) 2024 2025 2026F 2027F 2028F  (百萬元) 2024 2025 2026F 2027F 2028F 
-資產總計 12,648 12,838 18,364 20,816 24,907  營業收入淨額 10,078 11,801 17,074 20,409 22,963 
-流動資產 7,234 7,649 13,694 14,457 17,216  營業成本 6,283 7,583 11,238 13,443 15,014 
-現金及約當現金 2,055 2,459 4,153 4,479 5,279  營業毛利淨額 3,795 4,219 5,836 6,966 7,949 
-應收帳款與票據 2,358 2,238 4,310 3,518 5,290  營業費用 3,733 3,561 3,813 4,306 4,756 
-存貨 2,568 2,706 4,991 4,217 4,421  營業利益 62 658 2,023 2,660 3,192 
-採權益法之投資 83 23 12 46 72  EBITDA 431 1,034 2,068 2,378 2,734 
-不動產、廠房設備 4,164 4,019 4,020 4,021 4,022  業外收入及支出 -36 -15 10 20 20 
-負債總計 7,240 7,216 11,511 12,653 15,139  稅前純益 26 643 2,033 2,680 3,212 
-流動負債 4,516 4,828 8,299 9,150 10,896  所得稅 12 144 541 714 845 
-應付帳款及票據 1,627 1,507 2,988 2,242 3,599  稅後純益 51 512 1,497 1,978 2,380 
-非流動負債 2,725 2,388 1,731 2,768 2,151  稅後 EPS(元) 0.23 2.34 6.86 9.06 10.91 
-權益總計 5,407 5,622 6,852 8,163 9,767  完全稀釋 EPS** 0.23 2.34 6.86 9.06 10.91 
-普通股股本 2,175 2,177 2,182 2,182 2,182  註 1：稅後純益係指本期淨利歸屬於母公司業主。 384.11 
-保留盈餘 1,921 2,222 3,452 4,763 6,368  註 2：稅後 EPS 以股本 21.82【最新股本】億元計算 384.10594 
-母公司業主權益 5,377 5,605 6,840 8,163 9,780  註 3：完全稀釋 EPS 以股本 21.82 億元計算  
-負債及權益總計 12,648 12,838 18,364 20,816 24,907         
-             比率分析      
-             (百萬元) 2024 2025 2026F 2027F 2028F 
-現金流量表            成長力分析(%)      
-(百萬元) 2024 2025 2026F 2027F 2028F  營業收入淨額 -11.71% 17.09% 44.68% 19.54% 12.51% 
-營業活動現金 1,168 747 1,467 3,406 3,313  營業毛利淨額 -9.19% 11.17% 38.33% 19.36% 14.11% 
-稅前純益 26 643 2,033 2,680 3,212  營業利益 -80.91% 966.36% 207.49% 31.50% 20.04% 
-折舊及攤銷 328 313 313 313 313  稅後純益 -84.52% 904.93% 192.70% 32.11% 20.33% 
-營運資金變動 969 -138 -2,875 820 -619  獲利能力分析(%)      
-其他營運現金 -154 -71 1,996 -407 407  毛利率 37.65% 35.75% 34.18% 34.13% 34.62% 
-投資活動現金 -134 -127 445 -1,720 -1,370  EBITDA(%) 4.28% 8.76% 12.11% 11.65% 11.91% 
-資本支出淨額 -79 -81 -80 -80 -80  營益率 0.61% 5.57% 11.85% 13.03% 13.90% 
-長期投資變動 15 5 14 14 14  稅後純益率 0.51% 4.33% 8.77% 9.69% 10.36% 
-其他投資現金 -70 -51 510 -1,655 -1,305  總資產報酬率 0.40% 3.98% 8.15% 9.50% 9.56% 
-籌資活動現金 -881 -215 -217 -1,360 -1,143  股東權益報酬率 0.94% 9.10% 21.85% 24.23% 24.37% 
-長借/公司債變動 -256 -183 -656 1,036 -616  償債能力檢視      
-現金增資 0 0 0 0 0  負債比率(%) 57.25% 56.21% 62.69% 60.78% 60.78% 
-發放現金股利 -217 -203 -261 -655 -764  負債/淨值比(%) 133.89% 128.35% 168.00% 155.00% 155.00% 
-其他籌資現金 -407 171 701 -1,742 238  流動比率(%) 160.20% 158.42% 165.00% 158.00% 158.00% 
-淨現金流量 214 403 1,695 326 800  其他比率分析      
-期初現金 1,842 2,055 2,459 4,153 4,479  存貨天數 166.38 126.95 125.00 125.00 105.00 
-期末現金 2,055 2,459 4,153 4,479 5,279  應收帳款天數 85.65 71.08 70.00 70.00 70.00 
-資料來源：CMoney、群益
-
-### Page 5
-
-個股報告 
-                                        2026 年 12 月 8 日
-
-5 群益投顧 
-季度損益表 
-(百萬元) 2Q25 3Q25 4Q25 1Q26 2Q26 3Q26 4Q26F 1Q27F 2Q27F 3Q27F 4Q27F 1Q28F 
-營業收入淨額 2,927 3,083 3,116 3,444 4,459 4,485 4,686 4,517 5,156 5,259 5,478 5,293 
-營業成本 1,906 1,951 1,973 2,151 3,022 2,970 3,096 2,974 3,397 3,464 3,608 3,461 
-營業毛利淨額 1,021 1,132 1,143 1,293 1,438 1,515 1,590 1,543 1,759 1,795 1,870 1,831 
-營業費用 862 866 940 876 955 976 1,007 1,007 1,087 1,097 1,117 1,107 
-營業利益 159 266 203 417 482 540 583 536 673 698 753 725 
-業外收入及支出 -172 74 26 23 -4 -13 5 5 5 5 5 5 
-稅前純益 -13 340 230 440 478 526 588 541 678 703 758 730 
-所得稅 7 60 51 101 150 143 147 135 213 176 190 182 
-稅後純益 -17 280 180 343 337 373 444 409 467 530 572 550 
-最新股本 2,182 2,182 2,182 2,182 2,182 2,182 2,182 2,182 2,182 2,182 2,182 2,182 
-稅後EPS(元) -0.08 1.28 0.83 1.57 1.55 1.71 2.04 1.87 2.14 2.43 2.62 2.52 
-獲利能力(%)             
-毛利率(%) 34.88% 36.71% 36.68% 37.55% 32.24% 33.79% 33.93% 34.15% 34.12% 34.12% 34.13% 34.60% 
-營業利益率(%) 5.42% 8.63% 6.53% 12.12% 10.81% 12.03% 12.45% 11.87% 13.05% 13.27% 13.75% 13.69% 
-稅後純益率(%) -0.58% 9.09% 5.78% 9.95% 7.56% 8.32% 9.48% 9.05% 9.07% 10.08% 10.43% 10.40% 
-QoQ(%)             
-營業收入淨額 9.40% 5.34% 1.08% 10.51% 29.49% 0.57% 4.48% -3.61% 14.15% 2.00% 4.17% -3.38% 
-營業利益 433.88% 67.56% -23.53% 105.25% 15.52% 11.89% 8.14% -8.14% 25.53% 3.74% 7.89% -3.74% 
-稅前純益 N.A N.A -32.48% 91.57% 8.58% 10.09% 11.85% -8.08% 25.29% 3.72% 7.84% -3.72% 
-稅後純益 N.A N.A -35.71% 90.07% -1.51% 10.55% 19.15% -8.02% 14.37% 13.43% 7.79% -3.70% 
-YoY(%)             
-營業收入淨額 16.06% 26.73% 1.50% 28.73% 52.37% 45.47% 50.36% 31.15% 15.62% 17.26% 16.91% 17.18% 
-營業利益 N.A 533.41% 39.48% 1304.02% 203.81% 102.87% 186.90% 28.40% 39.51% 29.36% 29.06% 35.24% 
-稅前純益 N.A 1019.26% -1.01% 411.69% N.A 54.61% 156.13% 22.90% 41.81% 33.60% 28.81% 34.92% 
-稅後純益 N.A 608.39% 0.99% 405.23% N.A 33.04% 146.57% 19.32% 38.56% 42.17% 28.62% 34.66% 
-註1：稅後EPS以股本21.82億元計算 
-註2：稅後純益係指本期淨利歸屬於母公司業主。
-
-### Page 6
-
-個股報告 
-                                        2026 年 12 月 8 日
-
-6 群益投顧 
-  【投資評等說明】 
-  評等 定義 
-  強力買進(Strong Buy)  首次評等潛在上漲空間≥ 35%  
-  買進(Buy)  15%≤首次評等潛在上漲空間<35%  
-  區間操作(Trading Buy) 5%≤首次評等潛在上漲空間<15%
-
-中立(Neutral)  
-無法由基本面給予投資評等 
-預期近期股價將處於盤整 
-建議降低持股
-
-【投資評等調整機制】 
-  投資評等係「首次」給予特定個股投資評等時，其前一日收盤價相較 3 個月
-目標價之潛在上漲空間計算而得。個股投資評等分為四個等級，定義如上。
-爾後的投資評等係依循「首次評等」，直到停止推薦。  
-「強力買進」、「買進」及「區間操作」均有 upside 目標價。差別僅在於，
-首次評等時潛在報酬率不同。「中立」則無目標價。 
-一旦我們給予特定個股「強力買進」、「買進」或「區間操作」之投資評等，
-就是責任的開始，爾後將透過各式研究報告作定期性、持續性追蹤基本面及
-股價變化，直到停止推薦。 
-停止推薦情境： 
-1. 達目標價。 
-2. 雖未達原訂目標價，但檢視基本面、訊息面、籌碼面等多方訊息，研
-判股價上漲空間已然有限，將適時出具降評報告。 
-3. 推薦後股價不漲反跌，亦將出具降評報告。
-
-【免責聲明】 
-  本研究報告僅提供予特定人之客戶作為參考資料「非經同意不得轉載」。我
-們並不確保此資訊的完整性與正確性，投資人應了解，報告中有關未來預測
-之陳述可能不會實現，因而不應被依賴。而且此報告並非根據特定投資目的
-或依預定對象之財務狀況所撰寫出來的，因此，此研究報告的目的，既非對
-投資人於買賣證券、選擇權、期貨或其他證券相關之衍生性商品提供詢價服
-務，亦非作為進行交易的要約。投資人應注意到相關證券之價值及收益，可
-能會有無預警地上升或下降，產生投資回報金額可能比原始投資來得少的
-情形。
-
----
-## Document 223: [373220] LG에너지솔루션(373220) 일회성 보상금 포함된 실적, ‘30년 ESS 수요 대비 배 이상 높은 셀 3사...LG에너지솔루션(373220) 일회성 보상금_7b277d22
+## Document 226: [373220] LG에너지솔루션(373220) 일회성 보상금 포함된 실적, ‘30년 ESS 수요 대비 배 이상 높은 셀 3사...LG에너지솔루션(373220) 일회성 보상금_7b277d22
 
 Source PDF: all report pdf/[373220] LG에너지솔루션(373220) 일회성 보상금 포함된 실적, ‘30년 ESS 수요 대비 배 이상 높은 셀 3사...LG에너지솔루션(373220) 일회성 보상금_7b277d22.pdf
 Report source: Hankyung
@@ -1630,7 +1685,126 @@ Company 절대수익률 기준  Buy (매수) +15% 이상 기대 92.4%
 (원) 주가 목표주가
 
 ---
-## Document 252: BoE holds rates in a 5-4 split decision
+## Document 244: Applied Materials(AMAT,B_買進)-CTBC261209
+
+Source PDF: all report pdf/Applied Materials(AMAT,B_買進)-CTBC261209.pdf
+Report source: line報告備份
+Date: 2026-12-09
+Pages: 4
+Extraction status: ok
+
+### Page 1
+
+【中信投顧投資分析報告】 
+【中信投顧投資分析報告】 
+美股個股報告
+
+2026 / 12/ 09
+
+1
+
+營業比重(FY4Q26)
+
+個股與指數走勢(%)
+
+資料來源：Bloomberg 
+張敦翔 jason.chang@ctbcsis.com 
+                                           維持評等 
+Applied Materials(AMAT)    買進(Buy)  
+建廠持續加速將為中長期營運動能延續重要支撐 
+⚫ FY4Q26財報續繳佳績、FY1Q27財測仍優於預期 
+⚫ SAM擴張、ICAPS回升有利 2027年營運增速高於 30% 
+⚫ 我們基於建廠步調認為前段設備業者中長期動能依舊無虞 
+FY4Q26 財報依舊強勁：受惠多項產品線營收續創新高， AMAT 
+FY4Q26營收 104.1億美元(QoQ+14%、YoY+53%)、毛利率 50.6%，
+EPS 4.2美元；整體財報皆小幅優於市場共識。各部門表現上，半
+導體系統達 80億美元、AGS為 19億美元，也皆優於前季指引。 
+FY1Q27財測亦優於預期：FY1Q27財測上，管理層預估營收將介
+於 106~116億美元，中值隱含季增 7%；毛利率預期受惠產品組合
+轉佳續增至 50.8%；EPS 4.15~4.55美元，各項預期亦優於共識。 
+2027年 WFE市場增幅估>30%，且公司營運增速可望超越：AMAT
+首次量化對 2027年 WFE市場年增率估逾 30%，且有信心自身營運
+超越此增速，主因公司可服務市場如 CVD、PVD、CMP、eBeam…
+等需求不斷擴張，及對 Hybrid Bonding等前沿技術投資，將有利其
+拓展更多市占。此外，ICAPS需求復甦也可望提供額外助力，尤其
+在非中國區域客戶因產能已趨近滿載，有利刺激新一波拉貨動能。 
+無塵室空間仍為產業瓶頸，能見度已達 2030年：展望中長期，公
+司認為當前先進半導體需求仍遠高於供給，且無塵室空間仍為限制
+成長的主要瓶頸。目前預估 2027年即有逾 20個晶圓廠產能爬坡及
+產線擴張專案持續發生，多數將於 2029~2030 年才進入量產，故
+AMAT現已與客戶討論直達 2030年的產能排程，並規劃 2028年設
+備產出能力較 2026年底倍增，凸顯當前 AI發展力道並無任何減弱
+跡象。而在產能方面，儘管部分零組件仍存在供應瓶頸，但在與供
+應鏈積極調整下，認為已具備充足產能因應各種需求成長情境。 
+考量當前建廠步調正持續加速，對應設備業者動能無虞：雖近期
+AI雜音紛擾，但我們近期訪查顯示，Foundry/記憶體/OSAT廠建廠
+步調仍持續加速，故認為 AMAT 等前段設備商中長期動能依舊無
+虞，再考量評價位階已居低檔，故維持「買進」評等；惟目標價則
+因盤勢積極度轉弱修正至 505美元(FY2Q27-1Q28 EPS*24倍 PER)。 
+風險因子：客戶無塵室空間開出速度放緩。
+
+### Page 2
+
+【中信投顧投資分析報告】 
+【中信投顧投資分析報告】 
+【中信投顧投資分析報告】 
+美股個股報告
+
+2026 / 12/ 09
+
+2 
+圖表一：AMAT季度營運變化
+
+資料來源：AMAT，中信投顧整理
+
+圖表二：AMAT各業務別營收佔比
+
+資料來源：AMAT，中信投顧整理
+
+圖表三：AMAT各區域別營收佔比
+
+資料來源：AMAT，中信投顧整理
+
+### Page 3
+
+【中信投顧投資分析報告】 
+【中信投顧投資分析報告】 
+【中信投顧投資分析報告】 
+美股個股報告
+
+2026 / 12/ 09
+
+3 
+圖表四：財報與財測、市場預期差異
+
+資料來源：Bloomberg，中信投顧整理及預估
+
+圖表五：財測與市場預期差異
+
+資料來源：Bloomberg，中信投顧整理及預估
+
+圖表六：季度財報與預估差異
+
+資料來源：Bloomberg，中信投顧整理及預估
+
+圖表七：年度財報與預估差異
+
+資料來源：Bloomberg，中信投顧整理及預估
+
+### Page 4
+
+【中信投顧投資分析報告】 
+【中信投顧投資分析報告】 
+【中信投顧投資分析報告】 
+美股個股報告
+
+2026 / 12/ 09
+
+4 
+PER Band                                  PBR Band
+
+---
+## Document 255: BoE holds rates in a 5-4 split decision
 
 Source PDF: all report pdf/BoE holds rates in a 5-4 split decision.pdf
 Report source: 渣打銀行 (Market Watch)
@@ -1903,7 +2077,126 @@ WS Global CIO Office | 18 December 2026
 8
 
 ---
-## Document 343: Morgan Stanley IT Hardware Outlook
+## Document 271: CEE & CCA week ahead_ Polish industrial output and Czech confidence figures
+
+Source PDF: all report pdf/CEE & CCA week ahead_ Polish industrial output and Czech confidence figures.pdf
+Report source: ING Think
+Date: 2026-12-18
+Pages: 4
+Extraction status: ok
+
+### Page 1
+
+Poland will release November industrial production,
+employment, wages and retail sales ﬁgures, while Czech
+December conﬁdence indicators are expected to show a
+modest deterioration in consumer and business sentiment
+
+Adam Antoniak and David Havrlant
+Polish industrial output is expected to strengthen despite energy cost pressures
+Poland: Industrial output expected to
+strengthen despite energy cost pressures
+Monday's industrial production ﬁgures are expected to show
+somewhat stronger, albeit still moderate, growth in November,
+supported by a more favourable calendar with one more working
+day than in November 2025. Following a weaker reading in October,
+industrial activity in November and December should beneﬁt from
+positive calendar eﬀects. Overall, activity growth in 4Q26 is likely to
+be broadly similar to that in the previous quarter. The main
+downside risk comes from surging wholesale electricity prices,
+which could prompt some manufacturers to postpone the
+fulﬁlment of less urgent orders.
+Your privacy is important
+At ING we respect your right to choose how your data is used.
+You can review and change your preferences at any time in
+our Cookie policy.
+Essential
+Performance Cookies
+Targeting Cookies
+Save preferences Accept all
+
+### Page 2
+
+Producer prices continue to edge higher, with annual growth likely
+to have exceeded 8% in November. However, this is unlikely to
+translate into signiﬁcant consumer price pressures, as
+manufacturers still have considerable scope to absorb higher costs
+through margin compression, given their elevated proﬁtability.
+Monday’s labour market data is expected to conﬁrm that
+conditions in the enterprise sector have stabilised recently, with
+employment declining by 0.7-0.8% YoY and wage growth hovering
+
+around 6% YoY. There are no signs of signiﬁcant wage pressure in
+the economy, suggesting that the risk of second-round inﬂation
+eﬀects from the recent surge in fuel prices remains contained.
+Overall, the labour market is not a source of upward inﬂation
+pressure.
+Tuesday brings the release of November retail sales data. Although
+higher petrol and diesel prices are taking a toll on household
+budgets, demand for some durable goods remains surprisingly
+
+resilient. Nevertheless, consumption growth has slowed throughout
+2026 and is likely to remain moderate in 2027 as well. Consumers
+are partly shielded from the surge in oil prices by temporary
+reductions in excise duty and VAT rates on fuels.
+Czech Republic: Consumer and business
+conﬁdence likely to have weakened in
+December
+Wednesday's sentiment indicators are expected to show that
+moderating nominal wage growth, along with the prospect of
+higher electricity and natural gas prices, likely weighed on
+
+consumer sentiment in December. Nevertheless, the softening
+should be relatively mild, as spenders have also beneﬁted from
+lower fuel prices.
+Likewise, we expect business sentiment to weaken slightly as the
+boost from pre-stocking prompted by the disruption in the Strait of
+Hormuz fades. At the same time, input costs continue to surge
+faster than ﬁrms can raise their ﬁnal prices, which is not exactly
+conducive to a festive mood.
+Your privacy is important
+
+At ING we respect your right to choose how your data is used.
+You can review and change your preferences at any time in
+our Cookie policy.
+Essential
+Performance Cookies
+Targeting Cookies
+
+### Page 3
+
+This publication has been prepared by ING solely for information purposes
+irrespective of a particular user's means, ﬁnancial situation or investment
+objectives. The information does not constitute investment recommendation,
+and nor is it investment, legal or tax advice or an oﬀer or solicitation to
+purchase or sell any ﬁnancial instrument.
+Read more
+Download
+Key economic events across CEE & CCA
+over the next two weeks
+Source: Reﬁnitiv, ING
+Share
+
+Your privacy is important
+At ING we respect your right to choose how your data is used.
+You can review and change your preferences at any time in
+our Cookie policy.
+Essential
+Performance Cookies
+Targeting Cookies
+
+### Page 4
+
+Your privacy is important
+At ING we respect your right to choose how your data is used.
+You can review and change your preferences at any time in
+our Cookie policy.
+Essential
+Performance Cookies
+Targeting Cookies
+
+---
+## Document 346: Morgan Stanley IT Hardware Outlook
 
 Source PDF: all report pdf/Morgan Stanley IT Hardware Outlook.pdf
 Report source: line報告備份
@@ -10742,7 +11035,7 @@ Stock Ratings are subject to change. Please see latest research for each company
 More reports @wechat: Hillwood2024
 
 ---
-## Document 364: Poland _ Strong growth, but deteriorating public finances (2026-11-25)
+## Document 367: Poland _ Strong growth, but deteriorating public finances (2026-11-25)
 
 Source PDF: all report pdf/Poland _ Strong growth, but deteriorating public finances (2026-11-25).pdf
 Report source: BNP Paribas
@@ -10978,656 +11271,1237 @@ Read its publications in our newsletters or find out more about the team and its
   SUBSCRIBE  MEET OUR ECONOMISTS
 
 ---
-## Document 368: Rates Spark_ Ending on a high
+## Document 411: WEEKLY WEBCAST_ Not Time Yet To Kiss Roaring 2020s Goodbye
 
-Source PDF: all report pdf/Rates Spark_ Ending on a high.pdf
-Report source: ING Think
-Date: 2026-12-17
+Source PDF: all report pdf/WEEKLY WEBCAST_ Not Time Yet To Kiss Roaring 2020s Goodbye.pdf
+Report source: researchmail轉寄
+Date: 2026-12-16
 Pages: 3
 Extraction status: ok
 
 ### Page 1
 
-This is probably the last Rates Spark for 2026. That is unless
-something kicks oﬀ in the coming weeks that we feel
-compelled to cover. Barring that, we'll be back in early
-January. Wishing you all the best for the holidays, and, of
-course, for 2027
-Padhraic Garvey, CFA
-Curve and dynamics ahead, and some
-themes as we turn the year
-The Federal Reserve and the European Central Bank hiked rates by
-25bp, while the Bank of England held. But the big issue as we close
+From:    Yardeni QuickTakes <yardeni-research@ghost.io>
+Subject: WEEKLY WEBCAST: Not Time Yet To Kiss Roaring 2020s Goodbye
+Date:    2 days ago
+WEEKLY WEBCAST: Not Time Yet To Kiss Roaring 2020s Goodbye
 
-out 2026 is that all three intend to remain on a hawkish tack as we
-start 2027. While this provides some comfort for the back end of
-the curve, there is also ongoing unease about where inﬂation rates
-are printing. This unease is set to persist for at least another few
-months.
-We think the 10yr yield will trade in the 5-5.25% range in the ﬁrst quarter of
-2027 but then steepen from the front end as inﬂation eases
-Your privacy is important
-At ING we respect your right to choose how your data is used.
+YARDENI QUICKTAKES
+WEEKLY WEBCAST: Not Time
+Yet To Kiss Roaring 2020s
+Goodbye
+By Ed Yardeni • 16 Dec 2026
+View in browser
 
-You can review and change your preferences at any time in
-our Cookie policy.
-Essential
-Performance Cookies
-Targeting Cookies
-Save preferences Accept all
+Investors’ confidence may be shaken, but Ed and Elias remain confident
+in the continuation of the bullish Roaring 2020s scenario. Today, they
+reiterate the forecast for continued economic strength supported by
+consumer spending (thank the Boomers), capital spending (thank AI), and
+the government’s interest outlays. Recent events don’t change that
+economic scenario. Accordingly, the Roaring 2020s remains their base-
+case outlook with a 70% subjective probability. … The other 30% odds is
 
 ### Page 2
 
-Meanwhile, the US 2/5yr segment ﬂipped negative brieﬂy over the
-past few days. That’s a key metric. When the 5yr yield trades below
-the 2yr yield, it typically indicates that the end of the rate-hiking
-cycle is anticipated. The level of the 2yr yield is discounting two or
-three hikes to come, while the richness of the 5yr points to
-subsequent rate cuts. We think the Fed will have switched to cutting
-rates by the turn of 2027 into 2028.
-The 5/10yr segment is really dictated by the direction of the 10yr
-
-yield, which has been lower overall since hitting highs in October.
-Most of the fall in the 10yr yield came from a decline in inﬂation
-expectations and does not necessarily reﬂect growth angst per se.
-It's true that the slide in stocks could point to concerns about
-growth. But so far, we see it more as a reassessment of AI-related
-valuations than anything material in terms of growth.
-At the same time, it's true that a ﬂatter curve can be consistent
-
-with a growth slowdown, and an inverted curve has often
-foreshadowed a recession. Our impression is that the US is a 2-3%
-growth economy now and through 2027, with growth more likely
-to be around the middle of that range. Elements of US growth
-remain robust, but growth continues to be led by high-income
-household spending and tech investment. This is driving up
-imports, which is a drag on overall activity, while contributing to
-elevated inﬂation, which has put upward pressure on borrowing
-
-costs. That, in turn, is curbing the scope for faster growth, but not
-necessarily pushing the economy into recession.
-In fact, we suspect that the curve will mostly steepen through 2027,
-initially from the back end as inﬂation remains sticky to the upside.
-The 10yr yield is set to trade in the 5-5.25% range in the ﬁrst
-quarter of 2027. But later, the curve should steepen from the front
-end, as inﬂation eventually eases (we think in the second quarter of
-
-2027), ultimately allowing room for the Fed to cut rates by the end
-of 2027.
-We also note that US break-even inﬂation rates are remarkably
-benign. The 10yr is holding in the 2.1% area, and the 1yr and 2yr
-rates are in the 1.5-2% area. While technical factors and market
-Your privacy is important
-At ING we respect your right to choose how your data is used.
-You can review and change your preferences at any time in
-our Cookie policy.
-Essential
-Performance Cookies
-
-Targeting Cookies
+assigned to a catch-all bucket of negative outcomes. Today, Ed and Elias
+also update their Worry List as a routine exercise in due diligence, not
+because the list looms graver. Indeed, some worries have diminished
+lately.
+🔒
+Exclusive Early Access for Paid Members: Below, you'll find Dr. Ed's
+latest webcast. Paid members can enjoy immediate access to the
+video. This content will become available to the public at a later
+date—don't miss out on early insights, consider upgrading today!
 
 ### Page 3
 
-anomalies can generate spurious breakevens at times, the fact
-remains that these are really low breakevens. In fact, they are so
-low that there is likely to be only upside from here. That's another
-reason to be cautious on bonds as we approach the turn of the
-year. The time will come to get long. Not just yet, though.
-Rates Daily
-Content Disclaimer
-This publication has been prepared by ING solely for information purposes
-irrespective of a particular user's means, ﬁnancial situation or investment
-
-objectives. The information does not constitute investment recommendation,
-and nor is it investment, legal or tax advice or an oﬀer or solicitation to
-purchase or sell any ﬁnancial instrument.
-Read more
-DownloadShare
-Your privacy is important
-At ING we respect your right to choose how your data is used.
-You can review and change your preferences at any time in
-our Cookie policy.
-Essential
-Performance Cookies
-Targeting Cookies
+Yardeni QuickTakes © 2026 – Unsubscribe
 
 ---
-## Document 492: グローバル経済・金利ウォッチ (2026-11-20)
+## Document 446: 【成熟市場債市攻略】成熟市場債市分化，基本面此消彼長
 
-Source PDF: all report pdf/グローバル経済・金利ウォッチ (2026-11-20).pdf
-Report source: Sony FG
-Date: 2026-11-20
+Source PDF: all report pdf/【成熟市場債市攻略】成熟市場債市分化，基本面此消彼長.pdf
+Report source: CTBC
+Date: 2026-12-04
+Pages: 3
+Extraction status: ok
+
+### Page 1
+
+不做任何擔保，如有錯漏或疏忽，本行並不負任何法律責任。任何人因信賴此等資料而做出或改變投資決策，應審慎衡量本身之需求及投資之風險，並就投
+資結果自行負責。未經本公司許可，本資料及訊息不得逕行抄錄、翻印或另作派發。本行以上市場資訊與分析，不涉及特定投資標的之建議。
+成熟市場債市分化，基本面此消彼長
+分析師／林祐安
+研究範疇／美歐投資級債／美歐非投資級債
+成熟市場債投資攻略
+出 刊 日 : 2026/12/4
+歐洲投資級企業獲利強健，利
+息成本短期難改善
+熱門議題 / 投資關鍵
+《股市震盪連累利差表現，聚焦基本面》
+過去一個月隨著股市劇烈波動，企業信用利差也
+隨之擴大，美投資級債信用利差的單月波動幅度
+創下今年3月以來新高，但美投資等級債利差仍接
+近全球金融危機後第23個百分位，相較歷史水準
+仍低。同時超大規模資料中心的利差仍較美投資
+級債大盤寬許多，甚至Aa評級的Meta利差比平均
+Baa評級還寬，而Baa級的甲骨文利差比平均Ba評
+級寬，除了市場對AI債務擔憂影響情緒外，發債
+規模大增影響技術面也是主要原因。
+
+市場投資展望
+資產 1Q27看法 投資展望
+全球投資級債指數 正向 / 5.25 長期投資人可考慮鎖利取得豐沛孳息
+美國投資級債指數 正向 / 5.70 長期投資人可考慮鎖利取得豐沛孳息
+歐洲投資級債指數 正向 / 4.10 長期投資人可考慮鎖利取得豐沛孳息
+全球非投資級債指數 中性 / 7.30 聚焦貨幣政策與企業債信變化，預期指數表現以孳息為主
+美國非投資級債指數 正向/ 7.50 信評BB級以上之中大型企業債較為穩健
+歐洲非投資級債指數 中性 / 6.00 違約率中期有望緩解，以現金流穩健發行人為主
+• 股市震盪連累利差表現，聚焦
+基本面
+• 投資級債債務槓桿的上升集中
+而非普遍
+• AI產業鏈信用基本面具充足緩
+衝；非投資級債風險分布並不
+平均
+P1
+P2
+P3
+重點摘要
+• 美投資級債信用利差的單月
+波動幅度創下今年3月以來新
+高，但相較歷史水準仍低
+本月關鍵圖表
+1
+資料來源：美銀美林，2026/11；中國信託商業銀行整理，2026/11
+美銀經理人調查
+認為全球通膨將上行的比例%
+
+### Page 2
+
+不做任何擔保，如有錯漏或疏忽，本行並不負任何法律責任。任何人因信賴此等資料而做出或改變投資決策，應審慎衡量本身之需求及投資之風險，並就投
+資結果自行負責。未經本公司許可，本資料及訊息不得逕行抄錄、翻印或另作派發。本行以上市場資訊與分析，不涉及特定投資標的之建議。
+重點摘要 《投資級債債務槓桿的上升集中而非普遍》
+由於預期明年AI相關資本支出仍將持續推動發債規
+模，相關產業鏈技術面逆風仍將持續，即使AI產業
+鏈目前利差具相對價值，價格應不會那麼快回歸。
+自整體美投資級債資產負債表來看，美國大型企業
+基本面依然穩健，主要受惠於強勁的獲利成長以及
+超大規模資料中心之外的其他企業持續穩健的資產
+負債表管理；第三季美投資級債營收和EBITDA(息
+稅折舊攤銷前淨利)分別年增11%和15%，其中超大
+規模資料中心的 EBITDA成長24%，而大宗商品產
+業也相當亮眼，EBITDA成長21%，不過兩者的資產
+負債表狀況截然不同，超大規模資料中心今年債務
+飆升221%，資本支出增加93%，而大宗商品發行
+
+人的債務僅增加2%，資本支出增加3%，推論大宗
+商品價格的復甦將直接轉化為更強勁的信用指標。
+除去超大規模資料中心以外，美投資級債發行人的
+債務成長與過去三年來的趨勢大致相同，反映美投
+資級債發行人當中債務槓桿的上升集中而非普遍。
+整體而言，目前多數機構普遍預期美投資級債發行
+人2027年獲利成將放緩，但如果人工智慧相關發行
+機構以外的債務未大幅擴張，溫和獲利成長仍應能
+支撐整體美投資級債信用指標；此外美銀最新經理
+人調查顯示，32%經理人預期未來一年通膨下降，
+為2024年10月以來最低通膨預期，若通膨下降也有
+助緩解利率上行壓力。
+2
+• 除去超大規模資料中心以外，
+債務成長與過去三年來的趨
+勢大致相同，反映發行人債
+務槓桿的上升集中而非普遍
+資料來源：摩根大通，2026/11，中國信託商業銀行整理，2026/11
+債務增加相當集中在特定產業
+財務指標年變動%
+整體美投資級債
+超大規模資料中心
+大宗商品產業
+營收 息稅折舊攤銷前淨利 總債務 資本支出
+
+### Page 3
+
+不做任何擔保，如有錯漏或疏忽，本行並不負任何法律責任。任何人因信賴此等資料而做出或改變投資決策，應審慎衡量本身之需求及投資之風險，並就投
+資結果自行負責。未經本公司許可，本資料及訊息不得逕行抄錄、翻印或另作派發。本行以上市場資訊與分析，不涉及特定投資標的之建議。
+重點摘要
+• 高利率持續下信用基本面都
+已出現分化，如CCC等級的
+償債能力指標顯著疲弱
+• 非投資級債風險分布並不平
+均，建議避開CCC等級
+《AI產業鏈信用基本面具充足緩衝》
+雖然AI相關資本支出增長在未來幾年預期將持續，
+將對產業鏈信用基本面造成壓力，不過目前為止超
+大規模資料中心信用指標仍遠優於其他美投資級債
+企業，包括淨槓桿率不到其他發行人的三分之一，
+利息覆蓋率也超過其他發行人的四倍，即使未來因
+資本支出持續擴張拖累信用指標，仍應有足夠緩衝；
+研判未來風險在債務和資本支出成長率超過獲利年
+增，並耗盡目前較大的緩衝空間，在總體經濟環境
+維持溫和成長且聯準會升息並不激進且結合AI產業
+展望佳之下，預期這種可能性不高，不過AI產業鏈
+
+2027年債信指標應仍將隨著債務成長略有小幅惡化，
+但應不致外溢為整體美投資級債基本面問題。
+《非投資級債風險分布並不平均》
+非投資級債在高利率持續下信用基本面出現分化，
+CCC等級的償債能力指標顯著疲弱，美國與歐洲
+CCC等級的利息保障倍數均已低於一倍；從市場價
+格來看，在高利美國1-3年期CCC級債券中，賤售債
+券(信用利差大於1000基點)佔比超過50%，為自
+2018年以來最高比率，上述或可能加大2027年違
+約壓力；所幸相較CCC等級，B級的賤售債券比率為
+4.1%，而長期平均為6.7%，中位數為2.6%，B級賤
+售債券為0.2%，平均為2.4%，中位數為0.1%，反
+映信用風險主要集中在CCC等級。另一方面衡量整
+體非投資級債風險仍是歐洲較美國為高，總體經濟
+環境部分風險在於歐洲更依賴能源、財政問題與明
+年法國總統大選等政經紛擾或添市場變因，債信基
+本面原因包括歐洲的債務到期牆明顯，且歐洲非投
+資級債的市場利率與2028年前到期債券的票面利率
+差距大於美非投資級債，反映再融資壓力更鉅。
+
+資料來源：摩根大通，2026/11，中國信託商業銀行整理，2026/11
+美投資級債信用指標
+AI產業鏈信用指標優於其他美投資級債發行人
+總槓桿(倍)
+淨槓桿(倍)
+利息覆蓋率(倍)
+股利發放率(%)
+超大規模
+資料中心
+超大規模 超大規模 超大規模
+資料中心除外 資料中心年增 資料中心除外年增差距
+
+---
+## Document 462: 【歐洲攻略】景氣與獲利溫和成長支撐歐股行情，惟估值擴張受限
+
+Source PDF: all report pdf/【歐洲攻略】景氣與獲利溫和成長支撐歐股行情，惟估值擴張受限.pdf
+Report source: CTBC
+Date: 2026-11-25
+Pages: 6
+Extraction status: ok
+
+### Page 1
+
+不做任何擔保，如有錯漏或疏忽，本行並不負任何法律責任。任何人因信賴此等資料而做出或改變投資決策，應審慎衡量本身之需求及投資之風險，並就投
+資結果自行負責。未經本公司許可，本資料及訊息不得逕行抄錄、翻印或另作派發。本行以上市場資訊與分析，不涉及特定投資標的之建議。
+景氣與獲利溫和成長支撐歐股行
+情，惟估值擴張受限
+歐洲投資攻略
+出 刊 日 : 2026/11/24
+熱門議題 / 投資關鍵
+市場投資展望
+資產 4Q26看法 投資展望
+德國10年期殖利率 3.20%
+德國十年期公債殖利率自9月一度突破3.6%後回落，主因在於能源價格自
+高檔拉回、股市波動加大促使資金流入安全資產。2027年德國公債淨供
+給預期增加、歐洲央行尚有升息空間，4Q26~1Q27十年債利率預估將維
+持在3%以上
+道瓊歐洲50指數 中立 歐企獲利延續成長支撐歐股行情，惟增速放緩與政治變數限制估值擴張
+新歐股市 中立 新歐股市受政治因素與資金制約，展望中立
+• 歐元區第三季經濟維持韌性，
+2027年經濟預估溫和成長 P2-3
+
+• 歐央行長繼任人選以德科斯呼
+聲高；歐元區通膨居高，12月
+預估再升息一碼
+P4
+• 歐企獲利延續成長，惟增速放
+緩與政治變數限制估值擴張 P5
+• 新歐股市受政治因素與資金制
+約，展望中立 P6
+重點摘要
+1
+分析師／林亞瑱
+研究範疇／歐洲總經政策與市場分析
+《景氣與獲利溫和成長支撐歐股，惟估值擴張受限》
+2027年歐元區經濟預估溫和成長，西班牙與德國
+表現優於義大利與法國。受通膨居高影響，預估歐
+央2026年12月將再升息一碼，其後取決於通膨狀
+況不排除2027年3月再升一碼的可能，惟二次通膨
+效應有限，預估本輪升息政策利率高點將落在
+2.75%~3.0%，其後轉為觀望。2027年道瓊歐洲
+600企業獲利年增率預估放緩至高個位數。歐股有
+望受惠資金在AI與非AI輪動下尋求多元配置需求，
+輔以企業獲利成長，歐股行情仍可期，惟獲利增速
+放緩及法國大選帶來的不確定性，將限制估值擴張，
+歐股展望中立。
+資料來源：高盛，2026/11，中國信託商業銀行整理，2026/11。
+本月關鍵圖表
+2027年歐洲企業獲利增速預估將放緩
+
+道瓊歐洲600企業獲利年增率(%)
+平均:
+6.4%
+→預測
+
+### Page 2
+
+不做任何擔保，如有錯漏或疏忽，本行並不負任何法律責任。任何人因信賴此等資料而做出或改變投資決策，應審慎衡量本身之需求及投資之風險，並就投
+資結果自行負責。未經本公司許可，本資料及訊息不得逕行抄錄、翻印或另作派發。本行以上市場資訊與分析，不涉及特定投資標的之建議。
+重點摘要
+2
+• 歐元區第三季經濟維持韌性，
+主要經濟體表現分歧。
+• 冬季消費動能可能面臨壓力。
+資料來源：Bloomberg，1Q25~3Q26，中國信託商業銀行彙整，2026/11。
+歐元區3Q26經濟維持韌性但強弱有別
+《歐元區第三季經濟維持韌性，2027年經濟預估
+溫和成長》
+2026年第三季歐元區實質GDP季增0.4%，若扣除
+愛爾蘭則季增0.2%，整體經濟仍維持韌性，惟主
+要經濟體表現分歧。西班牙與德國經濟成長支撐
+區域景氣，抵銷義大利成長停滯及法國經濟萎縮
+的拖累。其中，法國今年以來受到出口及固定投
+資疲弱影響，經濟承壓。
+展望短期景氣，隨著消費者信心轉弱、大額消費
+意願下降，冬季能源價格上漲的成本將陸續反映
+在消費者端，進而侵蝕家庭實質購買力，加上借
+
+貸成本偏高及融資條件趨緊，可能對冬季消費動
+能構成壓力。
+歐元區及四大經濟體GDP成長率(季比%)
+-0.2
+0
+0.2
+0.4
+0.6
+0.8
+1Q25 2Q25 3Q25 4Q25 1Q26 2Q26 3Q26
+德 法 義 西 歐元區(%)
+歐元區冬季消費動能預估將承壓
+歐元區消費成長驅動因子
+消費成長
+ECB預測
+勞動所得與移轉收入
+其他收入
+金融財富
+通膨財富損失
+實質長期利率
+消費信心
+過去衝擊的誤差修正
+常數項
+(%，季比) (%，季比)
+資料來源：高盛證券，2026/11，中信託商業銀行彙整，2026/11。
+
+### Page 3
+
+不做任何擔保，如有錯漏或疏忽，本行並不負任何法律責任。任何人因信賴此等資料而做出或改變投資決策，應審慎衡量本身之需求及投資之風險，並就投
+資結果自行負責。未經本公司許可，本資料及訊息不得逕行抄錄、翻印或另作派發。本行以上市場資訊與分析，不涉及特定投資標的之建議。
+重點摘要
+3
+• 2027年歐元區經濟預估溫和
+成長，法國展望弱。
+資料來源：高盛證券，2026/11，中信託商業銀行彙整，2026/11。
+2027年歐元區經濟預估溫和成長，法國展望弱
+GDP成長率預測(%)
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+歐元區 德國 法國 義大利 西班牙
+2026 2027(%)
+展望2027年，歐元區各國景氣表現預估仍將有所
+差異。西班牙受惠於就業市場穩健及服務業擴張，
+經濟表現預估持續優於整體歐元區；德國經濟則
+受惠於國防與基礎建設等財政支出挹注。反觀法
+國，總統大選及可能隨之而來的國會改選將增添
+政治不確定性，加上政府面臨嚴峻的財政壓力，
+預估2027年經濟成長將落後其他三大經濟體。
+
+### Page 4
+
+不做任何擔保，如有錯漏或疏忽，本行並不負任何法律責任。任何人因信賴此等資料而做出或改變投資決策，應審慎衡量本身之需求及投資之風險，並就投
+資結果自行負責。未經本公司許可，本資料及訊息不得逕行抄錄、翻印或另作派發。本行以上市場資訊與分析，不涉及特定投資標的之建議。
+重點摘要
+4
+• 歐洲央行行長繼任人選，西
+班牙央行前行長德科斯呼聲
+高，預期既有政策路線大致
+延續，對市場影響有限。
+• 歐元區通膨居高，強化2026
+年12月歐洲央行再次升息的
+可能性。
+《歐央行長繼任人選，前西班牙行長德科斯呼聲高》
+歐洲央行行長拉加德將於2027年2月7日提前卸任，
+歐盟理事會已啟動繼任人選遴選程序，目標於
+2026年底前敲定接班人。目前市場呼聲最高的人
+選包括西班牙央行前行長德科斯與荷蘭央行前行
+長諾特，其中德科斯已獲德國支持，被視為最有
+機會出線的人選。兩人在貨幣政策立場上有所差
+異，諾特相對偏鷹，傾向及早採取行動抑制通膨
+風險；德科斯則較為溫和，偏向循序漸進調整政
+策。不過，無論最終由誰接掌歐洲央行，預期既
+
+有政策路線大致延續，對市場影響有限。
+《歐元區通膨居高，強化12月再次升息的可能性》
+歐元區10月CPI年增率由前月的3.8%升至4%，能
+源通膨年增率升至21%為驅動主因。能源成本上
+升傳導至機票價格，推升核心CPI年增率由2.5%
+升至2.6%。
+2026年第四季整體通膨率平均預估將維持在4%以
+上。歐洲正進入冬季供暖需求旺季，加上天然氣
+庫存水位偏低，冬季天然氣價格預料將維持高檔，
+並 可 能 進 一 步 推 升 2027 年 初 零 售 能 源 價 格 ，
+1Q27通膨壓力仍高。由於歐元區通膨高於歐洲央
+行9月基本情境預測，本行預估歐洲央行12月會議
+將再升息一碼，將存款機制利率調升至2.75%。
+2027年後續利率走向取決於能源價格及通膨發展，
+不排除3月會議仍有再升息一碼的可能性。惟考量
+能源價格上漲對其他經濟領域的傳導效應有限，
+預估本輪升息政策利率高點將落在2.75%~3.0%，
+其後央行將轉為觀望。
+人選 西班牙 德科斯 荷蘭 諾特
+背景
+目前執掌國際清算銀
+行(BIS)，曾任西班牙
+
+央行行長、巴塞爾銀
+行監理委員會主席
+曾任荷蘭央行行長、
+金融穩定委員會
+(FSB)主席
+貨幣政策 溫和鴿派 較為鷹派
+對高負債
+國的態度
+較願意動用工具維穩，
+前提是須遵守財政紀
+律
+央行無法取代健全
+財政政策，反對輕
+易為高負債國解套
+資料來源：Bloomberg，中信託商業銀行彙整，2026/11。
+歐洲央行行長潛在繼任人選
+
+### Page 5
+
+不做任何擔保，如有錯漏或疏忽，本行並不負任何法律責任。任何人因信賴此等資料而做出或改變投資決策，應審慎衡量本身之需求及投資之風險，並就投
+資結果自行負責。未經本公司許可，本資料及訊息不得逕行抄錄、翻印或另作派發。本行以上市場資訊與分析，不涉及特定投資標的之建議。
+重點摘要
+5
+• 11月份以來歐股上沖下洗，
+走勢震盪。
+• 2027年歐洲企業獲利延續成
+長，惟獲利增速放緩與政治
+變數限制估值擴張。
+《11月份以來歐股上沖下洗，走勢震盪》
+11月以來歐洲股市先揚後抑。上半月受資金轉進
+價值與防禦性類股帶動，旅遊、金融及公用事業
+類股上漲，推升道瓊歐洲600指數一度改寫歷史新
+高。然而，下半月隨黃仁勳辭去輝達執行長職務、
+代理執行長稱未來AI融資審核趨嚴，以及美國進
+一步擴大AI管制範圍，市場對AI成長動能與融資
+的疑慮升溫，科技與基本資源類股領跌，拖累道
+瓊歐洲600指數11/16~11/20當週回檔5.8%，創
+2025年4月以來最大單週跌幅。不過，11/23出現
+戲劇性發展，輝達宣布黃仁勳回任執行長，暫時
+
+解除了輝達的領導層疑慮、支撐市場信心回穩。
+總計11月以來歐股下跌1.5%(統計至11/23)。
+《2027年歐洲企業獲利延續成長，惟獲利增速放
+緩與政治變數限制估值擴張》
+3Q26財報公布近尾聲，根據LSEG I/B/E/S(11/19)
+統計，道瓊歐洲600企業3Q26獲利預估年增率上
+修至24.6%，產業表現分歧，科技、公用事業、
+核心消費與能源股獲利優於預期幅度較高，非核
+心消費、基本資源與工業類股則表現落後，反映
+能源成本上升壓抑非必需消費並推升工業營運成
+本。全年來看，市場預估2026年歐洲企業獲利成
+長約二成，惟受能源與原物料產業獲利高基期影
+響，2027年獲利增速預估放緩至高個位數。展望
+2027年，歐股有望受惠資金在AI與非AI輪動下尋
+求多元配置需求，輔以企業獲利成長，歐股行情
+仍可期，惟獲利增速放緩及法國大選帶來的不確
+定性，將限制估值擴張，展望中立。
+資料來源：高盛，2026/11，中國信託商業銀行整理，2026/11。
+2027年歐洲企業獲利增速預估將放緩
+道瓊歐洲600企業獲利年增率(%)
+
+平均:
+6.4%
+→預測
+
+### Page 6
+
+不做任何擔保，如有錯漏或疏忽，本行並不負任何法律責任。任何人因信賴此等資料而做出或改變投資決策，應審慎衡量本身之需求及投資之風險，並就投
+資結果自行負責。未經本公司許可，本資料及訊息不得逕行抄錄、翻印或另作派發。本行以上市場資訊與分析，不涉及特定投資標的之建議。
+重點摘要
+• 新歐股市受政治因素與資金
+制約，展望中立。
+6
+《新歐股市受政治因素與資金制約，展望中立》
+MSCI新興歐洲指數11月以來下跌3.7%，波蘭股
+市因原油、銅價回檔拖累能源與原物料類股下跌，
+加上美元升值、新興貨幣走貶，拖累新歐指數表
+現。不過，相較於高度集中AI的新亞股市與受國
+內大選結果干擾的拉美股市，新歐指數回檔幅度
+相對較輕(統計至11/23)。
+展望2027年，波蘭經濟成長具韌性、表現優於歐
+元區但較2026年放緩，民間消費仍具支撐，惟隨
+歐盟復甦基金資金於2026年達高峰，2027年投資
+成長動能預估減弱，企業獲利增速亦放緩；另
+2027年第四季國會大選，執政聯盟與反對派圍繞
+憲法法庭的爭議，突顯大選可能帶來的政治風險。
+
+土耳其隨央行貨幣政策限制程度降低及內需復甦，
+經濟成長可望加速，惟市場面臨資金與匯率風險，
+MSCI因市場透明度及股票流通性疑慮，凍結土耳
+其指數部分調整，儘管預期被降級可能性不高，
+然不確定性仍可能影響外資配置意願。此外，通
+膨仍高且降息使利差優勢收窄，土耳其里拉仍有
+緩步貶值壓力。綜上，新興歐洲股市展望中立。
+2027年波蘭經濟增速放緩，
+土耳其經濟回溫但高通膨
+資料來源：IMF，2026/10，中國信託商業銀行整理，2026/11。
+新歐經濟成長率與通膨率預測(%)
+3.4 2.5 3.2 2.8 2.7 3.6
+31.2
+26.5
+0
+5
+10
+15
+20
+25
+30
+35
+2026 2027 2026 2027
+GDP成長率 通膨率
+波蘭 土耳其
+(%)
+
+---
+## Document 503: フィリピン､サラ副大統領の弾劾罷免で次期大統領選の構図は一変 ～マルコス氏には追い風も､ドゥテルテ家の影響力は残り､政局_d1528f5b
+
+Source PDF: all report pdf/フィリピン､サラ副大統領の弾劾罷免で次期大統領選の構図は一変 ～マルコス氏には追い風も､ドゥテルテ家の影響力は残り､政局_d1528f5b.pdf
+Report source: DLRI
+Date: 2026-12-18
+Pages: 6
+Extraction status: ok
+
+### Page 1
+
+Asia Trends
+
+2026年 12月 18日
+
+1/6 
+フィリピン､サラ副大統領の弾劾罷免で次期大統領選の構図は一変 
+～マルコス氏には追い風も､ドゥテルテ家の影響力は残り､政局の不透明感はむしろ高まる～ 
+ 経済調査部 主席エコノミスト  西濵 徹 
+（℡：050-5474-7495）
+
+（要旨） 
+○ フィリピン国会の上院（元老院）は 12月 17日、弾劾裁判所としてサラ・ドゥテルテ＝カル
+ピオ副大統領に対する有罪評決を下し、同氏の罷免、及び将来にわたる公職就任の禁止を決
+定した。同国において副大統領が弾劾罷免されるのは初めてとなる。サラ氏は 2028年の次期
+大統領選の最有力候補と目されてきたものの、司法判断などを通じて評決が覆されない限り、
+出馬することはできなくなった。 
+○ 2022年の大統領選で選挙連合を結成したマルコス家とドゥテルテ家は、政権内の主導権争い
+や外交・安全保障政策を巡る姿勢の相違などを背景に関係が悪化してきた。昨年の弾劾訴追
+は最高裁の違憲判断を受けて棚上げされたものの、今年５月に下院（代議院）が再び弾劾訴
+追を決定し、資産形成及び申告を巡る問題が有罪評決の決め手となった。ただし、有罪 15票
+は上院が定めた 14票を上回る一方、定数（24議席）を基準とする 16票を下回っており、憲
+法解釈を巡る司法判断には不透明感が残る。 
+○ サラ氏の失脚はマルコス大統領の後継戦略に追い風となるが、同陣営に有力な後継候補は固
+まっていない。一方、ドゥテルテ家は依然強固な支持基盤を有しており、サラ氏が「キング
+メーカー」として次期大統領選の行方を左右する可能性もある。当面は後任副大統領の人選
+がマルコス氏の後継戦略を占う試金石となる。今後は後継争いや政界再編の動きが活発化す
+ることで経済政策の遂行が阻害される懸念があるほか、次期政権の外交方針も見通せない。
+今回の弾劾罷免を経て、同国の政局を巡る不透明感はかえって高まったと捉えられる。
+
+【弾劾裁判所がサラ副大統領の弾劾罷免を決定、2028年の次期大統領選への出馬は困難に】 
+フィリピン国会の上院（元老院）は 12月 17日、弾劾裁判所としてサラ・ドゥテルテ＝カルピオ
+副大統領に対する有罪評決を下し、同氏の罷免及び将来にわたる公職就任の禁止を決定した。裁判
+官を務めた上院議員 20人による評決の結果は、有罪 15票、無罪４票、棄権１票となり、有罪票は
+必要とされる３分の２以上（14票）を上回った。フィリピンにおいて、副大統領が弾劾裁判を通じ
+て罷免されるのは初めてであり、同国の政治史において極めて異例の事態となった。 
+サラ氏は、ドゥテルテ前大統領の長女であり、2022年の大統領選に際して、マルコス大統領と選
+
+### Page 2
+
+2/6 
+挙連合を結成し、副大統領に当選した。しかし、その後は両氏の関係が急速に悪化、今年２月には
+早くも 2028年の次期大統領選への出馬を表明していた。世論調査においても、同氏は他の有力候
+補を大きく引き離して首位を維持しており、次期大統領の最有力候補と目されてきた。 
+今回の評決は即時に効力を発するため、司法判断などを通じて評決が覆されない限り、同氏は次
+期大統領選に出馬することができない。結果、約１年半後に迫る次期大統領選の構図が大きく変化
+することは避けられない。
+
+【2022年の大統領選で圧勝を収めたマルコス家とドゥテルテ家の政治連合は早々に瓦解】 
+2022年の大統領選では、北部ルソン島を地盤とするマルコス家と、南部ミンダナオ島を地盤とす
+るドゥテルテ家が「ユニチーム（UniTeam）」と称する選挙連合を結成し、圧勝を収めた。両家が地
+域的に相互補完関係にある強固な支持基盤を有していたことに加え、当時のドゥテルテ政権が高い
+支持率を維持していたことも追い風になったと考えられる。 
+しかし、両家による政治連合は、政権発足直後から綻びをみせ始めた。背景には、政権内におけ
+る主導権争いに加え、2028年の次期大統領選を見据えた後継争いがあったとされる。さらに、ドゥ
+テルテ前政権が中国との関係強化を重視したのに対し、マルコス現政権は米国との同盟関係の強化
+に舵を切るなど、外交・安全保障政策を巡る姿勢の相違も鮮明になった。 
+こうしたなか、副大統領府及びサラ氏が教育相を兼任していた教育省における機密費の使途を巡
+る問題が浮上した。マルコス大統領の従弟であるマルティン・ロムアルデス氏が当時議長を務めて
+いた国会下院（代議院）とサラ氏との対立が深まるなか、サラ氏は 2024年６月に教育相などの辞
+任を表明し、マルコス政権との決別を鮮明にした。また、同氏は同年 11月、自身が殺害された場
+合にはマルコス大統領夫妻及びロムアルデス氏を殺害するよう、第三者に依頼した旨の発言を行い、
+両家の対立は一段と激化した（注１）。 
+加えて、フィリピン当局は 2025年３月、ドゥテルテ前大統領が大統領在任中などに進めた違法
+薬物撲滅政策を巡り、「人道に対する犯罪」の容疑で国際刑事裁判所（ＩＣＣ）が発付した逮捕状に
+基づき、同氏を逮捕し、オランダ・ハーグに移送した。サラ氏は父親の逮捕及び移送を巡ってマル
+コス政権を強く非難するなど、両家の関係修復は一段と困難になった。
+
+【最高裁による違憲判断を経て２度目の弾劾訴追、資産形成を巡る疑惑が罷免の決め手に】 
+サラ氏に対する弾劾訴追を巡っては、代議院が 2025年２月、機密費の不正使用疑惑やマルコス
+大統領らに対する殺害予告などを理由に弾劾訴追を決定した（注２）。その後、元老院は同年６月に
+弾劾裁判所を設置したものの、訴追手続きの適法性などを確認するため、弾劾訴追案を代議院に差
+
+注１ 2024年 11月 25日付レポート「フィリピン､マルコス家とドゥテルテ家の対立は不穏な流れに発展」 
+  （https://www.dlri.co.jp/report/macro/391970.html） 
+注２ 2025年２月６日付レポート「フィリピン･サラ副大統領は弾劾裁判へ､中間選挙は激化必至の情勢」 
+  （https://www.dlri.co.jp/report/macro/413990.html）
+
+### Page 3
+
+3/6 
+し戻した。 
+さらに、最高裁判所は同年７月、同一の公職者に対する弾劾手続きを１年以内に複数回開始する
+ことを禁じた憲法の規定に抵触することに加え、適正手続きが保障されていなかったことを理由に、
+弾劾訴追を違憲、無効とする判断を下した。これを受けて、元老院は同年８月に弾劾訴追案を事実
+上棚上げした。最高裁は今年１月、代議院による再考の申し立てを退け、違憲判断が確定した。た
+だし、最高裁の判断は訴追内容そのものについてサラ氏の責任を否定するものではなく、憲法が定
+める期間の経過後に再び弾劾訴追を行う余地が残された。 
+このため、市民団体などが代議院に対してサラ氏の弾劾をあらためて申し立てるなど、再度の弾
+劾訴追に向けた動きが活発化した。代議院は今年５月、弾劾訴追に足る正当な理由があると認定し
+た上で、圧倒的な賛成多数で弾劾訴追案を可決した（注３）。今回の訴追理由は、①機密費の不正使
+用、②出所を合理的に説明できない資産の蓄積、③収賄、④マルコス大統領らに対する殺害予告、
+の４項目とされた。これを受けて、元老院は７月に弾劾裁判を開始した（注４）。 
+弾劾裁判では、金融機関や税務当局の関係者などによる証言を通じて、サラ氏及び夫のマナセス・
+カルピオ氏が実際に保有する資産と、資産・負債・純資産申告書の記載内容との間に大幅な乖離が
+存在することが問題視された。訴追側の専門家証人は、2022～25年の４年間だけで、夫妻の未申告
+資産が８億 1,700万ペソにのぼるとの試算を示した。こうした証言などを踏まえ、訴追側は資産形
+成を巡る疑惑のみで有罪を立証できると判断し、残る３項目の訴追を取り下げた。 
+サラ氏は一貫して不正を否定し、12月初めには自ら証言台に立ったものの、税務当局の記録と資
+産申告の内容との乖離について、十分な説明を行うには至らなかった。こうしたなか、弾劾裁判所
+は、同氏による資産形成及び申告を巡る問題が憲法違反及び国民の信頼を裏切る行為に当たると判
+断した。 
+したがって、今回の弾劾裁判で有罪とされたのは、あくまで資産形成及び申告を巡る問題であり、
+これまで世間の耳目を集めてきた機密費の不正使用疑惑や殺害予告などは、今回の評決の対象から
+外れている点に留意する必要がある。
+
+【有罪評決に必要な票数を巡っては異論もあり、今後の司法判断を巡る不透明感が残る】 
+一方、今回の弾劾裁判を巡っては、有罪評決に必要な票数についても議論が生じている。現行憲
+法では、弾劾裁判における有罪評決には上院の全議員の３分の２以上の賛成が必要とされており、
+元老院の定数である 24人を前提とすれば、16票が必要となる（第 11条第３節第６項）。 
+しかし、元老院は９月、有罪評決に必要な票数の算定に当たり、法的または事実上の理由により
+評決に参加できない議員を除外するとの解釈を示した。今回の評決に際しては、身柄の拘束などを
+
+注３ ５月 12日付レポート「フィリピン議会下院､サラ副大統領への弾劾訴追を再び可決」 
+  （https://www.dlri.co.jp/report/macro/606983.html） 
+注４ ７月７日付レポート「フィリピン･サラ副大統領への弾劾裁判開始」 
+  （https://www.dlri.co.jp/report/macro/623855.html）
+
+### Page 4
+
+4/6 
+理由に４人の議員が除外されたため、評決に参加可能な 20人を基準に、有罪評決に必要な票数は
+14票とされた。 
+これに対して、サラ氏側は憲法の規定に従えば 16票が必要であるとして、最高裁に異議を申し
+立てた。最高裁は 12月、必要票数の算定は政治的判断に属する問題であるとして、サラ氏側の申
+し立てを退けたものの、同氏側は直後に再考を求める申し立てを行っている。 
+今回の有罪票は 15票と、元老院が定めた基準を１票上回ったものの、定数を基準とすれば１票
+不足している。すなわち、有罪評決に必要な票数を巡る憲法解釈の相違が、文字通りサラ氏の政治
+生命を左右する結果となった。このため、今後の司法判断の行方に注目が集まり、ドゥテルテ家の
+支持者の間で今回の評決の正当性を疑問視する動きが広がる可能性にも留意する必要がある。
+
+【次期大統領選の最有力候補の失脚で選挙戦の構図は一変も、マルコス陣営の勝利は見通せず】 
+今回の弾劾罷免を受けて、2028年の次期大統領選を巡る構図は一変することとなった。世論調査
+会社のモメンタムが 11月 13～17日に実施した世論調査では、次期大統領選で投票したい候補とし
+てサラ氏を挙げた割合は 39％と、２位のレニー・ロブレド前副大統領（18％）、３位のラフィー・
+トルフォ上院議員（10％）を大きく引き離していた。なかでも、ドゥテルテ家の地盤であるミンダ
+ナオ島では、サラ氏の支持率は 59％に達していた。 
+このため、今回のサラ氏の罷免は、次期大統領選において自らの後継候補の当選を目指すマルコ
+ス大統領にとって、極めて大きな追い風になることは間違いない。ただし、憲法の規定により、マ
+ルコス大統領自身が再選を目指すことはできない。加えて、マルコス陣営内でサラ氏に対抗し得る
+有力な後継候補が固まっているわけでもない。また、サラ氏に次ぐ支持を集めてきたロブレド氏も
+11月、次期大統領選への出馬をあらためて否定している。 
+結果、次期大統領選に向けては、トルフォ氏のほか、バム・アキノ上院議員やリサ・ホンティベ
+ロス上院議員など、マルコス家及びドゥテルテ家の双方と距離を置く政治家にも、支持を拡大する
+余地が生まれると予想される。さらに、同国の大統領選は決選投票を伴わない相対多数制を採用し
+ている。このため、有力候補が乱立して票が分散する展開となれば、全国で過半数の支持を獲得で
+きなくとも、特定の地域や支持層に強固な基盤を有する候補が当選する可能性がある。こうした選
+挙制度を勘案すれば、サラ氏の失脚後も、ドゥテルテ家が次期大統領選の行方を左右する影響力を
+維持することは充分に考えられる。
+
+【ドゥテルテ家にとって政治的に大きな痛手も、キングメーカーとしての影響力を維持する可能性】 
+ドゥテルテ家にとっては、前大統領がＩＣＣにおける裁判に直面するなか、次期大統領の最有力
+候補であったサラ氏も公職から追われたことは、政治的に極めて大きな痛手となる。しかし、今回
+の弾劾罷免により、同家がこれまで培ってきた政治的影響力が直ちに失われるとは考えにくい。 
+上述のように、同家は南部ミンダナオ島を中心に依然として強固な支持基盤を有する。また、サ
+ラ氏は公職への就任を禁じられたとしても、他の候補者に対する支持表明や選挙運動などを通じて、
+政治的影響力を行使する余地が残されている。
+
+### Page 5
+
+5/6 
+今後は、サラ氏の弟で、同家の地盤であるダバオ市の市長を務めるセバスチャン・ドゥテルテ氏
+が、一族の政治的な後継者として台頭する可能性がある。さらに、ドゥテルテ前大統領の側近であ
+るクリストファー・ゴー上院議員など、同家と関係の深い政治家を擁立することも選択肢となり得
+る。一方、同家が独自候補の擁立にこだわらず、マルコス政権への対抗を軸に、他の有力候補との
+選挙協力に動くことも考えられる。その場合、サラ氏は自ら大統領を目指す立場から、次期大統領
+の選出を事実上左右する「キングメーカー」へと立場を変える可能性がある。 
+とはいえ、サラ氏個人に対する支持がそのまま同家の推す候補に移る保証はない。今後は、同家
+がサラ氏に代わる求心力を有する候補を擁立できるか、あるいは他の有力候補との選挙協力を通じ
+て支持基盤を維持できるかが、その政治的影響力を左右すると予想される。
+
+【マルコス家の内部にも亀裂、二大政治一族の対立は新たな局面を迎えることが予想される】 
+今回の評決では、マルコス大統領の実姉であるアイミー・マルコス上院議員が、サラ氏に無罪票
+を投じたことも注目される。同氏は、ドゥテルテ前大統領の逮捕及びＩＣＣへの移送を巡って実弟
+のマルコス大統領を批判したほか、2025年の中間選挙ではサラ氏から支持を受けるなど、ドゥテル
+テ家との関係を強化してきた経緯がある。 
+こうした動きは、フィリピン政界における対立構図が、単純な「マルコス家対ドゥテルテ家」と
+いう二大政治一族の対立だけでは捉え切れなくなっていることを示唆している。また、ドゥテルテ
+家の支持者の間では、前大統領の逮捕及び移送に続いてサラ氏が弾劾罷免されたことを、マルコス
+政権による一連の政治的報復と受け止める向きも少なくない。このため、両家の対立が収束する可
+能性は低く、むしろドゥテルテ家が反マルコス勢力の結集に動くことで、対立が一段と激化するこ
+とも考えられる。 
+一方、マルコス大統領にとっては、今回の弾劾罷免を汚職撲滅や公職者の説明責任の徹底に向け
+た成果としてアピールする余地が生まれる。しかし、政権に近い政治家などを巡る汚職疑惑への対
+応が不充分と受け止められれば、政敵に対してのみ厳しい姿勢で臨んでいるとの批判が強まる可能
+性もある。
+
+【当面の政局を巡っては、後任副大統領の人選がマルコス大統領の後継戦略を占う試金石に】 
+当面の焦点となるのは、サラ氏の罷免に伴う後任副大統領の人選であろう。現行憲法では、副大
+統領が任期途中で欠員となった場合、大統領は現職の上院議員または下院議員のなかから後任を指
+名し、上下両院がそれぞれ総議員の過半数の賛成で承認する必要がある（第７条第９節）。マルコス
+大統領は今回の評決を受けて、数日以内に後任の副大統領候補を指名する意向を示している。 
+マルコス大統領が自らに近い有力政治家を後任に指名した場合、同氏を事実上の後継候補として、
+次期大統領選に向けた準備を加速させる可能性がある。一方、幅広い政治勢力から支持を得られる
+人物を指名することで、政権基盤の立て直しを優先することも考えられる。 
+さらに、副大統領への就任は全国的な知名度を高める絶好の機会となるだけに、後任人事を巡っ
+て政権与党内の主導権争いが激化することも予想される。このため、残りの任期が約１年半となっ
+
+### Page 6
+
+本資料は情報提供を目的として作成されたものであり、投資勧誘を目的としたものではありません。作成時点で、第一ライフ資産運用
+経済研究所が信ずるに足ると判断した情報に基づき作成していますが、その正確性、完全性に対する責任は負いません。見通しは予告
+なく変更されることがあります。また、記載された内容は、第一生命保険ないしはその関連会社の投資方針と常に整合的であるとは限
+りません。 
+6/6 
+たマルコス大統領にとって、後任副大統領の人選は、今後どのような政治体制を構築し、政権の継
+承を図ろうとしているかを占う上で重要な試金石となる。
+
+【政治的混乱の長期化は経済政策の遂行を阻害するほか、外交政策の先行きにも不透明感】 
+マルコス政権にとって、今回のサラ氏の弾劾罷免は、最大の政敵が副大統領の地位にとどまると
+いう異例の状況に終止符を打つことを意味する。これは、短期的には政権運営の円滑化につながる
+可能性がある。 
+しかし、次期大統領選を見据えた政治的な駆け引きが一段と活発化すれば、政権及び議会の関心
+が後継争いに集中し、経済政策の遂行が後回しにされる懸念がある。政権にとって目下の課題であ
+る物価高への対応やインフラ整備、投資環境の改善などに向けた取り組みが停滞すれば、国民の政
+治に対する不満を一段と高める要因となり得る。 
+外交・安全保障政策の面では、ドゥテルテ前政権が中国との関係強化を重視したのに対し、マル
+コス政権は南シナ海問題を巡って中国に対する強硬姿勢を鮮明にし、米国や日本などとの安全保障
+協力を強化してきた。 
+このため、サラ氏が次期大統領選への出馬資格を失ったことは、政権交代に伴いフィリピンの外
+交政策が再び中国寄りに転換するとの懸念を後退させる材料となり得る。ただし、ドゥテルテ家が
+次期大統領選において引き続き強い影響力を行使する可能性を勘案すれば、現政権の外交方針が次
+期政権においても維持されると判断するのは時期尚早であろう。日本にとっても、現政権との関係
+強化を進めるとともに、将来的な政権交代を見据え、幅広い政治勢力との関係を構築することが求
+められる。 
+今回の弾劾罷免は、マルコス大統領にとって短期的には大きな政治的勝利と評価できる。しかし、
+サラ氏の失脚によって生じた政治的な空白を誰が埋めるかは依然として不透明である。むしろ、次
+期大統領選の最有力候補が出馬できなくなったことで、これまで水面下で進められてきた後継争い
+や政界再編の動きが一気に表面化することも予想される。サラ氏の弾劾罷免を経て、フィリピンの
+政局を巡る不透明感はかえって高まったと捉えることもできよう。 
+以 上
+
+---
+## Document 511: メキシコ中銀は金利据え置きも、早くも利上げを巡る議論が浮上 ～景気低迷とコアインフレの鈍化が続いているが、FRBの政策とペソ_60368fc9
+
+Source PDF: all report pdf/メキシコ中銀は金利据え置きも、早くも利上げを巡る議論が浮上 ～景気低迷とコアインフレの鈍化が続いているが、FRBの政策とペソ_60368fc9.pdf
+Report source: DLRI
+Date: 2026-12-18
 Pages: 4
 Extraction status: ok
 
 ### Page 1
 
-KEY
-POINT
-2026/11/20グローバル経済・金利ウォッチ
- 日本経済の現状：7～9月期GDPは4期ぶりのマイナス成長も、輸入増の影響が大きく、国内最終需要は小幅
-プラスにとどまる。設備投資は増加する一方、個人消費は2期連続で減少し、企業と家計の温度差が鮮明。
- 先行き：企業収益や設備投資の堅調さが景気を下支えする一方、物価高や実質所得の弱さから個人消費
-の回復は緩慢な見通し。食料品減税の実施までは、企業部門が強く家計部門が弱い状況が続く公算。
- 注目点：家計最終消費支出デフレーターはCPIを上回り、実質賃金の改善もCPIで測るほど強くない可能性。
-輸入物価上昇下でもGDPデフレーターは高い伸びを維持し、企業の価格転嫁姿勢の積極化と整合的。
-1.日本経済の現状と見通し
-日本の景気の現状は、持ち直しが一服していると評価される。
-7～9月期の実質GDP成長率は前期比年率▲0.1％と、4期ぶ
-りのマイナス成長に落ち込んだ。コンセンサス予想では前期
-比プラスが見込まれていたため、ネガティブサプライズだ。た
+World Trends
 
-だし、筆者個人としては前期比年率▲0.3％と予想していたこ
-ともあり、概ね想定範囲内の結果であったとみている。
-このところのGDP成長率の解釈は、在庫や輸出入の大きな
-変動のため困難を極める。7～9月期についても、成長率下
-押しの主因は輸入の増加だった。前期は、中東情勢悪化に
-よるホルムズ海峡の封鎖により、日本の石油関連輸入が大
-幅に減少した。しかし、その後情勢が小康状態となったこと
-や、ホルムズ海峡を通過しないルートによる石油調達（米国
-などからの輸入）が増加したことから、7～9月期の輸入は持
-ち直し、成長率に大きなマイナス寄与となった。
-一方、成長率を最も押し上げた要因は、公的在庫変動だ。
-前期は、政府の石油備蓄放出によって公的在庫変動がマイ
-ナス寄与となった。しかし、7～9月期は備蓄放出の規模が縮
-小し、前期より公的在庫変動のマイナス幅が縮小したことか
-ら、実質GDP成長率にはプラスに寄与した。
-この輸入によるマイナス寄与（▲0.5％pt)と公的在庫変動に
-よるプラス寄与（＋0.5％pt)は、合算するとほぼ相殺される。
+2026年 12月 18日
 
-そのため、景気の基調をみる上では、この在庫と純輸出を除
-いた国内最終需要を評価することが肝要だ。
-国内最終需要（当社試算）は前期比プラスの結果となり、一
-見すると景気の基調は改善している（図表1）。ただし、その
-水準は前期の落ち込みを取り戻したにすぎない。
-また、国内最終需要の中身についても、企業部門と家計部
-門の温度差が窺える結果だ。今回、設備投資が3期ぶりのプ
-ラスとなった一方、個人消費は2期連続のマイナス（4～6月
-期の伸び率は今回の発表でマイナスに転化）と、企業部門と
-家計部門で対照的な結果だ。特に、個人消費の伸び悩みが
-続く中、家計の景気回復の実感は乏しいままだろう。民需の
-柱である消費の弱さが続いている以上、本格的な景気回復
-とは言い難い。
-2026年11月日本経済見通し：企業の強さは家計に届くか――日本経済の好循環は道半ば
-1
-issue date 2026/11/20
-ソニーフィナンシャルグループ(株)
-金融市場調査部 シニアエコノミスト
-宮嶋 貴之
-日本経済見通し表（レポート執筆時点）
+1/4 
+メキシコ中銀は金利据え置きも、早くも利上げを巡る議論が浮上 
+～景気低迷とコアインフレの鈍化が続いているが、FRBの政策とペソ相場の行方がカギを握る～ 
+ 経済調査部 主席エコノミスト  西濵 徹 
+（℡：050-5474-7495）
 
-図表1：実質GDPと国内最終需要
-注：国内最終需要は純輸出と在庫投資を除いた値。
-出所：内閣府、Macrobond
-実質GDPは足下4期ぶりのマイナス、国内最終需要の伸びも緩慢
-90
-92
-94
-96
-98
-100
-102
-104
-106
-2019 2020 2021 2022 2023 2024 2025 2026
-（2019年=100）
-（年）
-実質GDP
-国内最終需要
-1-3月期 4-6月期 7-9月期 10-12月期 1-3月期
-実質GDP 前期比年率、％ 1.9 1.7 -0.1 1.2 0.5 1.0 1.1 0.9 1.0
-前期比、％ 0.5 0.4 -0.0 0.3 0.1 - - - -
-内需寄与度 前期比寄与度、％pt 0.2 -0.1 0.4 0.3 0.1 0.6 1.2 0.5 1.1
-民間最終消費支出 前期比、％ 0.4 -0.3 -0.3 0.1 -0.2 0.0 1.1 0.5 0.6
-民間企業設備投資 前期比、％ -1.1 -0.4 1.6 0.8 0.4 1.2 2.1 0.9 2.3
+（要旨） 
+○ メキシコ銀行（中銀）は、12月 17日に開催した定例の金融政策決定会合において、政策金
+利を 6.25％に据え置くことを決定した。中銀は、11月の前回会合で 25bpの利下げを実施し
+たため、２会合ぶりの据え置きとなる。前回会合では事実上の利下げ休止を示唆しており、
+今回の決定は既定路線であったと捉えられる。一方、前回据え置きを主張したヒース副総裁
+が 25bpの利上げを主張し、政策委員の間での議論は金利水準の妥当性に移りつつある。 
+○ 11月のインフレ率は前年同月比＋3.88％に加速して目標レンジ（３±１％）の上限に迫る一
+方、コアインフレ率は同＋3.65％に鈍化しており、基調的なインフレ圧力は後退する兆しが
+みられる。中銀は目先のインフレ見通しを上方修正しているものの、2027年末に目標の中央
+値である３％に収束するとの見方を維持している。ただし、インフレ期待の上昇などを理由
+に、物価を巡るリスクは引き続き上振れ方向に傾いているとの認識を示した。 
+○ 足元の景気は力強さを欠き、中銀は政策金利を長期間にわたって現行水準に維持する考えを
+あらためて示した。しかし、ＦＲＢの利上げによる米ドル高が進み、ペソ相場は調整の動き
+を強めている。当面は政策金利の据え置きが続くと見込まれるものの、米国との金利差縮小
+を受けたペソ安が輸入物価の上昇を通じてコアインフレの鈍化に歯止めを掛ければ、景気が
+力強さを欠くなかでも中銀は利上げへの転換を迫られる可能性がある。ＦＲＢの金融政策と
+ペソ相場の行方が、これまで以上に中銀の政策運営を左右する展開が続くと予想される。
 
-民間在庫変動 前期比寄与度、％pt -0.0 0.2 0.0 0.0 0.1 0.1 -0.0 -0.2 0.1
-公的固定資本形成 前期比、％ 1.3 -0.6 -1.1 0.2 0.4 -0.8 1.1 -0.4 0.5
-外需寄与度 前期比寄与度、％pt 0.3 0.5 -0.5 0.0 0.0 0.4 -0.1 0.4 -0.1
-輸出 前期比、％ 1.8 1.6 -0.2 0.8 0.4 3.2 1.7 3.1 1.9
-輸入 前期比、％ 0.3 -1.3 2.5 0.6 0.4 1.2 2.6 0.9 2.6
-コアCPI（生鮮食品除く） 前年比、％ 1.7 1.5 1.9 2.9 3.2 2.4 1.3 2.0 1.1
-コアコアCPI（生鮮食品・エネルギー除く） 前年比、％ 2.5 1.8 2.1 2.6 2.7 2.3 1.0 2.2 1.5
-名目賃金 前年比、％ 3.0 3.7 3.0 3.0 3.0 3.2 3.0 3.2 3.0
-出所：Macrobond、Bloomberg、ソニーフィナンシャルグループ株式会社
-
-2026年
-2026年 2027年2027年度2026年度
-G
-D
-P
-項
-目
-そ
-の
-他
-2027年
+【中銀は２会合ぶりの金利据え置きを決定も、一転して利上げを主張する動きも確認】 
+メキシコ銀行（中央銀行）は、12月 17日に開催した定例の金融政策決定会合において、政策金
+利である翌日物銀行間金利の誘導目標を 6.25％に据え置くことを決定した。今回の決定は金融市
+場の事前予想に沿ったものであり、前回 11月会合で 25bpの利下げを実施して以来、２会合ぶりの
+金利据え置きとなる。なお、今回の決定は賛成４、反対１の賛成多数によるものであり、ヒース副
+総裁は 25bpの利上げにより政策金利を 6.50％とすることを主張した。 
+中銀は、11月の前回会合において、金融市場における大方の予想に反して 25bpの利下げを決定
+した。しかし、評決においては、ロドリゲス総裁のほか、クアドラ、メヒア両副総裁が利下げを支
 
 ### Page 2
 
-2026/11/20
-グローバル経済・金利ウォッチ
-個人消費の弱さの要因は、前回レポートでも述べた通り、①
-年金世帯や自営業者世帯の実質所得が悪化していること、
-②勤労者世帯の実質賃金の水準がまだ本格回復には至って
-いないこと、③勤労者世帯の中でも賃上げや株高の恩恵が
-一部に偏っていること、が考えられる。
-一方、家計部門の不調を補う企業部門の堅調さが今期も続
-いた。日銀短観などをみる限り、企業収益は高水準を維持し、
-今期は設備投資が増加している。企業収益の好調を支える
-要因として、①積極的な価格転嫁に加え、②大企業では人件
-費への分配が収益の伸びに比べ抑制的であることが挙げら
-れる。要するに、企業収益の改善が、家計所得の改善に十
-分波及していない点が日本経済の課題だ。ただ、インフレを
-十分上回る賃上げが幅広い企業で定着するためには、労使
-交渉の継続に加え、国内の成長期待を高めることも重要で、
-そのハードルは決して低くない。
-先行きの景気については、来年4月に予定される食料品の消
-費税率引き下げまでは、現状のような緩慢な景気回復局面
+2/4 
+持する一方、ボルハ、ヒース両副総裁は政策金利の据え置きを主張するなど、政策委員の間で意見
+が大きく分かれた。また、会合後に公表された声明文では、利下げを「一度限りの調整（ajuste 
+puntual）」と位置付けるとともに、先行きの金融政策運営について政策金利を長期間にわたって現
+行水準に維持する考えを示すなど、事実上の利下げ休止を示唆していた（注１）。 
+こうした経緯を勘案すれば、今回の金利据え置きは既定路線であったと捉えられる。一方、前回
+会合で金利据え置きを主張したヒース副総裁が一転して今回は利上げを主張するなど、理事会にお
+ける議論は追加利下げの是非から、現行の政策金利水準が物価安定の実現にとって充分であるか否
+かに移りつつあることがうかがえる。
 
-が続くというのがメインシナリオだ。来年1～3月期にかけて、
-CPIの伸びは3％強まで加速すると想定され、個人消費の回
-復テンポは引き続き鈍いとみられる。原油価格はピークから
-低下しているものの、中東情勢の不確実性はなお残る。加え
-て、企業の価格転嫁姿勢は2022年のウクライナ危機時よりも
-はっきりと強まっており、多少の原油価格の低下であれば、
-価格転嫁姿勢は大きく変わらないとみる。また、食料品の消
-費減税前に値上げ時期を前倒しする企業が出てくる可能性
-にも留意が必要だ。企業部門と家計部門の温度差が大きい
-状態は続くとみられる。
-リスク要因は米国経済・金融市場だろう。中間選挙結果を受
-けたデータセンター規制強化観測やエヌビディアの経営体制
-を巡る不透明感などから、AIブームの持続性に対する懐疑的
-な見方が根強い。WSTS（世界半導体統計協会）の世界半導
-体出荷額は未だ前年同月比+150％程度の極めて高い伸び
-率を維持し、実体ビジネスは依然好調だ。しかし、AI関連株
-価が今後大きく下振れすれば、先行きへの悲観的な見方が
+【足元のインフレ率は再加速している一方、景気動向を反映してコアインフレは鈍化傾向が続く】 
+足元では、インフレが再び加速する動
+きが確認されている。11月のインフレ率
+は前年同月比＋3.88％と前月（同＋
+3.75％）から伸びが加速し、中銀の定め
+るインフレ目標（３±１％）の上限に迫
+る水準となった（図１）。生鮮食料品を中
+心とする価格上昇が影響している。一
+方、コアインフレ率は前年同月比＋
+3.65％と前月（同＋3.80％）から伸びが
+鈍化している。財価格の上昇ペースが鈍
+化しているほか、サービス価格も鈍化し
+ており、基調的なインフレ圧力は着実に後退する兆しがみられる。 
+今回の会合後に公表された声明文では、足元のインフレの加速は一部の財価格の上昇によるもの
+であり、幅広い分野にインフレ圧力が広がる動きは確認されていないとの認識を示した。そのうえ
+で、ディスインフレの動きは続いているとの見方を示すとともに、これまでの金融引き締めの効果
+が引き続き作用しているとの判断を示している。
 
-強まって関連設備投資が抑制されるリスクがある。また、資
-産効果による個人消費の押し上げも縮小しよう。当面は、AI
-投資の調整が米国景気にどこまで波及するかがポイントだ。
-2．注目点：CPI以上に強い？ 家計が直面するイン
-フレ圧力
-今回のGDP結果で注目すべきは、家計最終消費支出デフ
-レーターの伸びが、引き続きCPIの伸びを上回っている点だ
-（図表2）。家計最終消費支出デフレーターとCPIの違いの1つ
-は、品目ウェイトが固定か可変か、という点だ。CPIの場合は、
-各品目のウェイトが基準年で固定されるが、家計最終消費支
-出デフレーターのウェイトは固定されない。そのため、例えば、
-ある品目が値上がりし、消費者が相対的に価格上昇率の低
-い品目へ消費をシフトした場合、CPIでは基準年のウェイトが
-維持される一方、家計最終消費支出デフレーターには購入
-数量の変化が反映される。このため、一般に後者の伸び率
-はCPIより抑えられやすい。
-しかし、実際の結果をみると、家計最終消費支出デフレー
-ターの伸び率は、このところCPIを上回っている。この要因を
+【目先のインフレ見通しを上方修正するも、2027年末に目標に収束するとの見方を維持】 
+中銀は、インフレ率が従来の想定を上回って推移していること受けて、2026年 10-12月及び 2027
+年１-３月のインフレ見通しを上方修正した。一方、コアインフレ率は従来の見通しを据え置き、イ
+ンフレ率、コアインフレ率もともに 2027年末にインフレ目標の中央値である３％に収束するとの
+見通しを維持している（図２）。
 
-はっきり特定することは困難だが、政策支援の影響の違いに
-加え、1つの可能性として値上がり品目の広がりによって、消
-費先を変えることで物価高の影響を軽減する余地が小さく
-なっていることが考えられる。
-この伸び率の違いにより、実質賃金の伸び率の評価にも差
-異が生じてくる。厚生労働省の毎月勤労統計調査では、実質
-賃金の算出にあたって、①CPI総合、②持ち家の帰属家賃を
-除くCPI総合、の2つの系列を用いている。そこで、③家計最
-終消費支出デフレーター、④持ち家の帰属家賃等を除く家計
-最終消費支出デフレーターを用いた実質賃金を試算して比
-較すると、①・②のケースでは7～9月期の前年比が＋2％を
-超える伸びとなるが、③・④のケースでは前年比＋1％程度と、
-約半分の伸び率にとどまる。CPIで測るケースよりも、家計最
-終消費支出デフレーターで測る実質賃金の伸びは緩慢であ
-り、実質賃金の改善幅は、CPIで測る場合ほど大きくない可
-能性が示される。
-このインフレ圧力を別の角度から検証するため、GDPデフ
-レーターと財輸入デフレーターの動きをみると（図表3）、2022
+注１ 11月６日付レポート「メキシコ中銀は４会合ぶりの利下げ実施も､｢一度限りの調整｣を強調」 
+  （https://www.dlri.co.jp/report/macro/672470.html） 
+図 1 インフレ率の推移
 
-年のウクライナ危機時と異なる動きとなっていることがわかる。
-2022年当時は、財輸入デフレーターの上昇により、GDPデフ
-レーターは低い伸びにとどまっていた。輸入デフレーターは控
-除項目のため、他の項目を一定とすれば、輸入デフレーター
-上昇により、GDPデフレーターは低下する。しかし、現状は輸
-入デフレーターが上昇してもGDPデフレーターは＋2％以上の
-伸びを維持する。これは、2022年当時に比べ、輸入価格上昇
-によるGDPデフレーターへの下押しを国内価格の上昇がより
-強く相殺していることを示唆し、企業の価格転嫁姿勢が当時
-より積極化しているとの見方と整合的だ。こうした価格転嫁は
-企業収益を支える一方、物価上昇を通じて家計の実質購買
-力の改善を鈍らせる一因になっている。
-企業は価格転嫁によって高収益を維持する一方、その裏側
-では物価高によって家計の購買力が削られている。企業の
-好調と、収益の改善を賃金や所得の増加へつなげて家計の
-好調を両立できるかどうか、それが日本経済の持続的な回
-復を左右する。
-
-2
-宮嶋貴之
-図表2：家計最終消費支出デフレーターとCPI
-出所：内閣府、総務省、Macrobond
-足下の家計最終消費支出デフレーターはCPIの伸び率を上回る
--1
-0
-1
-2
-3
-4
-5
-19 20 21 22 23 24 25 26（年）
-家計最終消費支出デフレーター
-CPI
-（前年比％）
-図表3：GDPデフレーターと財輸入デフレーター
-出所：内閣府、Macrobond
-財輸入デフレーター上昇でもGDPデフレーターは高い伸びを維持
--20
--10
-0
-10
-20
-30
-40
-50
--4
--2
+（出所）CEICより第一ライフ資産運用経済研究所作成 
 0
 2
 4
 6
 8
 10
-20 21 22 23 24 25 26 （年）
-GDPデフレーター・左軸（前年比％）
-財輸入デフレーター・右軸
-（前年比％）
+12
+14
+00 02 04 06 08 10 12 14 16 18 20 22 24 26
+(%)
+※灰色部分はインフレ目標域
+コアインフレ率 インフレ率 インフレ目標
 
 ### Page 3
 
-ソニーフィナンシャルグループ 金融市場調査部・研究員紹介
-尾河 眞樹 （おがわ まき）
-執行役員（金融市場調査部担当）
-チーフアナリスト
-ファースト・シカゴ銀行、JPモルガン・
-チェース銀行などの為替ディーラーを経
-て、ソニー財務部にて為替リスクヘッジと
-市場調査に従事。その後シティバンク銀
-行（現SMBC信託銀行）で個人金融部門
-の投資調査企画部長として、金融市場
-の調査・分析を担当。2016年8月より当
-社執行役員。テレビ東京「Newsモーニン
-グサテライト」、日経CNBCなどにレギュ
-ラー出演し、金融市場の解説を行ってい
-る。主な著書に『為替ってこんなに面白
-い！（2024年幻冬舎新書）』、『〈最新版〉
-本当にわかる為替相場（2023年日本実
-業出版社）』などがある。ソニー銀行株式
-会社取締役、ウェルスナビ株式会社顧
-問。人生投資アカデミー® 学長。
-井上 哲也 （いのうえ てつや）
-金融市場調査部
-シニアフェロー エグゼクティブエコノミスト
-日本銀行で主として国際金融市場やそ
-れに関する政策、2回の役員秘書（福井
+3/4 
+ただし、中銀は 2026年末及び 2027年
+のインフレ期待が上昇しているほか、長
+期のインフレ期待についても目標を上
+回る水準で推移していることに言及し
+ている。また、先行きの物価を巡る上振
+れ要因として、①コアインフレの高止ま
+り、②一段のペソ安、③通商政策に伴う
+混乱や地政学リスクに起因するインフ
+レ圧力、④天候要因、⑤コスト上昇圧力
+を挙げた。そのうえで、引き続きインフ
+レを巡るリスクは上振れ方向に傾いて
+いるとの認識を示している。
 
-副総裁、植田審議委員）、IT革命の影響
-に関する研究等を行った後、野村総合
-研究所で主要国の金融政策、デジタル
-通貨、地域金融の活性化等に関する調
-査を行い、成果を多数の報告書等の形
-で公表。2026年4月より現職。テレビ出演
-や経済メディアへの寄稿を行っているほ
-か、主な著書に『異次元緩和（2013年日
-経BP）』、『デジタル円（2020年日経BP）』、
-『CBDCとステーブルコインの衝撃（2026
-年日経BP）』がある。1985年東京大学経
-済学部卒、1992年イェール大学大学院
-経済学修士。
-渡辺 浩志 （わたなべ ひろし）
-金融市場調査部長 チーフエコノミスト
-1999年に大和総研に入社し、経済調査
-部にてエコノミストとしてのキャリアをス
-タート。2006年～2008年は内閣府政策
-統括官室（経済財政分析・総括担当）へ
-出向し、『経済財政白書』等の執筆を行う。
-2011年からはSMBC日興証券金融経済
-調査部および株式調査部にて機関投資
-家向けの経済分析・情報発信に従事。
-2017年1月より当社。内外のマクロ経済
+【ＦＲＢによる利上げを意識したペソ相場の行方が先行きの金融政策を左右する展開が続くか】 
+中銀は、10-12月の景気がその前の２四半期に比べて鈍化しているとしている。先行きについて
+も需要不足の状態が続き、景気の下振れリスクが残るとしている。こうした状況を反映して、中銀
+は為替相場の変動が消費者物価に波及する度合いについても限定的なものに留まるとの見方を示
+している。 
+しかし、外部環境は大きく変化してい
+る。ＦＲＢ（米連邦準備制度理事会）は
+12月の FOMC（連邦公開市場委員会）にお
+いて 25bpの利上げを決定し、国際金融市
+場では米ドル高が進んでいる。メキシコ
+金融市場では、前回会合での利下げ決定
+を受けて短期金利が低下したものの、中
+長期金利は上昇、ペソ相場は調整の動き
+を強めている（図３）。 
+中銀は先行きの金融政策運営につい
+て、政策金利を現行水準で長期間にわた
+って維持することが、インフレ目標への収束を後押しするとともに、対外的なマクロ経済環境を巡
+る課題に対応するうえでも適切であるとの考えをあらためて示した。さらに、インフレ期待や国内
+の需給環境に加え、為替相場の変動が消費者物価に波及する動きに警戒を続ける姿勢を示している。 
+足元では、景気が力強さを欠くなかでコアインフレが鈍化しており、国内の経済環境を勘案すれ
+ば、中銀が早々に利上げに転じる必要性は乏しいと考えられる。一方、ＦＲＢが一段の利上げに動
+けば、米国との金利差縮小を通じてペソ安圧力が強まることが予想される。さらに、トランプ米政
+権による通商政策の行方を巡る不透明感や、中東情勢の悪化に伴うエネルギー価格の上昇リスクも
+図 3 ペソ相場(対ドル､円)の推移
 
-についての調査・分析業務を担当。ロジ
-カルかつデータの裏付けを重視した分析
-を行っている。
-石川 久美子 （いしかわ くみこ）
-金融市場調査部 シニアアナリスト
-商品先物専門紙での貴金属および外国
-為替担当の編集記者を経て、2009年4月
-に外為どっとコムに入社し、外為どっとコ
-ム総合研究所の立ち上げに参画。同年6
-月から同社研究員として、外国為替相場
-について調査・分析を行う。2016年11月
-より現職。外国為替市場に関するレポー
-ト執筆の他、テレビ東京「Newsモーニン
-グサテライト」など多数のメディアに出演
-し、金融市場の解説を行う。資源国・新
-興国通貨に強い。著書に『円安はいつま
-で続くのか 為替で世界を読む（2025年
-マイナビ新書）』がある。Xでの情報発信
-（@KumiIshikawa_FX）も行っている。
-森本 淳太郎 （もりもと じゅんたろう）
-金融市場調査部 シニアアナリスト
-みずほフィナンシャルグループにて企画
-業務、法人営業などを経験した後、2019
-年8月より現職。外国為替市場の調査・
+（出所）LSEGより第一ライフ資産運用経済研究所作成 
+8.0
+8.1
+8.2
+8.3
+8.4
+8.5
+8.6
+8.7
+8.8
+8.9
+9.0
+9.1
+9.2
+9.3
+9.4
+9.516.5
+17.0
+17.5
+18.0
+18.5
+19.0
+19.5
+20.0
+26/1 26/3 26/5 26/7 26/9 26/11
+(ペソ/円)(ドル/ペソ)
+対ドル
+対円（右）
+ペソ高↑
+ペソ安↓
+図 2 中銀のインフレ見通しの比較
 
-分析業務、特にユーロやポンド、スイス
-フランなどの欧州通貨を専門に担当。テ
-レビ東京「Newsモーニングサテライト」、
-TOKYO MX 「Stock Voice 東京マーケッ
-トワイド」、日経CNBC「朝エクスプレス」
-「 GINZA CROSSING Talk マーケット
-ニュース」などにレギュラー出演し、金融
-市場の解説を行っている。2013年東京
-大学経済学部卒。
-宮嶋 貴之 （みやじま たかゆき）
-金融市場調査部 シニアエコノミスト
-2009年にみずほ総合研究所（当時）入
-社以来、一貫してエコノミストとしてマク
-ロ経済調査を担当。2011年～2013年は
-内閣府（経済財政分析担当）へ出向。官
-庁エコノミストとして『経済財政白書』、
-『月例経済報告』等を担当。2021年4月
-より現職。2025年から景気循環学会・理
-事。主な著書（全て共著）は、『TPP-日
-台加盟の影響と展望』（国立台湾大学出
-版中心）、『激震 原油安経済』（日経BP）。
-日本経済・債券市場、中国などのアジア
-情勢が専門、セクターは不動産、観光、
-
-半導体等を分析。
+（出所）メキシコ中銀より第一ライフ資産運用経済研究所作成 
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+25/3 25/9 26/3 26/9 27/3 27/9 28/3 28/9
+(%)
+今回
+前回（11月）
+中銀見通し
 
 ### Page 4
 
-ソニーフィナンシャルグループ
-本レポートについてのご注意
- ソニーフィナンシャルグループ株式会社は、ソニー生命保険株式会社、ソニー損害保険株式会社、ソニー銀行株式会社の３社を中核とする金融持株会社です。
- 当社グループの各事業は、独自性のある事業モデルを構築し、合理的かつ利便性の高い商品・サービスを個人のお客さまに提供しています。
- 当社グループの基本情報、グループ各社の事業内容などにつきましては、当社ホームページでご覧いただけます。
-https://www.sonyfg.co.jp
-介護事業
-銀行事業
-損害保険事業
-生命保険事業
-100%出資
-100%出資
-100%出資
-100%出資
-100%出資
-（ベンチャーキャピタル事業)
-ソニーフィナンシャルグループ (株)
+経済研究所が信ずるに足ると判断した情報に基づき作成していますが、その正確性、完全性に対する責任は負いません。見通しは予告
+なく変更されることがあります。また、記載された内容は、第一生命保険ないしはその関連会社の投資方針と常に整合的であるとは限
+りません。
+4/4
+残る。
+このため、当面は中銀が政策金利を現行水準に据え置く展開が続くと見込まれる。ただし、ペソ
+安の進展が輸入物価の上昇を通じてコアインフレの鈍化に歯止めを掛ける事態となれば、景気が力
+強さを欠いているにもかかわらず、中銀は利上げへの転換を迫られる可能性もある。今後の金融政
+策運営については、国内の物価動向に加え、米ＦＲＢの金融政策の行方と、それを受けたペソ相場
+の動向がこれまで以上に重要な意味を持つ局面が続くと予想される。
+以 上
 
 ---
-## Document 532: 亚洲科技股“大撤退”：今年最拥挤的交易正在慢慢松开
+## Document 557: 全球十大財經事件｜2026_12_17 07_50（台灣時間）
 
-Source PDF: all report pdf/亚洲科技股“大撤退”：今年最拥挤的交易正在慢慢松开.pdf
-Report source: WallstreetCN (Global)
-Date: 2026-12-18
-Pages: 2
+Source PDF: all report pdf/全球十大財經事件｜2026_12_17 07_50（台灣時間）.pdf
+Report source: researchmail轉寄
+Date: 2026-12-16
+Pages: 9
 Extraction status: ok
 
 ### Page 1
 
-亚洲科技股正从夏季的拥挤交易转向⼤规模去杠杆。⾼盛数据显⽰，对冲基⾦对韩国股票
-的净配置已降⾄过去⼀年区间的第2百分位，半导体和电⼦设备成为主要抛售对象。不过，
-仓位出清也使韩国半导体估值降⾄历史低位，⾼盛预计2027年韩国股票回购规模将超过
-1300亿美元，有望提供新的买盘⽀撑。
-摘要：
-今年夏季，亚洲科技股曾是华尔街最拥挤的交易之⼀，韩国半导体尤其受到追捧，估值、基⾦
-仓位和期权投机均升⾄⾼位。如今，这笔热⻔交易正在经历⼀场⼤规模撤退。
-据⾼盛主经纪商数据，对冲基⾦对韩国股票的净配置已降⾄过去⼀年区间的第2百分位，仅为
-2.1%。过去13周中，有12周亚洲股票遭到对冲基⾦净卖出，半导体和电⼦设备成为资⾦流出最
-多的板块。
-不过，⾼盛认为，⼤规模去杠杆也在改变市场的⻛险收益结构。随着投机性仓位逐步出清，韩
-国半导体估值已降⾄历史低位，部分技术指标也开始出现改善迹象。
-⾼盛因此维持对韩国市场的建设性看法。除了估值修复，韩国2027年可能超过1300亿美元的股
-票回购规模，也为市场提供了新的⽀撑预期。但技术⾯尚未确认反转，资⾦是否会重新⼤举⼊
+From:    MacroMicro Research <research@macromicro.me>
+Subject: 全球⼗⼤財經事件｜2026/12/17 07:50（台灣時間）
+Date:    1 day ago
+MACROMICRO RESEARCH｜每⽇財經摘要
+全球⼗⼤財經事件｜2026/12/17 07:50（台灣時間）
+涵蓋區間：台灣時間12/14 07:50⾄12/17 07:50（近72⼩時）。本期共10件事件，近12⼩時⼊選7件、
+12⾄48⼩時3件、48⾄72⼩時0件；72⼩時內唯⼀的央⾏升息（智利12/15）已於上⼀輪成件，本輪不
+重列。
+本期⼗⼤事件
+1. 12/16 伊朗稱霍爾⽊茲海峽四艘油輪爆炸，布蘭特油價漲3.6%
+2. 12/16 美元指數升破106創21個⽉新⾼，歐元、英鎊創逾20個⽉新低
+3. 12/16 美國12⽉綜合PMI初值51.3，創九個⽉新低
+4. 12/16 美國財⻑⾙森特：Fed過度看後照鏡，盼勿過度緊縮
+5. 12/16 Fed監管副主席鮑曼：通膨頑固，再升息前應先觀察能源與經濟
 
-场仍有待观察。
-投机仓位⼤幅出清，韩国估值显现吸引⼒
-据⾼盛数据，对冲基⾦对韩国股票的净配置已降⾄⼀年区间的第2百分位。亚洲科技股净超配⽐
-例则从6⽉接近22%降⾄6.7%。半导体和电⼦设备是资⾦撤离最集中的⾏业，韩国市场也成为主
-要抛售来源之⼀。
-去杠杆规模同样显著。过去13周中，有12周亚洲股票遭到对冲基⾦净卖出。韩国市场的去杠杆
-仍在持续，但卖出节奏已有所放缓。与此同时，亚洲基本⾯多空策略基⾦的净杠杆从历史低点
-回升⾄16.9%，⽉内上升9.8个百分点，显⽰部分资⾦已开始重新建⽴⻛险敞⼝。
-仓位出清之外，韩国半导体的估值吸引⼒也在上升。⽬前其FY3市净率约为0.7倍，处于历史低
-位。⾼盛指出，过去类似估值⽔平往往与半导体周期底部同时出现。不过，估值回落尚不⾜以
-确认市场反转，技术⾯仍需进⼀步改善。
-韩国市场的低估值机会也不局限于半导体。剔除存储板块后，韩国股票远期市盈率约为7倍，处
-于历史低位。⾼盛根据远期ROE与市净率的历史关系测算，认为⾮存储板块的估值折价超过
-36%，显⽰韩国市场整体估值仍有修复空间。
-
-⾸⻚ 资讯 快讯 ⾏情 ⽇历 APP VIP会员 ⼤师课 ⻅闻历 搜索
+6. 12/16 捷普上調2027財年財測，AI相關營收預估年增92%
+7. 12/16 三星電⼦德州投資擴⼤⾄1,330億美元，加蓋三座先進晶圓廠
+8. 12/16 鴻海旗下亞灣超算以273億元向戴爾購置算⼒叢集
+9. 12/16 歐元區12⽉綜合PMI初值51.3，德國製造業⼤幅低於預期
+10. 12/16 ⽇本11⽉貿易逆差1.22兆⽇圓，連續7個⽉逆差
+事件 1
+12/16 伊朗稱霍爾⽊茲海峽四艘油輪爆炸，布蘭特油價漲3.6%
+五⼤重點
+1  伊朗⾰命衛隊海軍表⽰，12/16下午霍爾⽊茲海峽東⻄兩側共四艘油輪爆炸起⽕，其中兩艘正
+在海峽以東進⾏原油船對船轉運。
+2  布蘭特2⽉期貨收漲3.01美元⾄每桶86.18美元、漲3.62%，WTI 1⽉期貨收漲2.26美元⾄78.34
+美元、漲2.97%，上海原油期貨⽇內⼀度漲5%。
 
 ### Page 2
 
-⻛险提⽰及免责条款
-市场有⻛险，投资需谨慎。本⽂不构成个⼈投资建议，也未考虑到个别⽤⼾特殊的投资⽬标、财务状况或需要。⽤⼾应考虑本⽂
-中的任何意⻅、观点或结论是否符合其特定状况。据此投资，责任⾃负。
-24 收藏 分享到:
-写评论
-图⽚
-1300亿美元回购能否成为新的买盘？
-除了仓位和估值变化，韩国市场明年还可能迎来规模可观的股票回购需求。
-⾼盛预计，2027年韩国股票回购规模将超过1300亿美元，动⼒主要来⾃股东回报政策、韩
-国“Value-Up”计划以及员⼯薪酬安排。在对冲基⾦已经⼤幅削减⻛险敞⼝的背景下，这⼀潜在
-买盘可能进⼀步改善市场供需关系。
-技术⾯则是当前仍需观察的关键。韩国综合股价指数（KOSPI）动能依然疲弱，虽然可能正在
-构筑双底，但指数尚未有效突破⻓期下降趋势线和50⽇均线，两者仍构成上⾏阻⼒。只有站上
-这些关键位置，才能为趋势反转提供更明确的确认。
-期权市场也反映出此前投机交易的过热。KOSPI曾出现指数上涨、隐含波动率同步上升的罕⻅
-组合，反映投资者在上涨过程中仍激进追逐看涨期权。经过⼀轮仓位消化，⽬前波动率仍不便
+3  ⾰命衛隊海軍宣布海峽交通管控「進⼊新階段」，伊朗陸軍戰略研究中⼼負責⼈並稱可能對執
+⾏海上封鎖的美艦先發制⼈；12/14伊朗海軍才稱三艘油輪觸雷。
+4  EIA公布⾄12/11當週商業原油庫存減少207.4萬桶，市場原預期增加45.3萬桶，戰略⽯油儲備
+再減396.4萬桶，庫存下降放⼤航運⾵險對近⽉油價的推升。
+5  同⽇英國海事貿易⾏動辦公室通報吉布提東北⽅⼀艘油輪遇襲沉沒，紅海與波斯灣航道同時受
+威脅。
+三⼤結論
+1  中東產量回升、2027年油市可能轉向過剩的基本⾯未變，此次屬運輸⾯衝擊⽽⾮產能損失；
+原油宜維持⼩額地緣對沖，不宜因單⽇急漲追價。
+2  當油輪遇襲演變為實際出⼝受阻、且近⽉價差持續擴⼤時，應提⾼原油戰術部位；若出⼝量維
+持、全球庫存由降轉升，則收縮能源曝險。
+3  油價上⾏會延後美歐核⼼通膨回落時點，強化市場對Fed與ECB偏鷹的定價；能源股宜挑低成
+本、低負債公司，避開同時承受油價波動與融資成本上升的⾼負債業者。
+事件 2
+12/16 美元指數升破106創21個⽉新⾼，歐元、英鎊創逾20個⽉新低
 
-宜。⾼盛认为，看涨价差策略可以在控制期权成本的同时参与潜在上涨⾏情。
-整体来看，亚洲科技股已经从夏季的拥挤交易转向⼤规模去杠杆。对韩国⽽⾔，投机仓位出
-清、半导体估值回落以及2027年潜在回购需求，正在共同改善市场的投资条件。但在技术⾯出
-现明确突破之前，这仍是⼀笔值得重新审视、⽽⾮已经确认反转的交易。
-请发表您的评论
-表情 发布评论
-
----
-## Document 556: 共和党罕见倒戈！美众院压倒性投票推翻特朗普爱泼斯坦文件公开法案否决
-
-Source PDF: all report pdf/共和党罕见倒戈！美众院压倒性投票推翻特朗普爱泼斯坦文件公开法案否决.pdf
-Report source: Unknown
-Date: 未知日期
-Pages: 3
-Extraction status: ok
-
-### Page 1
-
-《爱泼斯坦⽂件透明法案II》将司法部置于司法追责之下。特朗普在该法案临近⾃动⽣效前
-提交否决，称它为“灾难”、明显违宪。此次推翻特朗普否决的表决中，415名议员投赞成
-票、包括超200名共和党⼈，仅五票反对。接下来若参议院投票也⽀持推翻否决，法案将直
-接成为法律，凸显明年国会控制权易⼿后特朗普政府⾯临更⼤监督压⼒。
-摘要：
-美国国会与特朗普政府围绕爱泼斯坦案⽂件公开问题的对峙进⼀步升级。
-当地时间12⽉17⽇，美国众议院以415票赞成、5票反对的压倒性结果，推翻总统特朗普对《爱
-泼斯坦⽂件透明法案II》（Epstein Files Transparency Act II）的否决。这意味着，特朗普试图阻
-⽌法案⽣效的⾏动遭遇重⼤挫折。
-本次投票表决中，超过200名共和党议员⽀持推翻总统否决。该结果⽆异于对特朗普的⼀记强⼒
-反击，因为在特朗普第⼆个总统任期的⼤部分时间⾥，他对共和党议员⼀直拥有⾮同寻常的影
-响⼒。
-上述爱泼斯坦相关法案接下来将交由参议院再次表决。参议院此前已⼀致通过该法案，若再次
-
-以三分之⼆多数⽀持推翻否决，法案即可绕过总统反对、直接成为法律。那将进⼀步凸显，明
-年⺠主党掌控国会后特朗普政府⾯临严峻的挑战形势。
-超200名共和党议员倒⼽，特朗普遭遇党内罕⻅反击
-此次表决的政治意义，⾸先体现在共和党议员对特朗普的公开反对。
-众议院此前于12⽉1⽇以419票赞成、4票反对通过《爱泼斯坦⽂件透明法案II》，其中208名共和
-党议员投下赞成票；参议院12⽉2⽇则以⼀致同意的⽅式通过法案。此次推翻特朗普否决的表决
-中，415名议员投赞成票，五名反对者全部来⾃共和党。
-推动法案通过的共和党众议员Thomas Massie此前警告，特朗普正在迫使共和党议员在效忠总
-统与坚持此前⽴场之间作出选择。他将特朗普的否决称为对共和党⽽⾔可能是最糟糕的决定之
-⼀。
-共和党参议员Tom Cotton也公开表⽰，强烈反对特朗普的决定。众议院监督委员会主席、共和
-党⼈James Comer则表⽰，⾃⼰和绝⼤多数美国⼈⼀样，希望看到透明度和正义。
-这场表决反映出，共和党议员在爱泼斯坦案⽂件公开问题上，选择与特朗普保持距离。对他们
-
-⽽⾔，继续⽀持⽂件披露要求，也意味着回应选⺠对案件透明度的要求。
-特朗普临近法案⽣效期限突然否决，新法案将司法部置于司法追责之下
-特朗普直到当地时间12⽉17⽇深夜、距离法案⾃动⽣效不到⼀⼩时，才正式提交否决通知。
-在否决声明中，特朗普将法案称为⼀场“灾难”，并指其明显违宪。他辩称，司法部已经公开了所
-有能够在不侵犯受害者隐私前提下披露的⽂件，进⼀步披露可能暴露受害者⾝份、损害其权
-益，还会占⽤司法部打击犯罪所需的资源。
-⾸⻚ 资讯 快讯 ⾏情 ⽇历 APP VIP会员 ⼤师课 ⻅闻历 搜索
-
-### Page 2
-
-⻛险提⽰及免责条款
-市场有⻛险，投资需谨慎。本⽂不构成个⼈投资建议，也未考虑到个别⽤⼾特殊的投资⽬标、财务状况或需要。⽤⼾应考虑本⽂
-中的任何意⻅、观点或结论是否符合其特定状况。据此投资，责任⾃负。
-731 收藏 分享到:
-写评论
-特朗普还将围绕爱泼斯坦案的持续争议归咎于政治因素，并在社交媒体上表⽰，如果国会重新
-提交法案，他将“⼀次⼜⼀次地否决”。
-但这项法案的核⼼并⾮简单重复此前的⽂件公开要求，⽽是进⼀步强化执⾏机制。
-2025年，美国国会通过⾸部《爱泼斯坦⽂件透明法案》，要求政府公开司法部掌握的⼤量爱泼斯
-坦案相关记录，特朗普当时签署了该法案。此后，司法部披露⽂件的范围、删减和遮盖程度持
-续受到国会议员质疑。
-新法案则赋予爱泼斯坦案受害者、州检察⻓及国会议员通过联邦法院起诉司法部的途径，以追
-究其未依法公开相关记录的责任。司法部此前坚持认为，已经遵守原有法律要求，并称部分材
-料受到法律特权和受害者隐私保护。
-因此，这场争议不仅关乎⽂件公开本⾝，也涉及国会能否通过司法追责机制，进⼀步约束⾏政
-
-部⻔对法律披露义务的执⾏。
-2027年国会控制权易⼿，特朗普政府⾯临更⼤监督压⼒
-此次投票的影响可能远超爱泼斯坦案本⾝。
-11⽉中期选举后，⺠主党已经赢得国会参众两院控制权，将于2027年1⽉正式接管国会。新⼀届
-国会将由⺠主党掌握议程设置权和关键委员会领导权，特朗普政府则将⾯对由共和党统⼀执政
-转向两党分掌⾏政与⽴法权的政治格局。
-⺠主党已经明确表⽰，将利⽤国会监督权加强对特朗普政府的调查。爱泼斯坦案⽂件披露、司
-法部处理相关材料的⽅式，以及政府是否充分履⾏法律义务，都可能成为新⼀届国会监督调查
-的重点。
-即将接任众议院监督委员会主席的⺠主党众议员Robert Garcia，已经指责特朗普政府在爱泼斯
-坦案⽂件问题上存在掩盖⾏为。⺠主党还计划进⼀步调查特朗普政府的其他政策和⾏政⾏为。
-不过，⺠主党控制国会并不意味着可以不受限制地推⾏⾃⼰的政策。特朗普仍然拥有总统否决
-权，⽽参议院多数⽴法还需要克服60票的程序⻔槛。新⼀届国会更直接的影响，可能体现在调
-查、听证、传唤政府官员，以及通过预算和⽴法谈判向⽩宫施压。
-
-从这个⻆度看，爱泼斯坦⽂件表决提供了⼀个值得关注的政治信号：即使在共和党仍掌握国会
-多数席位的最后阶段，特朗普也未能让党内议员在这⼀问题上统⼀⽴场。随着⺠主党明年接管
-两院，特朗普政府在关税、移⺠、政府⽀出及其他政策上的国会阻⼒也可能增加。
-这场围绕爱泼斯坦⽂件的较量，因⽽不仅是特朗普⼀次总统否决权遭遇挑战，也预⽰着2027年
-⽩宫与国会之间的权⼒博弈将进⼊新阶段。
-请发表您的评论
+五⼤重點
+1  美元指數12/16盤中升⾄106.247，為2025年3⽉以來新⾼，台灣時間12/17凌晨升破106、⽇內
+漲0.65%；彭博美元指數同步創2025年4⽉2⽇以來新⾼。
+2  歐元兌美元跌⾄1.0714、創21個⽉新低，英鎊跌⾄1.2763、創20個⽉新低；美元兌⽇圓升⾄
+162.20、為4個半⽉⾼點，美元兌瑞郎升⾄0.8726。
+3  推升主因是市場押注Fed連續升息，CME FedWatch顯⽰2027年1⽉升息⼀碼機率80.4%；⾼
+盛12/16把本輪最後⼀次升息預期由3⽉提前⾄1⽉。
+4  強美元壓抑貴⾦屬，現貨⿈⾦12/16跌破每盎司3,620美元、⽇內跌2.26%。
+5  美銀經理⼈調查顯⽰「做多美元」為2023年1⽉以來最擁擠的交易，部位過度集中使美元對
+Fed轉向訊號的回檔⾵險升⾼。
+三⼤結論
 
 ### Page 3
 
-图⽚
-1 条评论
-正在加载 ..
-表情 发布评论
+1  美元短期流動性需求仍⾼，宜以美元短券配對實際⽀出與保證⾦；當Fed轉向觀望、核⼼通膨
+下⾏且離岸融資穩定時，應逐步降低超出實際⽀出需求的美元集中。
+2  ⿈⾦在美元與實質利率同升時易遭賣壓，宜維持⼩部位並分批建倉；待美元、實質利率及信⽤
+利差停⽌同步上升，再提⾼中期⿈⾦配置。
+3  美台利差短期難收斂，新台幣承壓，以新台幣計價者應依⽀出期限設定避險⽐率；當美國政策
+轉向且出⼝商結匯增加時，新台幣才具較強反轉條件。
+事件 3
+12/16 美國12⽉綜合PMI初值51.3，創九個⽉新低
+五⼤重點
+1  標普全球公布美國12⽉綜合PMI初值降2.4點⾄51.3，為3⽉以來最低，市場原預期升⾄54.2；
+製造業PMI初值52.2，低於預期54。
+2  製造業PMI與新訂單指標均降⾄2⽉以來最低，製造業產出為2025年5⽉以來⾸度下降，服務業
+活動指標降⾄6⽉以來最低。
+3  標普全球⾸席商業經濟學家Williamson表⽰沒有單⼀因素能解釋放緩，調查列出⾼物價、經濟
+不確定性、⾦融市場波動與利率上升四項壓⼒。
+
+4  數據公布後美國2年期公債殖利率降⾄4.65%，美股收盤仍上漲，標普500指數漲1.16%。
+5  綜合PMI仍在50以上屬擴張，但已明顯回落；⾵險在於汽⾞與房市等利率敏感部⾨的放緩向服
+務業擴散。
+三⼤結論
+1  PMI回落符合利率敏感部⾨轉弱的軌跡，但仍處擴張，景氣循環判斷維持擴張；當就業廣度下
+降、實質消費放慢並擴散⾄企業投資時，應轉向趨緩情境並降低週期股權重。
+2  製造業新訂單降⾄年內低點，需檢視新訂單減客戶存貨差距是否開始收窄；若連⽉收窄且客戶
+與製造商庫存上升，應先降低需⼤量備料的硬體與物流部位。
+3  需求降溫有助短端政策利率終點下修；當物價⽉增放慢且勞動所得維持成⻑時，應先加碼⾼品
+質中期債，⻑天期公債仍待供給與標售承接確認。
+事件 4
+
+### Page 4
+
+12/16 美國財⻑⾙森特：Fed過度看後照鏡，盼勿過度緊縮
+五⼤重點
+1  美國財政部⻑⾙森特12/16在邁阿密活動上表⽰，Fed設定利率時「過多盯著後照鏡」，希望
+Fed不要過度緊縮。
+2  他指出汽⾞與房地產等利率敏感部⾨已出現放緩跡象，並把美股近期下跌歸因於⺠主黨贏得期
+中選舉後的增稅與監管疑慮，以及對Fed政策的擔憂。
+3  背景是Fed已在12/10以12⽐0通過升息⼀碼⾄4.00%⾄4.25%，點陣圖顯⽰2027年利率中值再
+升50個基點，⾙森特的批評直指後續升息路徑。
+4  他預估美國2026年GDP成⻑3%，並表⽰AI基礎建設投資放緩可能是良性調整，⽬前沒有AI引
+發的⽴即⾦融穩定⾵險。
+5  財政部資料顯⽰，截⾄12/15美國政府距41.1兆美元舉債上限僅剩4,174億美元，明年初債限可
+能再度牽動財政部現⾦帳戶與美元流動性。
+三⼤結論
+1  財⻑發⾔反映⾏政部⾨對緊縮的不滿，但政策仍取決於核⼼服務通膨與⼯資；基準情境為
+2027年第⼀季視數據決定，不宜把政治壓⼒視為Fed轉向訊號。
+
+2  舉債上限逼近，加上財政部把第⼀季現⾦帳戶⽬標提⾼⾄1兆美元，使2027年第⼀季成為美元
+流動性最緊的窗⼝；應以短券梯形保留可動⽤現⾦。
+3  當Fed升息後表態願意觀望且信⽤利差維持有序時，應逐步增持能把訂單轉為盈利的資產；若
+語氣仍鷹且⻑端利率續升，則壓低⾼估值成⻑股⽐重。
+事件 5
+12/16 Fed監管副主席鮑曼：通膨頑固，再升息前應先觀察能源與經濟
+五⼤重點
+1  Fed監管副主席鮑曼12/16於耶魯CEO峰會演講表⽰，她⽀持12⽉升息⼀碼⾄4.00%⾄4.25%，
+通膨⽐她預期更頑固，降低通膨仍是⾸要任務。
+2  她估計11⽉核⼼PCE年增3.4%、整體3.7%，並指今年核⼼通膨上升多由能源成本推動，能源
+價格回到衝突前⽔準後，通膨可望較快回到⽬標。
+
+### Page 5
+
+3  她表⽰貨幣政策沒有預設路徑，應及時且有節制地調整，再次升息前應給能源市場時間調整並
+觀察經濟。
+4  她警告若AI投資回報不如預期，可能出現股市估值⼤幅修正與私⼈融資成本急升，⾦融條件
+「看來不再是經濟成⻑的順⾵」。
+5  她點名AI相關融資的表外負債與循環融資⾵險，最⼤型銀⾏雖有曝險但資本充⾜；問答中並表
+⽰不反對調整或停⽤點陣圖。
+三⼤結論
+1  鮑曼兼顧抗通膨與觀望訊號，與12⽉升息、2027年第⼀季視數據決定的基準⼀致；當核⼼⽉
+增、服務通膨與⼯資同步放緩時，應把短端利率終點下修納⼊配置。
+2  她點名AI表外承諾與循環融資⾵險，⾼收益債與⾼槓桿新雲端應維持低曝險；待利息保障改
+善、續借市場回暖，再考慮在較⾼品質發⾏⼈增加配置。
+3  能源仍是通膨關鍵；當油價回落且近⽉價差收斂時，Fed觀望空間擴⼤，可分批由國庫券移向
+中期公債，若油價再度推升通膨則維持短久期。
+事件 6
+12/16 捷普上調2027財年財測，AI相關營收預估年增92%
+五⼤重點
+1  捷普12/16公布2027財年第⼀季（⾄11/30）營收125.46億美元，去年同期83.05億美元；核⼼
+
+EPS 4.96美元，去年同期2.85美元。
+2  公司把2027財年營收預估上調⾄504億美元，9⽉原預估445億美元；核⼼EPS預估由17.55美
+元上調⾄22.25美元，調整後⾃由現⾦流由約16億美元上調⾄逾18億美元。
+3  執⾏⻑Dastoor說明，優於預期來⾃客戶需求加速、供應鏈執⾏、市占提升與新產能表現優於
+計畫，⼋⼤終端市場中有七個年增。
+4  公司預估全年AI相關營收約276億美元、年增92%；股價當⽇⼤漲20.88%，費城半導體指數收
+漲逾6%，為三週多來最⼤漲幅。
+5  第⼀季營業現⾦流6.09億美元、調整後⾃由現⾦流4.28億美元，同期庫藏股⽀出6.99億美元，
+⾼於去年同期3億美元。
+三⼤結論
+
+### Page 6
+
+1  捷普同時上修營收、利潤率與⾃由現⾦流，符合偏好有交付與回款紀錄的AI硬體標準；當應收
+與存貨增速低於營收時，可維持此類供應鏈核⼼部位。
+2  費半單⽇⼤漲屬技術性反彈或基本⾯修復仍待驗證；應觀察盈利上修是否擴散、信⽤利差是否
+收斂，先由⼤盤與具現⾦流企業分批承接，避免追逐最擁擠板塊。
+3  AI相關營收占全年預估逾五成，⾼度連動雲端資本⽀出；當主要雲端客戶延後通電或付款時，
+應先重估此類供應商營運資⾦，並合併檢視台廠同客戶曝險。
+事件 7
+12/16 三星電⼦德州投資擴⼤⾄1,330億美元，加蓋三座先進晶圓廠
+五⼤重點
+1  三星電⼦12/16宣布把德州半導體投資提⾼⾄最⾼1,330億美元，原承諾逾370億美元，並在泰
+勒園區再建三座晶圓廠，規劃總數增⾄五座。
+2  三座新廠約投⼊750億美元，採2奈⽶或更先進製程，包括⾼頻寬記憶體（HBM）所需的基底
+晶粒，三星未公布新廠時程。
+3  泰勒⾸座廠預計2027年量產，第⼆座⽬標2030年量產；⽬前唯⼀確認的主要客戶是特斯拉，
+雙⽅簽有⾄2033年、165億美元的AI6晶⽚供應合約。
+
+4  投資規模遠⾼於三星2024年依晶⽚法案獲得的最⾼47.45億美元補助；台積電12/15才宣布德州
+新廠226億美元投資，美國先進製程產能競爭升溫。
+5  ⾵險在於客戶來源，三星晶圓代⼯對外銷售占⽐僅約3.3%，能否取得特斯拉以外的⼤客戶，決
+定新廠利⽤率與投資回收期。
+三⼤結論
+1  三星擴產屬供給端資本⽀出，短期不改變台積電跨GPU與ASIC共通環節的優勢；晶圓代⼯與
+先進封裝維持核⼼，當三星2奈⽶取得多家⼤客戶量產時，再重估產業占⽐。
+2  先進製程擴產將延伸設備、廠務與材料需求；應挑選已有訂單交付與回款紀錄的供應商，避免
+依投資⾦額直接換算營收。
+3  基底晶粒納⼊規劃顯⽰HBM競爭延伸⾄邏輯製程；記憶體部位以⾼階⻑約與驗收為主，當新
+增產能使報價回落時，應降低⼀般型記憶體的相對權重。
+
+### Page 7
+
+事件 8
+12/16 鴻海旗下亞灣超算以273億元向戴爾購置算⼒叢集
+五⼤重點
+1  鴻海旗下亞灣超算12/16晚間公告，向荷蘭商戴爾企業台灣分公司取得算⼒叢集及相關設備，
+⾦額新台幣273.26億元，⽤於擴充在台AI算⼒。
+2  亞灣超算表⽰將結合集團伺服器、散熱、供應鏈與資料中⼼的垂直整合能⼒建置GPU雲，並規
+劃在台建置100MW的AI資料中⼼。
+3  鴻海7⽉底上線的5MW NVIDIA HGX B300叢集已簽下⾸批⻑期租約、使⽤率逾90%，並通過
+NVIDIA範例雲端驗證。
+4  公司另規劃下⼀代Vera Rubin GPU叢集，採⽤Vera Rubin DSX AI⼯廠參考設計。
+5  ⾵險在於資本密集，GPU經濟壽命約5⾄6年，若租約期限短於設備折舊與電⼒合約，算⼒租⾦
+下滑將壓縮投資回報。
+三⼤結論
+1  鴻海由伺服器代⼯延伸⾄算⼒營運，收⼊由出貨轉向租⾦；評價需同看已通電容量、使⽤率與
+有效租⾦，⽽⾮只看採購⾦額。
+2  ⾸座叢集使⽤率逾90%且簽有⻑約，屬可驗證的收現證據；當新叢集通電、租約簽定且利息保
+
+障穩定時，可維持AI伺服器與ODM部位，否則先下調近期權重。
+3  資本⽀出⾼峰會推升折舊並占⽤資⾦；當應收與存貨增速⾼於營收、或機房上線遞延時，應重
+估其營運資⾦與融資需求，並與同客戶曝險的台廠合併控管集中度。
+事件 9
+12/16 歐元區12⽉綜合PMI初值51.3，德國製造業⼤幅低於預期
+五⼤重點
+1  標普全球公布歐元區12⽉綜合PMI初值51.3，低於預期52.0與前值51.9；製造業52.1、服務業
+50.9，均低於預期。
+2  德國製造業PMI初值52.1，預期54.6、前值55.1，服務業52.3，預期54.5；法國服務業45.9，
+低於預期48.0，持續萎縮。
+
+### Page 8
+
+3  調查說明德國復甦動能減弱，法國則因明年春季總統⼤選前的不確定性壓抑投資與消費。
+4  數據公布後歐元下跌0.4%⾄1.0718美元，德國10年期公債殖利率降⾄3.08%，為7⽉以來最
+低。
+5  ECB將於12/17公布利率決議，市場預期升息⼀碼⾄存款利率2.75%，焦點在是否暗⽰本輪緊
+縮結束。
+三⼤結論
+1  景氣降溫且能源已⾃⾼點回落，提⾼ECB在2027年上半年討論利率終點的可能；當薪資成本
+續降、核⼼通膨穩定時，再逐步提⾼歐元區中期債曝險。
+2  法國預算與明年⼤選不確定性仍在，債券宜按發⾏主體與法德利差分別設定上限，維持避開歐
+債的⽴場。
+3  歐股以內需公司現⾦流與能源成本篩選，保留定價能⼒與收益穩定的公司；當法德利差回穩且
+盈利修正擴⼤時，才提⾼中期權重。
+事件 10
+12/16 ⽇本11⽉貿易逆差1.22兆⽇圓，連續7個⽉逆差
+五⼤重點
+1  ⽇本財務省12/16公布11⽉貿易逆差1.2166兆⽇圓，市場預期逆差6,021億⽇圓，為連續第7個
+⽉逆差，規模創2025年1⽉以來最⼤。
+
+2  11⽉出⼝年增11.5%，低於預期15.2%；進⼝年增27.5%，⾼於預期25.0%，財務省說明逆差
+擴⼤主因原油等進⼝成本上升。
+3  逆差擴⼤代表⽇本對外淨⽀付增加，對⽇圓形成實需賣壓；美元兌⽇圓12/16升⾄162.20，為4
+個半⽉⾼點。
+4  ⽇銀12/18結束兩天會議，市場調查預期升息⼀碼⾄1.5%，將是今年第三次升息、1989年以來
+⾸⾒單⼀年度三次升息。
+5  12⽉起汽油補助逐步縮減、冬季電⼒⽡斯補貼不及去年，能源進⼝成本與國內通膨壓⼒可能同
+步上升。
+三⼤結論
+
+### Page 9
+
+1  能源推升的逆差削弱外需貢獻，⽇本成⻑動能轉向設備投資與財政；⽇股維持中性，保留設備
+⼯業，內需待實質薪資與消費改善再加碼。
+2  ⽇銀若如預期升息⾄1.5%，⽇圓能否⾛升仍取決於美國利率終點；當美⽇短端利差收斂且貿
+易收⽀改善時，才提⾼⽇圓分散曝險。
+3  出⼝商匯兌收益需扣除能源進⼝與海外成本；⽇本⻑天期公債維持低久期，當⽇銀上修利率終
+點且⻑券承接惡化時，應延後配置。
+待確認
+1. 推算值：事件6 AI相關營收占全年逾五成，為276億美元除以504億美元推算。
+2. 單⼀來源：事件3、9的PMI預期與分項、事件2 CME機率與美銀調查、事件10⽇銀預期未取得官⽅全⽂；事件1油
+輪爆炸為伊朗說法，美⽅未證實；事件5點陣圖說法出⾃問答，核⼼PCE 3.4%為鮑曼估計值。
+3. 官⽅尚未公布：ECB、英國央⾏與台灣央⾏12/17、⽇銀12/18決議均在本報告之後；三星新廠與亞灣超算資料中
+⼼時程未公布。
+4. 與上⼀輪⽐對：智利升息、12/15美股與輝達⾏情、美國PPI、威廉斯談話、習川會、台積電德州設廠、胡塞襲擊
+
+沙國、中國11⽉數據、台韓股重挫、美印協議均排除。
+5. 新事實說明：本期10件事件均發⽣於上⼀輪資料同步時間12/16 07:50之後；72⼩時內央⾏實際調整利率僅智利⼀
+例，因上⼀輪已成件未重列。
+6. 九⼤分類未⼊選：中國經濟與央⾏僅例⾏逆回購與⾞市數據；中美競爭無新⼀⼿事實；台灣經濟僅電價維持不
+變。英國11⽉CPI 3.6%、美國11⽉零售銷售因版⾯未成件。
+7. 六⼤實質內涵均已涵蓋，AI重要發展⾒事件6⾄8。
+資料同步時間
+資料同步時間：台灣時間12/17 07:50（快訊更新⾄12/17 05:02，其後以官⽅公告與市場報價補充）；
+涵蓋區間：台灣時間12/14 07:50⾄12/17 07:50；⽐對上⼀輪報告主旨：「全球⼗⼤財經事件｜
+2026/12/16 07:50（台灣時間）」。
+以上內容不構成個⼈投資建議。
 
 ---
-## Document 559: 凱基投顧_2467 志聖_潘俊宏_20261208
+## Document 562: 凱基投顧_2467 志聖_潘俊宏_20261208
 
 Source PDF: all report pdf/凱基投顧_2467 志聖_潘俊宏_20261208.pdf
 Report source: line報告備份
@@ -12178,7 +13052,7 @@ Dec-25 Feb-26 Apr-26 Jun-26 Aug-26 Oct-26
 資料來源：TEJ，凱基
 
 ---
-## Document 564: 凱基投顧_8299 群聯_沈漢軒_20261209
+## Document 567: 凱基投顧_8299 群聯_沈漢軒_20261209
 
 Source PDF: all report pdf/凱基投顧_8299 群聯_沈漢軒_20261209.pdf
 Report source: line報告備份
@@ -12780,79 +13654,9 @@ Recommendations & Target Price
 資料來源：TEJ，凱基
 
 ---
-## Document 583: 凱基投顧_Takeaway_9910 豐泰_劉昃恩_20261217
+## Document 606: 台湾中銀､インフレ圧力の広がりを警戒して２年９ヵ月ぶりの利上げ ～ＡＩ需要を追い風に高成長が続くなか､利上げと不動産融資_752edf00
 
-Source PDF: all report pdf/凱基投顧_Takeaway_9910 豐泰_劉昃恩_20261217.pdf
-Report source: line報告備份
-Date: 2026-12-17
-Pages: 2
-Extraction status: ok
-
-### Page 1
-
-十二月 17, 2026 研究網站: https://investment.kgisia.com.tw/Portal/Report/Index/Zh/R   1
-
-線上會議重點摘要
-
-豐泰 
-(9910 TT, NT$57.1, 持有)
-
-焦點內容 
-1. 目前訂單能見度維持 3-6 個月。最大客戶 Nike (美，營收佔比約 80%) 
-2027 年營收展望年減達高個位數，豐泰訂單亦欠佳；預計第二大客戶
-Salomon (法) 需求延續雙位數成長，但可能較去年減速。 
-2. 10-11 月營利率較 3Q26 疲軟，主要反映效率變化。今年越南和印度廠
-開始承接一些少量多樣、複雜度較高之訂單，因此效率起伏不定。 
-3. 2027 年並無大規模廠房及設備投資計畫。未來越南產能佔比將維持或
-減少，訂單將往雙印地區移動。 
-結論 
-豐泰 2027 年營收及獲利復甦能見度不明。目前凱基給予「持有」評等及
-目標價 72.6 元。
-
-營運近況更新 
- 目前訂單能見度維持 3-6 個月。最大客戶 Nike (美，營收佔比約 80%) 
-2027 年營收展望年減達高個位數，豐泰訂單亦欠佳；預計第二大客戶
-Salomon (法) 需求延續雙位數成長，但可能較去年減速。 
- 產品創新仍為主要客戶重要發展方向。 
- 今年前 11 月累計營收年減 2%；根據目前訂單，此趨勢尚難改善。 
- 10-11 月營利率較 3Q26 疲軟，主要反映效率變化；但得益於業外匯兌
-利益，單月每股盈餘優於 8-9 月水準。 
- 原物料價格波動對毛利率影響有限，主因公司訂有較快的反應機制。 
- 近年代工價格壓力漸升，各個生產基地基本工資成長率高達 7-16%，
-因應方式主要為效率調整與管理改善。 
- 2026 年越南、印尼及印度廠效率皆有待加強。越南和印度廠開始承接
-一些少量多樣、複雜度較高之訂單 (產能調整)，因此效率起伏不定。 
- 預計 2026-27 年 Crocs (美) 印度廠生產規模維持小幅增加，更加著重
-稼動率及效率提升，致力轉虧為盈。 
- 預計 2026 年資本支出略高於 20 億元，較過去三年 30-40 億元減少，
-對比 1Q-3Q26 已投入 17 億元，反映擴產放緩。 
- 2027 年並無大規模廠房及設備投資計畫。未來越南產能佔比將維持或
-減少，訂單將往雙印地區移動。 
- 3Q26 稅後淨利年減 45%、但季增 1%至 10.4 億元，折合每股盈餘
-1.01 元，主因營收平淡、利潤率收縮及業外收益減少。
-
-凱基投顧
-
-劉昃恩  
-886 2 2181 8035  
-tseen.liu@kgi.com
-
-張育程 
-886 2 2181 8735 
-eden.chang@kgi.com
-
-重要免責聲明，詳見最終頁
-
-### Page 2
-
-台灣 豐泰
-
-十二月 17, 2026 研究網站: https://investment.kgisia.com.tw/Portal/Report/Index/Zh/R   2
-
----
-## Document 671: 日銀金融政策決定会合（2026年12月） ～利上げ後も金融環境は緩和的との認識を示す。追加利上げに意欲～
-
-Source PDF: all report pdf/日銀金融政策決定会合（2026年12月） ～利上げ後も金融環境は緩和的との認識を示す。追加利上げに意欲～.pdf
+Source PDF: all report pdf/台湾中銀､インフレ圧力の広がりを警戒して２年９ヵ月ぶりの利上げ ～ＡＩ需要を追い風に高成長が続くなか､利上げと不動産融資_752edf00.pdf
 Report source: DLRI
 Date: 2026-12-18
 Pages: 5
@@ -12860,164 +13664,203 @@ Extraction status: ok
 
 ### Page 1
 
-BOJ Watching 
-onomic Trends
+Asia Trends
 
 2026年 12月 18日
 
 1/5 
-日銀金融政策決定会合（2026年 12月） 
-～利上げ後も金融環境は緩和的との認識を示す。追加利上げに意欲～ 
- 経済調査部 シニアエグゼクティブエコノミスト  新家 義貴 
-（℡：050-5474-7490）
+台湾中銀､インフレ圧力の広がりを警戒して２年９ヵ月ぶりの利上げ 
+～ＡＩ需要を追い風に高成長が続くなか､利上げと不動産融資規制の緩和を同時に実施～ 
+ 経済調査部 主席エコノミスト  西濵 徹 
+（℡：050-5474-7495）
 
 （要旨） 
-○ 日銀は政策金利を 1.25％から 1.50％に引き上げることを決定。2026年に入って３回目の利
-上げとなる。浅田委員と佐藤委員は、既往の利上げによる累積的な影響を見極める必要性を
-指摘し、利上げに反対した。 
-○ 公表文では、1.50％への利上げ後も金融環境は緩和的との認識が示された。また、基調的な
-物価上昇率を２％程度で安定させるためには追加利上げが必要であるとの考えがより明確に
-示された。一部にハト派的な材料もみられたが、総じてみれば、ややタカ派的な内容であっ
-たと評価できる。 
-○ 植田総裁会見では、①1.50％への利上げ後の金融環境に対する評価、②ＡＩ関連需要や金融
-市場の動向に対する認識、③物価上振れリスクに対する警戒度合い、④中立金利を超える水
-準まで利上げを行う可能性、の４点に注目したい。 
-○ 植田総裁会見前の現時点では、2027年３月、６月に追加利上げが実施され、政策金利が 2.00％
-に達するとの従来の見通しを維持する。ただし、政策金利が中立金利に近づくにつれて、利
-上げのタイミングや最終到達点を巡る不確実性は一段と高まるだろう。
-
-（植田総裁会見前に執筆）
-
-1. 利上げ後も金融環境は緩和的との認識を維持 
-日銀は 12月 17～18日に開催された金融政策決定会合において、政策金利を 1.25％から 1.50％
-に引き上げることを決定した。６、９月に続いて、2026年に入って３回目の利上げとなる。 
-金融市場調節方針の変更は賛成７、反対２で決定された。９月会合での利上げ時と同様、浅田
-委員、佐藤委員が据え置きを主張し、反対に回った。浅田委員はこれまでの利上げがタイムラグ
-を伴って経済・物価に及ぼす累積的な影響を見極める必要性を、佐藤委員は経済・物価の上下双
-方向の不確実性が高まるなか、既往の利上げの累積的な影響を慎重に見極める必要性を指摘して
-いる。
+○ 台湾中央銀行（ＣＢＣ）は、12月 17日に開催した定例理事会において、政策金利である公
+定歩合を 12.5bp引き上げ、2.125％とすることを全会一致で決定した。利上げは２年９ヵ月
+ぶりで、政策金利は約 18年ぶりの高水準となる。台湾では、世界的なＡＩ・半導体関連需要
+の拡大を追い風に輸出や民間設備投資が活発化する一方、原油高に伴うエネルギーインフレ
+やサービス物価の高止まりに加え、幅広い財に価格上昇の動きが広がっている。 
+○ ＣＢＣは、ＡＩ関連需要の旺盛な動きなどを反映して、2026年及び 2027年の実質ＧＤＰ成
+長率見通しをそれぞれ＋13.50％、＋7.08％に大幅に上方修正した。また、2027 年のインフ
+レ率及びコアインフレ率見通しをともに２％を上回る水準に上方修正するなど、需要インフ
+レ圧力の高まりや、コスト上昇圧力の波及による二次的なインフレの発生に警戒感を示した。 
+○ 楊金龍総裁は今回の決定を「予防的利上げ」と位置付け、期待インフレ率は比較的安定して
+いるとして、継続的な利上げ局面入りには慎重な姿勢を示した。また、ＡＩ関連産業の先行
+きを巡る懸念が金融市場の動揺を招く一方、輸出の先行きには楽観的な見方を維持した。足
+元の台湾ドル安については、外国人投資家による利益確定や資産配分の見直しが影響してお
+り、為替相場は今回の利上げの主要な判断材料ではなかったと説明した。 
+○ 一方、不動産市場における投機的な動きの後退や銀行融資の不動産分野への過度な集中の是
+正を受け、不動産関連の融資規制を大幅に緩和した。政策金利の操作とマクロプルーデンス
+政策を目的に応じて使い分ける姿勢を示したと捉えられるものの、規制緩和が利上げによる
+金融引き締め効果を一部相殺する可能性には注意が必要であろう。 
+○ ＣＢＣは当面、今回の利上げの効果を見極めると見込まれるが、高い経済成長を背景とする
+賃金上昇や台湾ドル安がインフレ圧力を強める場合、追加利上げを迫られる可能性もくすぶ
+る。他方、米国によるＡＩ関連規制の強化やＡＩ関連投資の収益性を巡る懸念は、台湾経済
+の下振れリスクとなる。ＣＢＣにとっては、インフレ圧力の高まりとＡＩ関連需要の変調に
+伴う景気の下振れリスクの双方を意識した金融政策運営が求められる局面が続くであろう。
 
 ### Page 2
 
-2/5
-経済・物価に関しては、10月の展望レポートで示された中心的な見通しに概ね沿って推移して
-いるとの判断が示された。国内景気に関する判断は概ね維持される一方、物価面では、企業間取
-引における価格上昇圧力が消費者段階にも「はっきりと波及してきている」との認識が示され
-た。足元では原油価格が下落しているものの、既往の原油高や円安、ＡＩ関連需要の拡大などに
-伴うコスト上昇の消費者物価への波及が進んでいることを、日銀も重視しているものとみられ
-る。
-基調的な物価上昇率については、２％の物価安定の目標と概ね整合的な水準となっているとの
-10月会合での判断が維持された。そのうえで、今回注目されるのは、基調的な物価上昇率が先行
-きも２％程度で推移するとの見通しに、「日本銀行が金融緩和の度合いを調整していくもとで」と
-の文言が加えられたことである。日銀の考え方自体が大きく変化したわけではないが、今回あえ
-てこの文言を追加したことには意味がある。現状の金融政策を維持したままでも基調的な物価上
-昇率が２％程度で安定するということではなく、金融緩和の度合いをさらに縮小していくこと
+2/5 
+【ＣＢＣはインフレ圧力の広がりを警戒し、２年９ヵ月ぶりとなる利上げを決定】 
+台湾中央銀行（ＣＢＣ）は、12月 17日に開催した定例理事会において、政策金利である公定歩
+合（再割引率）を 12.5bp引き上げ、2.125％とすることを全会一致で決定した。また、担保付き貸
+出金利及び短期貸出金利も、それぞれ 12.5bp引き上げ、2.500％、4.375％とすることを決定した。
+ＣＢＣは 2024年３月の定例理事会で利上げを実施して以降、10会合連続で政策金利を据え置いて
+きたものの、２年９ヵ月ぶりの利上げに踏み切った。結果、公定歩合は世界金融危機に見舞われた
+2008年以来、約 18年ぶりの高水準となる。 
+台湾では、世界的なＡＩ（人工知能）・半導体関連需要の旺盛な動きを追い風に、輸出は極めて高
+い伸びをみせており、半導体関連を中心
+とする民間設備投資も活発に推移して
+いる。一方、イラン情勢の悪化をきっか
+けとする原油価格の上昇がエネルギー
+インフレを招いたうえ、サービス物価の
+高止まりも重なり、インフレ圧力が強ま
+っている。11月のインフレ率は前年同月
+比＋2.53％と前月（同＋2.35％）から加
+速したほか、コアインフレ率も同＋
+2.31％と前月（同＋2.26％）から伸びが
+加速している（図１）。生鮮食料品の価格
+上昇に加え、携帯電話や美容・衛生用品など幅広い財に価格上昇の動きが広がっている。
 
-が、物価安定を実現するために必要であるとの考えを明確にしたものと解釈できるだろう。基調
-的な物価上昇率が２％を超えて上振れるリスクに対する警戒姿勢も維持されており、日銀の追加
-利上げに対する意欲は引き続き強いと考えられる。
-筆者が今回の公表文で特に注目していたのが、1.50％への利上げ後の金融環境に対する評価で
-ある。公表文には「政策金利の変更後も、緩和的な金融環境は維持されると考えている」と明記
-された。政策金利は日銀が推計する名目中立金利のレンジの下限を既に上回っているが、日銀と
-しては引き続き利上げ余地があるとの判断である。ただし、前回利上げ時の９月会合の公表文に
-あった「引き続き経済活動をしっかりとサポートしていく」との記述は削除されている。利上げ
-後も金融環境が緩和的であるとの判断は維持されたが、政策金利が 1.50％に達したことを踏ま
-え、金融環境の緩和度合いが相応に縮小しているとの認識があるのかどうかは、植田総裁会見で
-確認したいところである。
-一方、リスク要因については、これまでの「ＡＩ関連需要の拡大」との記述が「ＡＩを巡る動
+【世界的なＡＩ需要の旺盛な動きを反映して、今年及び来年の経済成長率見通しを大幅に上方修正】 
+会合後に公表された声明文では、足元でインフレ圧力が強まり、価格上昇の動きが幅広い財及び
+サービスに波及しつつあるとの認識を示した。2027年も力強い景気拡大が続き、需要面からのイン
+フレ圧力が一段と強まる可能性に言及した。そのうえで、コスト上昇圧力の波及や期待インフレ率
+の上昇を通じた二次的なインフレの発生を未然に防ぐべく、金利の引き上げが物価安定と経済・金
+融の健全な発展に資すると判断した。 
+世界経済について、ＡＩ関連投資の拡大を背景に製造業を中心に景気拡大が続いているとの認識
+を示した。一方、イラン情勢を巡る緊張が幾分緩和して原油価格などは頭打ちしているものの、依
+然高水準で推移している。輸送費の高止まりに伴うサプライチェーン全体でのコスト上昇を反映し
+て、世界的なインフレ圧力がくすぶっているとした。 
+加えて、米ＦＲＢ（連邦準備制度理事会）やＥＣＢ（欧州中央銀行）、日銀など主要国の中銀によ
+る追加利上げのほか、ＡＩ関連の投融資やその収益性に対する懸念の高まり、米国によるＡＩ関連
+規制の強化などを受けて、国際金融市場の動揺が強まっているとの認識を示した。 
+一方、台湾経済については、１～９月の経済成長率が前年同期比＋14.36％と想定を上回り、10
+月以降もＡＩ関連需要の拡大を追い風に輸出が大幅に拡大、民間設備投資や個人消費も堅調に推移
+図 1 インフレ率の推移
 
-向」へと変更された。10月の展望レポートでも、ＡＩ関連投資に見合った収益の拡大が実現しな
-い場合の調整リスクや、資金調達面のリスクについて言及しており、日銀は従来から上下双方向
-のリスクを認識していた。ただ、足元でＡＩ関連株を中心に株価が軟調に推移しているなかで、
-今回こうした文言の変更が行われたことは興味深い。ＡＩ関連投資の減速や金融市場の変調とい
-った下振れリスクに対する警戒度合いが従来よりも高まっているのかどうか、植田総裁会見で確
-認したい。
-今後の金融政策運営については、経済・物価・金融情勢に応じて政策金利を引き上げていくと
-の従来の方針が維持された。今回の会合では、２名の委員が利上げに反対したことや、利上げ後
-も経済活動をしっかりとサポートしていくとの記述が削除されたことなど、幾分ハト派的な材料
-もみられた。また、ＡＩを巡る下振れリスクへの警戒が強まっている可能性もある。一方で、
-1.50％への利上げ後も金融環境が緩和的であるとの認識が示されたことに加え、物価上振れリス
-クに対する強い警戒姿勢が維持され、基調的な物価上昇率を２％程度で安定させるためには追加
+（出所）CEICより第一ライフ資産運用経済研究所作成 
+-3
+-2
+-1
+0
+1
+2
+3
+4
+5
+6
+08 09 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26
+(%) コアインフレ率 インフレ率
 
 ### Page 3
 
 3/5 
-利上げが必要であるとの考えがより明確に示されたことなどを踏まえると、総じてみれば、今回
-の会合はややタカ派的な内容であったと評価できる。
+しているとした。雇用者数の増加や失業率の低下、緩やかな賃金上昇など、雇用・所得環境も改善
+しているとの認識を示した。このため、ＣＢＣは 2026年の実質ＧＤＰ成長率見通しを＋13.50％と
+９月時点（同＋11.48％）から上方修正した。2027年もＡＩ関連需要の拡大が輸出や民間設備投資
+をけん引し、家計の可処分所得の増加を背景に個人消費の拡大が続くとして、＋7.08％と９月時点
+（同＋5.82％）から上方修正し、高い経済成長が続くと見込んでいる。 
+物価については、国際原油価格やサービス物価の高止まりを反映して、2026年のインフレ率見通
+しを＋2.07％、コアインフレ率を＋2.19％とそれぞれ上方修正した。2027年も国際原油価格が比較
+的高水準で推移すると見込まれるほか、最低賃金や軍人、公務員、教職員の給与引き上げに伴い、
+一部の事業者が人件費の上昇分を販売価格に転嫁する動きを強めると見込んでいる。結果、2027年
+のインフレ率見通しを＋2.02％、コアインフレ率を＋2.03％とし、いずれも２％を上回る水準に上
+方修正した。
 
-2． 植田総裁会見の注目点 
-15時 30分からの植田総裁会見では以下のポイントに注目している。
+【楊総裁は今回の決定を「予防的利上げ」と位置付け、継続的な利上げ局面入りには慎重姿勢】 
+会合後に記者会見に臨んだ楊金龍総裁は、今回の決定を「予防的利上げ」と位置付けた。前回９
+月会合で政策金利を据え置いたことについて、物価情勢の判断を誤ったとの見方を否定したうえで、
+10月以降に価格上昇の裾野が一段と広がったことが今回の判断につながったと説明した。また、足
+元でインフレ圧力が強まっているものの、期待インフレ率は比較的安定しており、インフレが制御
+不能に陥っている状況にはないとの認識を示した。 
+足元の金融政策の方向性は引き締め気味であるとし、2026年及び 2027年のインフレ率見通しは
+いずれも２％をわずかに上回るにとどまり、持続的に上昇する兆候は確認されていないとした。先
+行きは、四半期ごとに経済・物価動向を見極める方針を示し、今回の決定をもって継続的な利上げ
+局面に入ったと判断することには慎重な姿勢をみせた。 
+ＡＩ関連産業の先行きに対する懸念を理由に金融市場が動揺していることについて、楊氏は金融
+市場と実体経済の動きは必ずしも一致しないとの認識を示した。ＡＩ関連産業の先行きや米国の通
+商政策を巡る不透明感が株式市場の調整を招く可能性を認めつつ、2027 年までの生産能力に関す
+る計画はおおむね固まっており、台湾の
+輸出財に対する実需が大きく変化する可
+能性は低いとして、輸出の先行きに引き
+続き楽観的な見方を示した。 
+一方、台湾ドル安の進行については（図
+２）、米ドル高に加え、台湾のハイテク関
+連株の上昇を受け、外国人投資家が利益
+確定や世界的な資産配分の見直しによる
+資金移転を活発化させていることが影響
+しているとした。そのうえで、内外金利
+差のみで足元の台湾ドル安を説明するこ
+図 2 台湾ドル相場(対ドル)の推移
 
-1.50％への利上げ後の金融環境をどう評価するか 
-今回の利上げによって政策金利は 1.50％に達し、日銀が推計する名目中立金利のレンジ（1.1～
-2.5％）の下限から相応に離れた水準となった。そうしたなかでも、今回の公表文では利上げ後も
-緩和的な金融環境が維持されるとの認識が示されている。 
-記者会見において、植田総裁が、既往の利上げによる影響は限定的で、金融環境はなお十分に
-緩和的との認識を強調するのか、それとも利上げによる累積的な影響を見極める必要性を従来以
-上に強調するのか。金融緩和の度合いがどの程度残っていると日銀が考えているのか、今後の利
-上げ余地を探るうえで重要なポイントとなる。 
-日銀はこれまで、利上げの影響を確認しながら中立金利までの距離を見極めていくとの考えを
-示してきた。中立金利の水準には不確実性が大きく、既往の利上げの影響も出尽くしていないと
-みられるなか、利上げ後の金融環境をどの程度の確信を持って緩和的と判断できるのか。また、
-その判断の根拠は何か。中立金利の水準について従来よりも踏み込んだ説明があるかどうかも含
-め、注目したい。
-
-ＡＩ関連需要や金融市場の動向をどう評価するか 
-足元ではＡＩ関連株を中心に株価が軟調に推移しており、ＡＩ関連投資の収益性や持続性に対
-する市場の見方にも変化が生じている。植田総裁も 11月 30日の講演で、ＡＩ関連企業の外部資
-金への依存度が高まるなか、一部の企業が資金調達面で制約に直面する可能性にも言及してい
-た。記者会見において、植田総裁が足元の株価調整を、あくまで過度な期待の修正に過ぎないと
-捉え、ＡＩへの将来的な需要の強さを強調するのか、それとも、資金調達環境の悪化などを通じ
-てＡＩ関連投資そのものが減速するリスクを従来以上に意識しているのかが注目される。 
-これまでＡＩ関連需要が世界経済のけん引役となっていたことを考えると、金融市場の不安定
-化やそれに伴う景気下振れリスクへの警戒が強まれば、今後の利上げペースにも影響する可能性
-がある。植田総裁が足元の金融市場の動向をどの程度懸念し、今後の政策判断にどう反映させる
-考えなのかを確認したい。
-
-物価上振れリスクに対する警戒度合いに変化はあるか 
-今回の公表文でも、基調的な物価上昇率が２％を超えて上振れるリスクへの警戒姿勢は維持さ
-れている。もっとも、10月会合以降、原油価格が下落する一方で円安が進行するなど、物価を取
-り巻く環境にも変化が生じている。植田総裁が、原油価格下落による物価抑制効果と円安による
+（出所）LSEGより第一ライフ資産運用経済研究所作成 
+28
+29
+30
+31
+32
+33
+34
+25/1 25/5 25/9 26/1 26/5 26/9
+(米ドル/台湾ドル)
+台湾ドル高↑
+台湾ドル安↓
 
 ### Page 4
 
 4/5 
-物価押し上げ効果をそれぞれどの程度見込んでいるか、既往のコスト上昇の川下価格への波及や
-半導体価格の上昇なども踏まえ、物価上振れリスクに対する警戒度合いに変化が生じているかを
-確認したい。 
-なお、米国で追加利上げが意識されるなか、日銀の利上げ観測が後退すれば、円安圧力が一段
-と強まる可能性がある。日銀はこれまで、企業の価格設定行動が積極化するなか、為替変動が物
-価に及ぼす影響が以前よりも大きくなっているとの認識を示してきた。植田総裁が、米国の金融
-政策を含めた対外環境を踏まえ、足元の円安を通じた物価上振れリスクへの警戒をどの程度強め
-ているかに注目したい。
+とは困難であり、今回の利上げが直ちに海外への資金流出の抑制につながるとは限らないとの見方
+を示した。今回の利上げを巡る議論において、為替相場は主要な判断材料ではなかったと説明した。
 
-中立金利を超える水準まで利上げを行う可能性はあるか 
-現在、日銀は政策金利を中立金利に近づけていく局面にある。今後の一つの論点は、中立金利
-への到達によって基調的な物価上昇率を２％程度で安定させることができると考えているのか、
-それとも、物価上振れリスクの大きさ次第では、政策金利を中立金利よりも高い水準まで引き上
-げ、金融引き締め的な領域に入る必要が生じると考えているのかである。今回の公表文では、基
-調的な物価上昇率が先行き２％程度で推移するとの見通しに、金融緩和の度合いの調整が前提と
-して加えられたが、どの程度の利上げが必要と考えているのかまでは明らかではない。植田総裁
-がターミナルレートについて具体的な水準を示すことはないだろうが、今回の利上げ局面のゴー
-ルをどのようにイメージしているかに注目したい。
+【利上げの一方で不動産関連の融資規制を緩和、政策目的に応じて手段を使い分ける方向へ】 
+今回の定例理事会では、利上げと同時に不動産関連の選択的な信用規制を緩和することを決定し
+た。ＣＢＣはこれまで、不動産市場における投機抑制のほか、銀行融資の不動産分野への過度な集
+中を是正すべく、住宅購入などに関する
+融資規制を実施してきた。その結果、銀
+行の貸出残高全体に占める不動産関連
+融資の割合は頭打ちしており、持ち家を
+有していない家計による住宅購入や、都
+市再開発、老朽建築物の建て替えなどに
+対する融資の割合も上昇している。こう
+した動きを反映して、不動産価格の上昇
+ペースも落ち着きを取り戻している（図
+３）。このため、ＣＢＣは不動産市場にお
+ける投機的な動きが後退し、これまでの
+融資規制が一定の成果を上げたと判断して、規制緩和に動く方針を示した。 
+具体的には、個人による２軒目の住宅購入に対する融資比率の上限撤廃、法人による住宅購入、
+個人による高額住宅及び３軒目以降の住宅購入、販売用住宅の売れ残り物件に対する融資比率の上
+限引き上げ（30％→40％）、高額住宅の認定基準の引き上げ、工業団地内の遊休地を担保とする融資
+規制の撤廃、としている。 
+楊氏は記者会見において、今回の規制緩和が比較的広範に及んだことを認める一方で、不動産開
+発業者からの圧力によるものとの見方を否定した。そのうえで、不動産関連融資への過度な集中の
+是正など、従来の政策目的がおおむね達成されたことを受けた判断であり、今後も段階的に規制の
+見直しを進める姿勢を示した。
 
-3． 2027年６月に 2.00％までの利上げを予想（植田総裁会見前） 
-植田総裁の記者会見前の現時点では、日銀が 2027年３月の金融政策決定会合で政策金利を
-1.75％へ引き上げ、その後、６月会合で 2.00％へ引き上げるとの従来の見通しを維持する。 
-日銀は 10月会合で基調的な物価上昇率が２％程度に達したことを事実上認定しており、金融政
-策運営の重点は２％への到達から２％での定着へと移っている。緩和的な金融環境が長く続くこ
-とが、基調的な物価上昇率の上振れにつながる可能性があることを踏まえれば、日銀には政策金
-利を比較的早いペースで中立金利に近づける誘因があると考えられる。 
-今後も日銀に利上げを促す最大の要因は、物価上振れリスクの大きさだ。既往の原油高に伴う
-コスト上昇は川下価格へと波及しているほか、ＡＩ関連需要の拡大に伴う半導体価格の上昇や円
-安も物価押し上げ要因となる。足元では原油価格が下落しているが、既往のコスト上昇に伴う価
-格転嫁はしばらく続くとみられ、原油価格下落による物価抑制効果が本格的に顕在化するまでに
-は時間を要するだろう。本日公表された 11月の全国ＣＰＩコアは前年比＋2.6％と、10月の同＋
-2.2％から大きく伸びを高めたが、この先も一段と上昇率の拡大が続き、2027年２～３月頃には前
-年比で＋３％台半ば程度に達する可能性があると筆者は予想している。 
-賃金と物価が相互に参照しながら上昇するメカニズムが強まっている現在、実際に物価上昇率
-の高止まりが長期化すれば、中長期的な予想物価上昇率に影響し、基調的な物価上昇率が２％を
-超えて上振れるリスクが高まる。日銀はこうしたリスクの顕在化を防ぐため、今後も利上げを継
+【ＡＩ関連需要を追い風とする景気拡大が続くなか、需要面からのインフレ圧力が今後の焦点に】 
+今回のＣＢＣによる利上げ実施の背景には、原油高をきっかけとするコストプッシュ型のインフ
+レ圧力がくすぶるなかで、世界的なＡＩ関連需要の拡大を追い風とする高い経済成長が続いている
+ことで、需要面からもインフレ圧力が強まることへの警戒感が高まっていることがある。ＣＢＣは
+９月会合において、2027 年のインフレ率及びコアインフレ率がいずれも２％を下回る水準に鈍化
+すると見込んでいたものの、今回はともに２％を上回る水準に上方修正された。これは、ＣＢＣが
+足元のインフレ圧力の持続性に対する警戒を強めていることを示唆している。 
+一方、利上げと同時に不動産関連の融資規制を大幅に緩和したことは、政策金利の操作を通じて
+経済全体のインフレ圧力の抑制を図りつつ金融システムの安定を目的とするマクロプルーデンス
+図 3 台北地域の不動産価格の推移
+
+（出所）CEICより第一ライフ資産運用経済研究所作成 
+110
+120
+130
+140
+150
+160
+170
+180
+190
+16 17 18 19 20 21 22 23 24 25 26
+(2011＝100)
 
 ### Page 5
 
@@ -13025,793 +13868,106 @@ onomic Trends
 なく変更されることがあります。また、記載された内容は、第一生命保険ないしはその関連会社の投資方針と常に整合的であるとは限
 りません。
 5/5
-続するとみている。
-米国の金融政策との関係も重要だ。米国で複数回の追加利上げが意識されるなか、日銀が今後
-の利上げに慎重な姿勢を示せば、日米金利差を巡る市場の見方を通じて、さらなる円安が進行す
-る可能性がある。円安が物価上振れリスクを一段と増幅させかねないことを踏まえれば、日銀が
-利上げペースを鈍化させるハードルは相応に高くなっていると考えられる。
-また、2027年春闘に向けて、主要な産業別労働組合は総じて前年並みの高い要求水準を掲げて
-いる。企業収益が高水準にあり、人手不足感も強いことを踏まえれば、2027年春闘でも 2026年並
-みの高い賃上げ率が実現する可能性は高い。３月会合の時点では連合の第１回回答集計は公表さ
-れていないものの、大手企業の回答状況や企業へのヒアリングなどを通じて賃上げの大勢を把握
+政策について、不動産市場や銀行の融資動向に応じて柔軟に見直す姿勢を示したと考えられる。し
+かし、今回の規制緩和が住宅需要の回復を促し、結果的に利上げによる金融引き締め効果を一部相
+殺する可能性に注意する必要がある。
+楊氏は今回の決定を予防的な措置と位置付けており、ＣＢＣは当面、今回の利上げが実体経済や
+物価動向に与える影響を見極めると見込まれる。しかし、ＡＩ関連需要の拡大を追い風に高い経済
+成長が続いており、賃金上昇を背景にサービス物価の高止まりの長期化のほか、台湾ドル安が輸入
+物価の押し上げにつながる場合には、追加利上げを迫られる可能性もくすぶる。
+ただし、米国によるＡＩ関連規制の強化や、ＡＩ関連投資の収益性に対する懸念が世界的な設備
 
-することは可能だ。賃上げの持続性に相応の確信が得られれば、３月会合での追加利上げは十分
-可能だろう。その後、中小企業を含めた賃上げの広がりや春先の価格改定の状況などを確認した
-うえで、６月にもう一段の利上げを実施すると予想している。
-なお、こうした利上げシナリオは、世界経済や金融市場が大きく崩れないことが前提となる。
-ＡＩ関連需要は米国経済を牽引するだけでなく、日本の輸出や設備投資にも大きな恩恵をもたら
-している。ＡＩ関連投資の拡大が続き、金融市場も大きな混乱に陥らなければ、日銀は物価上振
-れリスクへの対応を重視した政策運営を続けることが可能だろう。だが、ＡＩ関連株の大幅な調
-整が企業の資金調達環境の悪化や設備投資の抑制につながる場合や、金融市場の混乱が広がる場
-合には、日銀も利上げに慎重にならざるを得ない。
-現時点では、2027年６月の 2.00％を今回の利上げ局面の最終到達点（ターミナルレート）と予
-想している。中立金利の水準には不確実性が大きいものの、２％程度の物価上昇が定着すること
-
-を前提とすれば、政策金利２％は中立的な金利水準として十分想定し得る。また、2027年半ば以
-降は原油高などによる物価押し上げ圧力が次第に和らぐとみられることに加え、既往の利上げに
-よる景気下押し効果が徐々に顕在化してくる可能性もある。日銀はこの段階でいったん利上げを
-打ち止めとし、累積的な利上げの影響を見極める可能性が高いと考えている。
-もっとも、政策金利が中立金利に近づくにつれて、利上げのタイミングや最終到達点を巡る不
-確実性はこれまで以上に大きくなる。円安の進行などによって物価上振れリスクが想定以上に強
-まれば、２％を超える利上げも十分あり得る一方、既往の利上げによる景気下押し効果が想定以
-上に強まる場合には、利上げペースの鈍化や、２％に至る前での利上げの打ち止めも選択肢とし
-て浮上する。今回の会合で利上げに反対した２名の委員が、ともに既往の利上げの累積的な影響
-を見極める必要性を指摘したが、今後は政策委員会内でもこうした議論の重要性が一段と高まっ
-ていくだろう。
+投資の見直しにつながる場合は、ＡＩ・半導体関連への依存度を高めてきた台湾経済を取り巻く環
+境が一変する可能性もある。ＣＢＣにとっては、足元の高成長を背景とするインフレ圧力の高まり
+と、ＡＩ関連需要の変調に伴う景気の下振れリスクの双方を意識した金融政策運営が求められる局
+面が続くであろう。
+以 上
 
 ---
-## Document 676: 東南アジア経済の見通し～AI関連輸出の増勢鈍化で減速、フィリピンは持ち直しへ
+## Document 725: 経済財政諮問会議（2026年12月３日）解説 〜経済財政の見通し・試算の見直し～
 
-Source PDF: all report pdf/東南アジア経済の見通し～AI関連輸出の増勢鈍化で減速、フィリピンは持ち直しへ.pdf
-Report source: NLI
-Date: 2026-12-18
-Pages: 9
-Extraction status: ok
-
-### Page 1
-
-東南アジア 5カ国の成長率とインフレ率の見通し
-
-実質ＧＤＰ
-（前年比,％）
-（実） （実） （予） （予） （予）
-マレーシア 5.2 5.2 5.4 4.8 4.6
-タイ 2.9 2.4 2.5 2.3 2.5
-インドネシア 5.0 5.1 5.3 4.9 5.0
-フィリピン 5.7 4.4 2.6 4.4 5.4
-ベトナム 7.0 8.0 9.3 8.3 8.0
-（資料）ＣＥＩＣ、ニッセイ基礎研究所
-2024年2025年2026年2027年2028年
-消費者物価
-（前年比,％）
-（実） （実） （予） （予） （予）
-マレーシア 1.8 1.4 1.9 2.0 2.0
-タイ 0.4 ▲0.1 2.0 1.3 1.0
-インドネシア 2.3 1.9 3.3 3.1 2.8
-フィリピン 3.2 1.7 5.9 5.0 3.1
-ベトナム 3.6 3.3 4.3 3.4 3.9
-（資料）ＣＥＩＣ、ニッセイ基礎研究所
-2027年2025年2024年 2027年2026年
-１. 東南アジア５カ国の経済は、2026年 7-9月期も総じて底堅く推移した。外需では世界的
-な AI・半導体関連需要の拡大を背景に電気・電子製品を中心とする輸出が好調だったほ
-か、内需でも設備投資が拡大した。一方、個人消費の弱さや公共投資の停滞などから、
-各国の成長ペースには差がみられた。
-
-２. 消費者物価は足元では原油価格の下落により鈍化に転じているが、フィリピンは７％と
-高い。先行きはエネルギー価格上昇に伴う価格転嫁が続くが、2027年春以降は原油高の
-影響が一巡し、インフレ率は総じて低下しよう。ただし、中東情勢の再悪化に伴う原油
-価格の上昇やエルニーニョ現象による食品価格の高騰には引き続き注意が必要である。
-
-３. 金融政策は、2026年にフィリピンとインドネシアが物価高や通貨安を受けて利上げに転
-じた。先行きは、米国の追加利上げに伴う通貨安圧力などから、両国とマレーシアで 2027
-年初に追加利上げを予想する。その後は物価・通貨安圧力の緩和に伴い、フィリピンと
-インドネシアが 2027年末から利下げに転じると見込む。
-
-４. 実質 GDP成長率は、2027年は輸出の増勢鈍化や金融引き締めの影響からフィリピンを除
-く４カ国で低下すると予想する。ベトナムは８％台の高成長を維持し、マレーシアとイ
-ンドネシアも５％前後の成長が続こう。フィリピンは公共投資の正常化により 2027年に
-4.4％へ持ち直す一方、タイは家計部門の弱さから２％台の低成長にとどまると予想す
-る。 
-東南アジア経済の見通し  
-～AI関連輸出の増勢鈍化で減速、フィリピンは持
-ち直しへ
-
-経済研究部 准主任研究員  斉藤 誠 
-(03)3512-1780  msaitou@nli-research.co.jp 
-ニッセイ基礎研究所 2026-12-18
-
-### Page 2
-
-（物価：インフレ圧力は緩和に向かうも、フィリピンでは高止まり） 
-東南アジア５カ国の消費者物価上昇率は、2026年春以降、中東情勢の悪化に伴うエネルギー価
-格の上昇を背景に総じて上昇したが、足元では原油価格の下落などにより鈍化に転じている（図
-表２）。もっとも、フィリピンでは食品やサービス価格の上昇もあり、他の４カ国と比べて突出し
-て高い水準が続いている。 
-直近の消費者物価上昇率をみると、フィリピンは 11月に前年同月比 7.4％と前月（同 7.8％）
-から低下したものの、コメ価格が同 19.8％上昇したほか、コアインフレ率も同 5.4％と高止まり
-
-（図表１）
-
-0
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-Q1 Q2 Q3 Q4 Q1 Q2 Q3 Q4 Q1 Q2 Q3
-2024 2025 2026
-実質GDP成長率
-マレーシア タイ インドネシア
-フィリピン ベトナム
-（前年同期比、％）
-（資料）ＣＥＩＣ （四半期）
-
-### Page 3
-
-（金融政策：2027年初に３カ国で利上げ、年末には一部で利下げへ） 
-東南アジア５カ国の金融政策は、2025年から続いた利下げ局面が概ね一巡し、2026年は物価高
-や通貨安への対応から一部の国で金融引き締めに転じている。足元では原油価格の下落によりイ
-ンフレ圧力が和らぎつつあるものの、米国が９月に続き 12月にも利上げを実施しており、自国通
-貨安に伴う輸入物価の上昇への警戒が続いている。 
-国別にみると、インドネシア中銀はルピア相場の安定を図るため、5～6月に続き 11月と 12月
-にも利上げを実施し、政策金利を 6.25％まで引き上げた。フィリピン中央銀行も食品・エネルギ
-ー価格の上昇が幅広い品目に波及するなか、４月から５会合連続で累計 1.50％ポイントの利上げ
-を実施し、政策金利を 5.75％とした。一方、マレーシア中銀は 2.75％、タイ中銀は２月の利下げ
-後に 1.00％で据え置いており、ベトナム国家銀行もリファイナンスレートを 4.50％に維持してい
-る。 
-先行きは、米国の追加利上げに伴う資本流出や通貨安への警戒から、インドネシアでは 2027年
-初に政策金利を 6.75％まで引き上げると予想する。フィリピンでも根強いインフレ圧力やペソ安
-を背景に 6.00％へ追加利上げするとみられる。その後、両国は物価・通貨安圧力の緩和に伴い
-2027年末から段階的な利下げに転じ、2028年
-末にはそれぞれ 5.50％、4.50％まで引き下げ
-ると予想する。マレーシアでは景気の堅調な推
-移を背景に、2025年７月の予防的な利下げを
-元に戻す形で 2027年初に 3.00％へ利上げしよ
-う。一方、タイは内需の弱さから緩和的な金融
-政策を維持し、ベトナムも物価・為替が比較的
-安定するなか、2028年まで政策金利の据え置
-きが続くと見込む。 
-（図表２）
-
-（図表３）
-
-▲2%
-▲1%
-0%
-1%
-2%
-3%
-4%
-5%
-6%
-7%
-8%
-9%
-2024 2025 2026
-消費者物価上昇率（前年同月比）
-（資料）ＣＥＩＣ
-インドネシア
-マレーシア
-フィリピン
-タイ
-ベトナム
-（月次）
-0
-1
-2
-3
-4
-5
-6
-7
-8
-Q1 Q2 Q3 Q4 Q1 Q2 Q3 Q4 Q1 Q2 Q3 Q4 Q1 Q2 Q3 Q4
-2025年 2026年 2027年 2028年
-（％）
-（四半期）（注）ベトナムの政策金利はリファイナンスレートとした。
-（資料）ＣＥＩＣを元にニッセイ基礎研究所作成
-フィリピン
-マレーシア
-政策金利の見通し
-ベトナム
-タイ
-インドネシア予測
-
-### Page 4
-
-（経済見通し：2027年は輸出鈍化や高金利から減速、フィリピンは回復へ） 
-東南アジア５カ国の経済は、2026年は世界的な AI・半導体関連需要の拡大を背景に輸出や設備
-投資が景気を支え、総じて底堅い成長となる見通しである。2027年は輸出の増勢鈍化や金融引き
-締めの影響からフィリピンを除く４カ国で成長率が低下すると予想する。もっとも、インフレ圧
-力の緩和や公共投資の拡大が内需を下支えし、2028年は金融緩和の効果も加わり、総じて安定し
-た成長が続くとみられる。 
-外需については、AI・データセンター関連需要を背景に電気・電子製品を中心とする財輸出が
-引き続き景気を下支えしよう。特にマレーシアやベトナムでは、サプライチェーンの再編に伴う
-対内直接投資の拡大が輸出競争力の向上につながるとみられる。もっとも、2027年以降は世界的
-な AI関連需要の増勢鈍化や前年の高い伸びの反動から、財輸出の伸びは次第に低下すると予想す
-る。一方、観光業は国際航空便の復旧や原油安に伴う旅行コストの低下を背景に持ち直し、サー
-ビス輸出の拡大に寄与しよう。 
-内需は国によって回復ペースに差がみられよう。マレーシアでは良好な雇用・所得環境を背景
-に民間消費が底堅く、ベトナムでは政府の積極的なインフラ整備や外資系企業の設備投資が高成
-長を支えるとみられる。インドネシアは政府支出による景気の押し上げ効果が薄れるほか、金利
-上昇が家計消費や民間投資の重石となろう。フィリピンでは高金利の影響が残るものの、公共投
-資の正常化やインフレ鈍化に伴う家計の購買力の改善により内需が持ち直すとみられる。一方、
-タイでは高水準の家計債務や弱い所得環境から民間消費の回復は緩やかなものにとどまろう。 
-リスク要因としては、米国の通商政策や世界的な AI関連投資の動向に注意が必要である。米国
-が追加関税を引き上げた場合、対米輸出依存度の高いベトナムやタイ、マレーシアを中心に景気
-が下振れる恐れがある。また、AI関連投資が想定以上に減速すれば、電気・電子製品の輸出のみ
-ならず、域内の設備投資にも影響が及ぶ可能性がある。このほか、中東情勢の再悪化に伴う原油
-価格の高騰やエルニーニョ現象による農業生産の減少も、物価上昇や金融緩和の遅れを通じて内
-需を下押しする要因となる。 
-実質 GDP成長率は、2026年はベトナムが前年比 9.3％と突出した高成長となるほか、マレーシ
-アが同 5.4％、インドネシアが同 5.3％と５％台の成長を維持する一方、フィリピンは同 2.6％、
-タイは同 2.5％と低成長にとどまると予想す
-る（図表４）。2027年はベトナムが 8.3％、イ
-ンドネシアが 4.9％、マレーシアが 4.8％、タ
-イが 2.3％へ減速する一方、フィリピンは
-4.4％へ回復しよう。2028年はフィリピンが
-5.4％へと回復を続け、インドネシアも
-5.0％、タイも 2.5％へ小幅に上昇するとみら
-れる。ベトナムは 8.0％、マレーシアは 4.6％
-へ緩やかに減速するものの、引き続き底堅い
-成長を維持すると予想する。
-
-（図表４）
-
-5.4 
-2.5 
-5.3 
-2.6 
-9.3 
-4.8
-2.3
-4.9
-4.4
-8.3
-4.6 
-2.5 
-5.0 5.4 
-8.0 
-0
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-マレーシア タイ インドネシア フィリピン ベトナム
-（％）
-（資料）ＣＥＩＣを元にニッセイ基礎研究所が作成
-2028年
-2026年
-実質ＧＤＰ成長率の見通し
-2027年
-
-### Page 5
-
-（図表６）
-
-▲6%
-▲4%
-▲2%
-0%
-2%
-4%
-6%
-8%
-2023 2024 2025 2026
-民間消費 政府消費
-民間投資 公共投資
-在庫変動 純輸出
-実質ＧＤＰ成長率
-実質ＧＤＰ成長率（支出別寄与度）（前年同期比）
-（資料）ＣＥＩＣ （四半期）
-0%
-1%
-2%
-3%
-4%
-5%
-6%
-2023 2024 2025 2026
-インフレ率・政策金利
-（資料）ＣＥＩＣ
-（前年同月比）
-政策金利
-CPI上昇率
-コアCPI上昇率
-（月次）
-
-### Page 6
-
-（図表８）
-
-▲12%
-▲10%
-▲8%
-▲6%
-▲4%
-▲2%
-0%
-2%
-4%
-6%
-8%
-10%
-12%
-14%
-2023 2024 2025 2026
-民間消費 政府消費 総固定資本形成 在庫変動
-純輸出 残差 実質ＧＤＰ成長率
-実質ＧＤＰ成長率（支出別寄与度）（前年同期比）
-（四半期）（資料）ＣＥＩＣ
-▲2%
-▲1%
-0%
-1%
-2%
-3%
-4%
-5%
-6%
-7%
-2023 2024 2025 2026
-ＣＰＩ上昇率
-（前年同月比）
-インフレ率と政策金利
-（月次）（資料）ＣＥＩＣ
-コアＣＰＩ上昇率
-（前年同月比）
-政策金利
-インフレ目標
-
-### Page 7
-
-（図表 10）
-
-▲3
-▲2
-▲1
-0
-1
-2
-3
-4
-5
-6
-7
-8
-2023 2024 2025 2026
-家計消費 政府消費 総固定資本形成 在庫変動
-純輸出 統計上の不突合 実質GDP成長率
-実質ＧＤＰ成長率（支出別寄与度）
-（四半期）（資料）ＣＥＩＣ
-（前年同期比,％）
-▲1%
-0%
-1%
-2%
-3%
-4%
-5%
-6%
-7%
-2023 2024 2025 2026
-インフレ率と政策金利
-（月次）（資料）ＣＥＩＣ
-インフレ目標
-CPI上昇率（前年同月比）
-コアCPI上昇率（前年同月比）
-政策金利
-
-### Page 8
-
-（図表 12）
-
-▲4%
-▲2%
-0%
-2%
-4%
-6%
-8%
-10%
-2023 2024 2025 2026
-民間消費 政府消費 資本投資 在庫変動
-貴重品 純輸出 統計上の不突合 実質ＧＤＰ成長率
-実質ＧＤＰ成長率（支出別寄与度）（前年同期比）
-（四半期）（資料）フィリピン統計庁
-0%
-1%
-2%
-3%
-4%
-5%
-6%
-7%
-8%
-9%
-2023 2024 2025 2026
-ＣＰＩ上昇率
-インフレ率と政策金利
-（月次）（資料）ＣＥＩＣ
-翌日物借入金利翌日物貸出金利
-インフレ目標
-翌日物預金金利
-
-### Page 9
-
-（図表 14）
-
-▲1
-0
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-2023 2024 2025 2026
-農林水産業 工業・建設業 サービス業 純間接税 実質ＧＤＰ成長率
-（四半期）（資料）ベトナム国家統計局よりニッセイ基礎研究所作成
-実質ＧＤＰ成長率（産業別寄与度）（前年同期比、％）
-▲1%
-0%
-1%
-2%
-3%
-4%
-5%
-6%
-7%
-2023 2024 2025 2026
-インフレ率と政策金利
-（資料）ベトナム国家統計局、ベトナム国家銀行 （月次）
-再割引金利
-ＣＰＩ上昇率
-（前年同月比）
-コアＣＰＩ上昇率
-（前年同月比）
-リファイナンス金利
-
----
-## Document 689: 注文より強いデータが届く 米国の利上げが続きそう
-
-Source PDF: all report pdf/注文より強いデータが届く 米国の利上げが続きそう.pdf
+Source PDF: all report pdf/経済財政諮問会議（2026年12月３日）解説  〜経済財政の見通し・試算の見直し～.pdf
 Report source: DLRI
-Date: 2026-12-02
+Date: 2026-12-09
 Pages: 4
 Extraction status: ok
 
 ### Page 1
 
-2026年 12月 2日(水)
+Economic Trends
+
+2026年 12月 9日
 
 1/4 
-注文より強いデータが届く 米国の利上げが続きそう 
- 経済調査部主席エコノミスト藤代宏一 
-（℡：050-5474-6123）
+経済財政諮問会議（2026年 12月３日）解説 
+〜経済財政の見通し・試算の見直し～ 
+ 経済調査部 首席エコノミスト 永濱 利廣（℡：050-5474-7492）
 
-・12月２日公表のＩＳＭ製造業景況指数、JOLTS統計は共に米国経済の底堅さを印象付ける結果
-であった。株式に対しては、短期的にはＦｅｄの利上げを正当化することで逆風となる一
-方、やや長い目でみれば、企業業績拡大の期待を膨らませる結果であったと判断される。
+（要旨） 
+⚫ 補正予算依存からの脱却と令和 9年度予算を機に、「強い経済」と「財政の持続可能性」の両立
+に向け、経済財政の見通し・試算を「責任ある積極財政」元年にふさわしいものへ刷新する。実
+質 GDPや個人消費のマイナス、中東情勢・市場変動・AI投資調整などの下振れリスクを踏まえ、
+定期点検と機動的な軌道修正を行う「新たな経済財政運営のサイクル」を確立する。 
+⚫ 具体的には、①「成長型経済」への構造変化を踏まえ、乖離要因の検証や経済・税収推計の精度
+を高める。②飲食料品の消費税率引下げや電気・ガス料金支援による物価低下効果、日本成長戦
+略等による成長率引上げ効果を分かりやすく反映する。③潜在成長率、GDPギャップ、名目・実
+質賃金上昇率などの重要指標を追加し、進捗点検に活用する。④実質 GDP・消費者物価の四半期
+パスを提示し、年 4回の点検・アップデート試算公表を通じて市場との対話や信認確保につなげ
+る。⑤秋〜年末〜年初の予算・見通し・試算の連動、春・秋の点検・アップデート、年央〜夏の
+骨太方針・年央改定・中長期試算改定・概算要求基準への接続を回しつつ、別途「多角的な分析・
+検証」も行う。 
+⚫ 筆者提言は２点。①実質賃金上昇率の追加や点検強化を評価しつつ、家計の実感を捉えるために
+「実質可処分所得」も定期的に点検すべき。②「強い経済」と「財政の持続可能性」の両立には
+税外収入の見積もり精緻化も不可欠。2027年度末に約 7兆円残る見込みの基金について、国庫債
+務負担行為への切替えを進めつつ年内をめどに具体的な国庫返納スケジュールを確定すべき。日
+本銀行の国庫納付金についても、予算見積もりの適正化と安定財源としての評価を進めるべき。
 
-・11月のＩＳＭ製造業景況指数は55.4と10月から0.1pt低下に留まった。過去６ヶ月程度、概ね
-横ばいで推移しているものの、2025年平均の48.9を大幅に上回っており、製造業は全体とし
-て堅調である。サブ項目では新規受注が56.9と高水準にあるほか、雇用も54.2と強い数値が
-示されている。類似指標の製造業ＰＭＩも53.8と良好な水準にあり、多方面から景況感の良
-さが窺える。
-
-・日経平均株価は先行き 12ヶ月 72,000円程度で推移するだろう 
-・USD/JPYは先行き 12ヶ月 155円程度で推移するだろう 
-・日銀は政策金利を１月に 1.5％とした後、28年 3月までに 2.25％とするだろう 
-・FEDは FF金利（誘導目標上限）を、12月に 4.25％へ引き上げるだろう 
-35
-40
-45
-50
-55
-60
-65
-15 16 17 18 19 20 21 22 23 24 25 26 27
-米国 製造業景況感
-(備考）ISM, S&P Globalにより作成
-ＩＳＭ
-ＰＭＩ
+１．はじめに 
+2026年 12月３日に開催された経済財政諮問会議では、『経済財政の見通し・試算の見直し』について
+議論が繰り広げられた。 
+そこで本稿では、会議資料を基に、諮問会議で展開された内容と筆者の意見を紹介する。 
+２. 経済財政の見通し・試算の見直し 
+民間議員ペーパーでは、補正予算依存から脱却し、令和 9年度予算を契機に「強い経済」の実現と
+「財政の持続可能性」の確保を進める方針のもと、経済財政の見通し・試算を「責任ある積極財政」
+元年にふさわしいものへ見直す提言がされた。
 
 ### Page 2
 
 2/4 
-・ハイパースケーラーを筆頭にＡＩ・半導体企業の存在感が高まるなか、伝統的な米製造業指
-標の注目度は年々低下している。もっとも、製造業の景況感指数はS&P500の予想ＥＰＳとの
-連動性が保たれており、依然として業績の方向感を探る一助となる。ＩＳＭやＰＭＩが50を
-上回っている局面で過度に慎重になることは避けたい。
+中でも、2026年 7〜9月期の実質 GDP成長率が 4四半期ぶりのマイナス（実質個人消費は 2四半期連
+続のマイナス）となり、中東情勢や金融資本市場の変動、AI投資の調整リスクなど下振れリスクが高
+まっていることを受け、定期的・継続的な点検と機動的かつ的確な軌道修正を行う「新たな経済財政
+運営のサイクル」の確立を目指すべきとされた。
 
-・10月JOLTS統計も全体的に堅調であった。求人件数は前月比＋2.8％、773.9万件となり、２ヶ
-月連続で増加した。2025年12月からは＋18.2％の増加を遂げており、明らかに基調が強まっ
-ている。これは雇用統計における雇用者数の増加ペース加速とも整合的である。この間、失
-業者数は減少傾向にあるため、失業者一人あたりの求人件数は1.09まで高まっており、労働
-需給が引き締まる方向にあることが窺える。この尺度はかつてＦｅｄが労働市場由来のイン
-フレ圧力を計測する際に重視していたものである。
-
--30
--20
--10
-0
-10
-20
-30
-40
-50
-30
-35
-40
-45
-50
-55
-60
-65
-70
-10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
-製造業景況感・予想ＥＰＳ
-(備考）ISM,S&PGlobal,LSEGにより作成
-予想EPS(右)
-ISM,PMI平均
-（ISM,PMI平均） （前年比、％）
-5
-6
-7
-8
-9
-10
-11
-12
-13
-17 18 19 20 21 22 23 24 25 26 27
-ＪＯＬＴＳ求人件数
-(備考）米労働省により作成 3ヶ月平均
-（百万件）
+（出所）内閣府 
+具体的な見直しのポイントは 4つである。 
+1点目が推計の精緻化である。具体的には、賃金・物価・金利が上昇する「成長型経済」への構造変
+化を踏まえ、見通しと実績の乖離要因を検証し、翌年度の経済見通しや税収見積りを精緻化すべきと
+された。また、中長期試算でも経済成長と税収の関係を見直すなど、推計精度を高めるべきとされ
+た。 
+2点目が、重要政策の効果の反映である。具体的には、飲食料品の消費税率の臨時的な引下げや電
+気・ガス料金支援などによる物価引下げ効果を経済見通しに反映すべきとされた。また、日本成長戦
+略等による成長率引上げ効果を抽出し、中長期試算等で分かりやすく示すべきとされた。
 
 ### Page 3
 
 3/4
+3点目が、公表系列の充実である。具体的には、従来の需要項目や物価中心の構成に加え、成長戦略
+の目標である「潜在成長率」「GDPギャップ」「名目・実質賃金上昇率」等の重要指標についても政府
+見通しを示し、「成長型経済」への移行の進捗を点検する材料とすべきとされた。
+4点目が四半期毎の経済情勢の点検である。具体的には、12月（閣議了解）・1月（閣議決定）の政
+府経済見通しや、概ね 7月の年央改定時に実質 GDPと消費者物価の四半期パスを示すべきとされた。
+また、これに加え、春（4月頃）や秋（10月頃）にも実績・進捗を確認し、海外経済や為替等の外的
+環境変化（短期マクロ計量モデルの乗数等）を反映したアップデート試算を公表することで、四半期
+ごとに点検を行い、市場とのコミュニケーションや信認確保につなげるべきとされた。
+そして、「新たな経済財政運営のサイクル」のイメージとしては、まず秋〜年末〜年初にかけて、
+予算編成の基本方針、政府経済見通し（重要政策の反映・公表系列の充実・四半期パスの提示）、予
 
-・次に解雇率に目を向けると、10月は0.98％へと0.06％ptも低下し、2024年６月以来で初めて
-１％を割れた。企業内に存在する余剰労働力が少ないことがわかる。そうした状況下、自発
-的離職率ははっきりとした上昇傾向にある。自発的離職率は、10月単月こそ2.07％へと
-0.09％pt低下したものの、３ヶ月平均では前月から0.04％pt上昇し、2.05％となっている。
-2025年後半を底に緩やかな上昇傾向にある。このことは労働者が待遇改善を求め、自ら職を
-辞して、転職活動をする動きが活発化していることを意味するため、賃金上昇圧力として認
-識される。
-
-・こうした結果は、金融市場に対して複雑な意味を持つ。労働市場の改善それ自体は景気や企
-業業績に対して間違いなく朗報である一方、労働需給の逼迫化に伴う賃金上昇圧力の強まり
-は、Ｆｅｄの利上げ観測を高め、金利上昇・株安の圧力に変換される。 
-0
-2
-4
-6
-8
-10
-12
-14
-16
-18
-20
-01 03 05 07 09 11 13 15 17 19 21 23 25 27
-失業者数・求人件数
-(備考）米労働省により作成
-（百万件）
-失業者数
-求人件数
-0.0
-0.5
-1.0
-1.5
-2.0
-2.5
-01 03 05 07 09 11 13 15 17 19 21 23 25 27
-失業者一人あたりの求人件数
-(備考）米労働省により作成
-0.5
-0.7
-0.9
-1.1
-1.3
-1.5
-1.7
-1.9
-17 18 19 20 21 22 23 24 25 26 27
-米国 解雇率
-(備考）米労働省により作成
-（％）
-1.4
-1.6
-1.8
-2.0
-2.2
-2.4
-2.6
-2.8
-3.0
-17 18 19 20 21 22 23 24 25 26 27
-自発的離職率
-(備考）米労働省により作成 ３ヶ月平均
-（％）
-
-### Page 4
-
-経済研究所が信ずるに足ると判断した情報に基づき作成していますが、その正確性、完全性に対する責任は負いません。見通しは予告
-なく変更されることがあります。また、記載された内容は、第一生命保険ないしはその関連会社の投資方針と常に整合的であるとは限
-りません。
-4/4
-・筆者は12月ＦＯＭＣで25bpの利上げが決定された後、原油価格が落ち着くことを条件に、１
-月ＦＯＭＣでは様子見に転じると予想してきた。しかしながら、こうした労働市場の底堅さ
-に鑑みると、１月も利上げに動く公算が大きくなっていると判断している。利上げ観測が後
-退し、金融相場の様相を呈する局面の到来はやや期待しにくくなった。
-
----
-## Document 691: 消費者物価指数（全国・2026年11月） ～12月もしくは１月に３％台に。その後も一段と伸びを高める可能性大～
-
-Source PDF: all report pdf/消費者物価指数（全国・2026年11月） ～12月もしくは１月に３％台に。その後も一段と伸びを高める可能性大～.pdf
-Report source: DLRI
-Date: 2026-12-18
-Pages: 4
-Extraction status: ok
-
-### Page 1
-
-Economic Indicators
-
-2026年 12月 18日
-
-1/4 
-消費者物価指数（全国・2026年 11月） 
-～12月もしくは１月に３％台に。その後も一段と伸びを高める可能性大～ 
-経済調査部 シニアエグゼクティブエコノミスト 新家義貴 
-（℡：050-5474-7490）
-
-エネルギー主導で上昇率が大きく拡大 
-本日総務省から発表された 26年 11月の全国消費者物価指数では、生鮮食品を除く総合（ＣＰ
-Ｉコア）が前年比＋2.6％と、10月の＋2.2％から上昇率が 0.4％Pt拡大した（市場予想：前年比
-＋2.6％、筆者予想：＋2.5％）。３ヵ月連続で上昇率が拡大しており、季節調整済み前月比でも＋
-0.7％と高い伸びとなった。政府による夏の電気・ガス料金支援が終了したことに加え、既往の資
-源価格上昇が反映されたことで、電気・ガス代が大幅に上昇したことが主因である（電気・都市
-ガス代の前年比寄与度：＋0.11％Pt → ＋0.51％Pt）。 
-日銀版コア（生鮮食品及びエネルギーを除く総合）は前年比＋2.2％と、前月と同じ伸びとなっ
-た。季節調整済み前月比は＋0.2％と、10月に続き安定的な上昇となっている。また、米国型コア
-（食料及びエネルギーを除く総合）は前年比＋2.2％と、前月の＋2.1％からやや伸びを高めてい
-る。10月の全国ＣＰＩ、11月の都区部ＣＰＩではコアコアが事前予想を下回ったが、今回の結果
-は概ね事前予想通りで意外感はない。 
-今回のＣＰＩコアの上昇率拡大は、ほぼ電気、ガス代によって説明可能だ。ただし、それ以外
-でも、米類の下落幅拡大や宿泊料の伸び鈍化が押し下げ要因となるなか、米以外の食料品や日用
-(単位：％）
-総合 生鮮除く総 合
-食料（酒類除
-く）及びエネ
-ルギー除く総
-合
-生鮮食品及
-びエネルギー
-を除く総合
-石油製品 総合 生鮮除く総 合
-食料（酒類除
-く）及びエネ
-ルギー除く総
-合
-生鮮食品及
-びエネルギー
-を除く総合
-石油製品
-前年比 前年比 前年比 前年比 前年比 前年比 前年比 前年比 前年比 前年比
-26 1月 1.5 1.9 1.5 2.5 ▲ 10.1 1.6 2.0 1.4 2.3 ▲ 12.2
-2月 1.3 1.5 1.5 2.4 ▲ 10.9 1.6 1.9 1.5 2.4 ▲ 12.6
-3月 1.5 1.7 1.6 2.4 ▲ 3.0 1.5 1.8 1.4 2.2 ▲ 0.2
-4月 1.4 1.4 1.2 1.9 ▲ 5.4 1.4 1.4 0.9 1.7 ▲ 7.6
-5月 1.5 1.4 1.2 1.8 ▲ 2.7 1.3 1.2 0.6 1.5 ▲ 5.7
-6月 1.6 1.6 1.2 1.7 2.4 1.6 1.5 1.0 1.7 0.3
-7月 1.9 1.8 1.4 1.9 2.1 1.8 1.7 1.2 1.8 ▲ 0.3
-8月 1.9 1.7 1.6 1.9 1.6 1.9 1.8 1.4 2.0 ▲ 1.0
-9月 2.1 2.1 2.2 2.4 1.4 2.7 2.7 2.7 2.9 ▲ 1.0
-10月 2.3 2.2 2.1 2.2 2.1 2.7 2.6 2.4 2.6 ▲ 0.7
-11月 2.5 2.6 2.2 2.2 2.9 2.8 2.9 2.3 2.5 0.9
-(出所）総務省統計局「消費者物価指数」
-全国 東京都区部
-
-### Page 2
-
-2/4 
-品、耐久財などで前年比上昇率が高まっている。コアコアの伸びに加速はみられないものの、既
-往のコスト上昇が川下段階の価格に波及する動きは続いているとみられる。サービスについては
-現時点で加速はみられていないものの、財を中心とした価格上昇圧力は依然として強い。今後
-も、川下への価格転嫁が継続することに加え、エネルギー価格の上昇が押し上げ要因となること
-で、物価上昇率は一段と高まる可能性が高いだろう。27年２～３月にはＣＰＩコアが前年比で＋
-３％台半ば程度まで上昇する可能性があるとみている。
-
-日用品・耐久財で高い伸びが続く。サービス価格は安定 
-電気・ガス代は、前月から大きく上昇した（電気・都市ガス代の前年比寄与度：10月＋ 
-0.11％Pt → 11月＋0.51％Pt）。 前月比では電気代は＋15.4％、都市ガス代は＋10.0％と大幅に
-上昇している。政府による夏の電気・ガス料金支援が 10月分のＣＰＩまでで終了したことに加
-え、これまでの燃料価格上昇が原燃料費調整を通じて時間差を伴って料金に反映されたことも影
-響している。 
-なお、政府は 12月～２月使用分（ＣＰＩへの反映は１～３月）について、電気・ガス料金支援
-を再開する。負担軽減額は昨冬と同程度で、基本的には前年比への影響は大きくないが、実施時
-期が１カ月前倒しとなっている点には注意が必要だ。昨年と支援時期が重なる２、３月について
-は前年比への影響はほぼないが、１月には下押し、４月には押し上げといった形で影響が及ぶ
-（電気・ガス代補助の再開を巡る論点 ～CPIへの影響と、恒例化する補助金の出口戦略～）。 
-生鮮食品を除く食料は前年比＋2.1％と、10月の＋2.2％から伸びがやや鈍化した。米類が前年
-比▲33.1％と、前月の▲29.7％から下落幅がさらに拡大したことが押し下げ要因となっている
-（ＣＰＩコアへの前年比寄与度：▲0.33％Pt → ▲0.37％Pt）。一方、米以外の食料品について
-は、飲料が前年比＋3.4％から＋3.0％へ伸びを縮小したものの、油脂・調味料は＋3.9％から＋
-4.7％、調理食品は＋4.2％から＋4.4％、乳卵類は＋1.2％から＋1.4％へと上昇率が拡大してい
-る。生鮮食品及び米類を除いた食料の上昇率を試算すると、10月の前年比＋3.7％から 11月は＋
-3.8％へと小幅に伸びが拡大している。包装資材高や物流費、人件費などを理由とした値上げの動
-きは続くとみられ、今後も米以外の食料品の価格上昇圧力は根強く残ると考えられる。 
-日用品も高い伸びが続いた。家事用消耗品は前年比＋12.2％と、10月の＋12.0％から伸びをや
-や高めた。品目別では、トイレットペーパーが前年比＋18.5％、ポリ袋が＋27.0％、漂白剤が＋
-22.1％と非常に高い伸びが続いている。また、家事雑貨も前年比＋4.0％から＋5.1％、理美容用
-品も＋3.2％から＋3.6％へと伸びを高めた。原材料費や包装資材費、物流費など既往のコスト増
-が小売価格へ転嫁される動きは継続しているとみられる。 
-耐久財も高い伸びが続いている。家庭用耐久財は前月の前年比＋4.7％から＋5.0％へと小幅に
-伸びを高め、教養娯楽用耐久財も前年比＋8.2％から＋9.9％へと上昇率が拡大している。テレビ
-が前年比＋19.6％、タブレット端末が＋33.3％と高い伸びが続いているほか、ノート型パソコン
-も＋2.7％から＋6.5％へと上昇率を高めた。ＡＩ需要の拡大を背景とした半導体・メモリー価格
-の上昇や、円安による輸入コストの増加が川下へ波及しているとみられる。
-
-### Page 3
-
-3/4 
-サービス価格は前年比＋1.4％と、上昇率に変化はなかった。一般サービスは＋1.6％から＋
-1.5％、他のサービスは＋1.9％から＋1.7％へと伸びが縮小しているが、振れの大きい宿泊料の伸
-びが鈍化したことによるところが大きく、それを除けば前月から大きな変化はみられない。 
-サービス価格は安定した上昇が続いているものの、全体として上昇率の明確な加速が確認でき
-るわけではない。賃金の上昇により今後伸びが高まるとの見方はあるが、基調として伸びが高ま
-っているかどうかについてはまだ何とも言えず、引き続き見極めが必要だろう。 
-こうしたなか、コアコアは概ね前月並みとなっている。日銀版コアは前月と同じ伸びを維持
-し、米国型コアは上昇率が小幅に拡大した。米価格の下落や宿泊料の伸び鈍化などが押し下げ要
-因となるなか、日用品や耐久財、米以外の食料品などでは価格上昇が続いている。サービス価格
-の基調的な加速はなお明確ではないものの、財を中心とした価格上昇圧力は引き続き強いと判断
-される。
-
-ＣＰＩコアは 12月もしくは１月に３％台に。その後も一段と伸びを高める可能性大 
-先行き、ＣＰＩコアの上昇率は一段と高まる可能性が高い。企業物価は足元で大きく上振れて
-おり、既往のコスト上昇が川下価格へ波及する動きは今後も続くとみられる。円安やＡＩ需要の
-拡大を背景とした半導体・メモリー価格の上昇も、物価押し上げ要因になるだろう。 
-食料品については、包装資材費や物流費、人件費などの上昇を背景とした値上げが今後も続く
-とみられる。米価格の下落は引き続き食料品全体の上昇率を抑制するが、前年の価格動向も踏ま
-えると、これまでのように米のマイナス寄与が大幅に拡大する余地は小さくなっている。次第
-に、米以外の価格上昇が食料品全体の上昇率にも表れやすくなるだろう。来年４月からの食料品
-消費税率引き下げを前にした値上げが、１～３月に進む可能性があることにも注意したい。 
-エネルギー価格も今後のＣＰＩを押し上げる可能性が高い。夏の電気・ガス料金支援の終了に
-よって 11月の電気・ガス代は大幅に上昇したが、既往の資源価格上昇が原燃料費調整を通じて料
-金に反映される動きは当面続くとみられる。 
-なお、政府による電気・ガス料金支援が再開されている（ＣＰＩへの反映は１月以降）が、前
-述のとおり、昨冬にも同程度の規模の支援が実施されていたことから、前年比への影響は基本的
-には限定的となる見込みである。 
-また、政府は 12月以降、ガソリン補助を段階的に縮小する方針を示しており、12月 17日には
-基準価格を 170円から 175円へ引き上げた。補助縮小によるガソリン、灯油価格の上昇に加え、
-前年末にかけて行われたガソリン価格の引き下げ（旧暫定税率廃止に向けた補助拡充）の裏が出
-ることで、石油製品も今後のＣＰＩの押し上げ要因になるとみられる。 
-このように、エネルギー価格の上昇に加え、既往のコスト上昇の川下への波及や円安など、先
-行きの物価押し上げ材料は多い。かなり微妙なラインだが、26年 12月にＣＰＩコアが前年比＋
-３％に乗せる可能性も十分あるだろう。遅くとも 27年１月には前年比＋３％を上回る可能性が高
-く、２、３月には＋３％台半ば程度まで上昇する可能性があると予想している。
+算政府原案（税収見積りの精緻化）、中長期試算を連動させ、春・秋に四半期パスの進捗確認と経済
+見通しのアップデートを実施すべきとされた。そして、年央〜夏にかけて 骨太方針、年央改定（四半
+期パスの提示）、中長期試算の改定、予算の考え方・概算要求基準へとつなぎ、これらとは別途「多
+角的な分析・検証」も行うべきとされた。
+（出所）内閣府
 
 ### Page 4
 
@@ -13819,410 +13975,117 @@ Economic Indicators
 経済研究所が信ずるに足ると判断した情報に基づき作成していますが、その正確性、完全性に対する責任は負いません。見通しは予告
 なく変更されることがあります。また、記載された内容は、第一生命保険ないしはその関連会社の投資方針と常に整合的であるとは限
 りません。 
-4/4
+4/4 
+３.筆者提言 
+以上を踏まえ、本会議において筆者は「経済財政の見通し・試算の見直し」の観点から２点、提言
+を行った。 
+一点目は、公表系列の充実と経済情勢の点検（実質可処分所得等の視点）についてである。具体的
+には、実質賃金上昇率の追加や点検強化を評価した上で、家計の実感を捉えるために実質可処分所得
+も定期的に点検すべきとした。理由として、①所得連動型給付や税・社会保険料調整も含めた施策の
+全体像把握、②金利ある世界や NISA普及に伴う金融所得の広がり、③年収帯別の負担・給付バランス
+の違い（所得階層別データは少なくとも年 1回程度の点検を提案）を挙げた。 
+二点目が、税外収入の見積もりの精緻化についてである。具体的には、「強い経済」と「財政の持
+続可能性」の両立には税外収入の見積もり精緻化も不可欠とした。特に、2027年度末に約 7兆円残る
+見込みの基金（実績は計画より毎年度 2兆円前後上振れ傾向）について、国庫債務負担行為への切替
+えを進めつつ年内をめどに具体的な国庫返納スケジュールを確定すべきとした。また、日本銀行の国
+庫納付金（保有 ETF分配金が年 1.6兆円に達する一方、当初予算は過少見積もりで決算時に 1兆円規
+模の上振れが常態化）について予算見積もりの適正化と安定財源としての評価を進めるべきとした。
 
-(出所）総務省統計局「消費者物価指数」
--1.5
--1.0
--0.5
-0.0
-0.5
-1.0
-1.5
-2.0
-2.5
-3.0
-3.5
-4.0
-4.5
-1 3 5 7 9 11 1 3 5 7 9 11 1 3 5 7 9 11 1 3 5 7 9 11
-23 24 25 26
-全国・消費者物価コア(前年比、％）
-食料・エネルギー除く
-エネルギー
-生鮮除く食料
-CPIコア
+（出所）内閣府
 
 ---
-## Document 695: 為替相場展望2026年11月号：◆ドル円：来春以降、緩やかな円高へ◆ユーロ：緩やかなユーロ安へ（PDF：1172KB）
+## Document 727: 統計通報 - 療癒經濟興起，109~114年香氛用品零售銷售額增1.4倍 (2026-12-17)
 
-Source PDF: all report pdf/為替相場展望2026年11月号：◆ドル円：来春以降、緩やかな円高へ◆ユーロ：緩やかなユーロ安へ（PDF：1172KB）.pdf
-Report source: JRI
-Date: 2026-11-09
-Pages: 7
+Source PDF: all report pdf/統計通報 - 療癒經濟興起，109~114年香氛用品零售銷售額增1.4倍 (2026-12-17).pdf
+Report source: MOF
+Date: 2026-12-17
+Pages: 1
 Extraction status: ok
 
 ### Page 1
 
-為 替 相 場 展 望
-2026年11月
-調査部 マクロ経済研究センター
-https://www.jri.co.jp/report/medium/exchange/
+財政統計通報 
+（第 21 號）
 
-### Page 2
+1 本文依據稅務行業標準分類(第 9 次修訂)所界定個人清潔與香氛用品零售業之涵蓋範圍：(1)頭部清潔用品為 4752-11 子類「洗髮
+精、潤髮精零售」，(2)身體及臉部清潔用品為 4752-12 子類「香皂、沐浴乳、洗面皂零售」，(3)香氛用品為 4752-14 子類「香水、
+香粉零售」。
 
-性・完全性を保証するものではありません。また、情報の内容は、経済情勢等の変化により変更されることがあります。本資料の情報に起因してご閲覧者様及び第三者に損害が発生したとしても執筆者、執筆にあたっての取材先及び
-弊社は一切責任を負わないものとします。
-メルマガ X（旧Twitter） YouTube
+財政部統計處             撰稿人：徐佳琳研究員 
+115 年 12 月 17 日       聯絡人：陳巧芸科長      聯絡電話：(02)23227555 
+療癒經濟興起，109~114 年香氛用品零售銷售額增 1.4 倍 
+1.國人除重視個人基礎清潔保養外，隨療癒經濟興起，香氛產品亦逐漸融入日常生活，相關消費需
+求日益增長。依據我國營利事業家數及銷售額統計，個人清潔與香氛用品零售業1家數於 112 年上
+升至 966 家後變化趨於穩定，今(115)年 9 月底為 963 家；如分類觀察，109 年~114 年 5 年間，以
+香氛用品零售家數增加 66.1%最大，洗潤髮等頭部清潔用品家數成長約 2 成，身體及臉部清潔用
+品則因市場飽和，減少 7.0%。銷售額方面，114 年個人清潔與香氛用品零售業為 36.8 億元，較 109
+年成長 41.7%，尤以香氛用品連續 5 年成長且累計增幅 1.4 倍最為突出，今年前 9 月因有大型業者
+進行內部整併，行業歸屬變動造成年減 32.8%；至於頭部清潔用品銷售仍為主力，所占比重超過 5
+成。 
+個人清潔與香氛用品零售業家數及銷售額概況 
+單位：家；百萬元 
+             年度  
+ 統計項目 109 年 110 年 111 年 112 年 113 年 114 年 
+ 115 年 
+1-9 月
 
-### Page 3
+較 109 年 
+增減率(%) 
+年增率
+(%) 
+家
+數 
+合計 896 922 926 966 961 961 7.3 963 -0.6 
+頭部清潔用品 322 339 344 363 373 384 19.3 383 -0.8 
+身體及臉部清潔用品 515 511 507 516 500 479 -7.0 483 -1.6 
+香氛用品 59 72 75 87 88 98 66.1 97 5.4 
+銷
+售
+額 
+合計 2,595 2,842 3,388 3,653 3,602 3,676 41.7 2,252 -5.3 
+頭部清潔用品 1,441 1,596 2,054 2,178 1,971 1,978 37.3 1,294 2.0 
+身體及臉部清潔用品 888 909 881 952 1,063 1,071 20.6 692 -3.0 
+香氛用品 265 336 454 523 568 627 136.6 265 -32.8 
+說明：115 年家數為 9 月底資料。 
+2.按區域分布觀察，個人清潔與香氛用品零售業集中於人口及商業活動較為密集的 6 都，114 年合
+計 662 家，占全國 68.9%，以臺中市 145 家最多，占 15.1%，臺南市及高雄市各 121 家次之；銷售
+額集中情形更為明顯，6 都占全國 77.8%，以臺北市 11.9 億元居冠，新北市 5.6 億元次之，雙北合
+占全國近 5 成，主要與都會區消費市場較大及品牌零售通路集中有關。與 109 年相比，家數除臺
+南市減少 2.4%外，其餘均呈增加，以新北市增 27.5%最多；銷售額則均為增加，其中桃園市及高
+雄市增幅逾 1 倍。平均單店銷售額方面，臺北市為唯一突破千萬元者，114 年為 1,055 萬元，新北
+市 551 萬元次之，其餘 4 都介於 232~278 萬元，差距甚小。 
+6 都個人清潔與香氛用品零售業家數及銷售額
 
-為替
-(株)日本総合研究所 為替相場展望 2026年11月
-140
-145
-150
-155
-160
-165
-170
-2025/9 12 26/3 6 9 12 27/3 6 9
-(円)
-(年/月末)
-予測
-（資料）Bloomberg L.P.を基に日本総研作成
-2
-◆ドル円相場回顧
-10月のドル円相場は、中旬にかけて158円台前
-半を中心に横ばい圏で推移。米国では、消費者物
-価指数の伸びが市場予想を上回った一方、日本で
-は、日銀高官によるタカ派的な発言など、ドル高と円
-高双方の材料が入り交じったことが背景。
-下旬には、米ＡＩ関連企業の収益性をめぐる不
-透明感の高まりから、投資家によるリスク回避の円
-買いが強まり、一時156円台前半へ円高が進行。
-もっとも、11月初にかけては、堅調な米経済指標
-を背景に、158円台後半へドルが反発。その後は、
-米中間選挙での民主党の勝利を受けて、米政府の
-財政悪化懸念が後退し、米長期金利が低下。米
-日金利差が縮小したことで、一時157円台前半へ
-ドルが下落するなど振れの大きい展開。
-
-◆今後の見通し
-当面のドル円相場は、横ばい圏で推移する見通し。
-資源高によるインフレ懸念の高まりなどを背景に、Ｆ
-ＲＢ・日銀ともに利上げを継続し、米日金利差が
-大きく変わらないとみられることが背景。
-来春以降は、緩やかにドル安・円高が進行する見
-通し。ＦＲＢは利上げによる景気や物価への影響
-を見極めるため、政策金利を据え置く一方、日銀は
-来年半ばにかけて四半期に一度のペースで利上げ
-を継続し、米日金利差が縮小することが背景。
-ドル円相場見通し：来春以降、緩やかな円高へ
-予測
-ドル円相場見通し
-（円）
-2026年 2027年
-7～9 10～12 1～3 4～6 7～9
-期中平均 159.25 157 157 156 155
-（高値） 163.99 162 162 161 160
-レンジ ～ ～ ～ ～ ～
-（安値） 152.89 154 154 153 152
-▲ 4
-▲ 2
-0
-2
-4
-6
-8
-2025 Q3 Q4 26 Q1 Q2 Q3
-個人消費 設備投資 住宅投資
-政府支出 純輸出 在庫投資
-
-実質GDP
-米国の実質GDP成長率（前期比年率）
-（%）
-（資料）Bloomberg L.P.を基に日本総研作成
-（年/期）
-2
-3
-4
-5
-2024 25 26
-CPI総合 コアCPI（％）
-（資料）Bloomberg L.P.を基に日本総研作成
-（年/月）
-米国の消費者物価指数（前年比）
-
-### Page 4
-
-為替
-(株)日本総合研究所 為替相場展望 2026年11月
-◆ユーロ相場回顧
-10月のユーロドル相場は、上旬に一時1.11ドル
-台後半へユーロが下落。フランスの財政不安の高ま
-りが背景。月末にかけては、1.11ドル台前半へユー
-ロが再び下落。フランスの政治不安の強まりや、軟
-調なユーロ圏の経済指標などが背景。この間、投機
-筋によるユーロ売りポジションは拡大。11月初には、
-一時1.12ドル台後半へドル安が進行。米中間選
-挙での民主党の勝利を受けた米長期金利の低下
-などが背景。もっとも、その後は堅調な米雇用統計を
-受けて、1.11ドル台前半へドルが反発。
-対円では、フランスの財政悪化懸念から、上旬に
-176円台前半へユーロが下落。下旬には、フランス
-の予算審議を巡る不透明感などから175円台前半
-へユーロが続落。11月初にはＥＣＢ高官のタカ派
-的な発言から、178円台後半へユーロが反発。
-◆今後の見通し
-先行きのユーロドル相場は、緩やかなユーロ安が続
-く見通し。当面はフランスの財政不安がユーロの重
-
-石となる見込み。また、ＥＣＢは年明け以降、政策
-金利を据え置く一方、ＦＲＢは来年にも追加利上
-げを実施する見込み。その後、両中銀ともに政策金
-利を据え置くと予想され横ばい圏で推移する見込み。
-対円では、緩やかなユーロ安基調で推移する見通
-し。当面はフランスの財政悪化懸念がユーロの重石
-となるほか、来年半ばにかけては、日銀の段階的な
-利上げに伴う日欧金利差の縮小が円高圧力に。
-ユーロ相場見通し：緩やかなユーロ安へ
-3
-予測
-（ドル）
-（円）
-予測
-ユーロ相場見通し
-2026年 2027年
-7～9 10～12 1～3 4～6 7～9
-期中平均 1.150 1.12 1.11 1.11 1.11
-（高値） 1.171 1.14 1.13 1.13 1.13
-レンジ ～ ～ ～ ～ ～
-（安値） 1.131 1.09 1.08 1.08 1.08
-2026年 2027年
-7～9 10～12 1～3 4～6 7～9
-期中平均 183.20 176 174 173 172
-（高値） 187.47 180 178 177 176
-
-レンジ ～ ～ ～ ～ ～
-（安値） 177.34 172 170 169 168
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-2024 25 26
-ユーロ圏 ドイツ フランス（ポイント）
-（資料）Bloomberg L.P.を基に日本総研作成
-（年/月）
-ユーロ圏のコンポジットＰＭＩ
-1.06
-1.08
-1.10
-1.12
-1.14
-1.16
-1.18
-1.20
-1.22
-2025/9 12 26/3 6 9 12 27/3 6 9
-(ﾄﾞﾙ)
-(年/月末)
-予測
-165
-170
-175
-180
-185
-190
-195
-2025/9 12 26/3 6 9 12 27/3 6 9
-(円)
-(年/月末)
-予測
-（資料）Bloomberg L.P.を基に日本総研作成
-▲ 250
-▲ 200
-▲ 150
-▲ 100
-▲ 50
-0
-50
-100
-150
-200
-250
-2026/1 4 7 10
-（億ユーロ）
-（資料）Bloomberg L.P.を基に日本総研作成
-（年/月/週）
-
-シカゴIMM・ユーロネットポジション（非商業部門）
-↓ユーロ売り持ち超
-（売り越し）
-↑ユーロ買い持ち超
-（買い越し）
-
-### Page 5
-
-為替
-(株)日本総合研究所 為替相場展望 2026年11月4
-◆フランスの財政不安がユーロの重石に
-９月中旬以降、フランスの財政・政治不安の高ま
-りを受けて、ユーロ安が進行。９月には、フランス政
-府が2026年の財政赤字目標未達を表明。10月
-初には、540億ユーロ規模の財政再建策を盛り込
-んだ2027年予算案を公表したものの、議会の反対
-により審議が難航。財政再建策への反発、物価高
-や公共サービスなどへの不満を背景に、各地でデモ
-やストライキが発生。仏独10年金利差は2010年
-代前半の欧州債務危機以来の水準へ拡大。
-当面、フランスの財政再建を巡る不透明感がユー
-ロの重石となる見込み。フランス政府は、2029年ま
-でに財政赤字をＧＤＰ比３％以内に縮小すること
-を目指す一方、赤字削減は大統領選後の2028
-～29年に偏る構図。過去にも是正期限が延長され
-た経緯があり、目標達成は不透明。また、財政再建
-を巡る議会内の対立は根強く、11月には修正後の
-予算案が否決されるなど、予算案の成立には時間
-
-を要する見込み。
-◆仏大統領選がさらなるユーロ安リスクに
-さらに、来春のフランス大統領選挙後、財政不安
-が一段と高まることで、ユーロが下落するリスクに注意
-が必要。支持率首位の極右政党・国民連合のルペ
-ン氏は、他国との調整を要するＥＵ拠出金の削減
-などの財政再建策を掲げる一方、大規模減税も主
-張。歳出削減が計画を下回るなかで、減税が実施
-されれば、財政赤字拡大が計画を上回る可能性。
-トピック：フランスの財政・政治不安が重石となるユーロ相場
-1.5
-2.0
-（資料）フランス内務省、各種報道等を基に日本総研作成
-９月以降のフランス財政・政治関連動向
-0 5 10 15 20 25 30 35
-リテールロー
-（共和党・右派）
-グルックスマン
-（公共広場・中道左派）
-フィリップ
-（地平線・中道右派）
-メランション
-（不服従のフランス・極左）
-ルペン
-（国民連合・極右）
-（資料）Cluster17、POLITICOを基に日本総研作成
-（注）2026年10月19～22日調査。支持率上位5名。
-（％）
-
-仏大統領選挙 主要候補者支持率（初回投票）
-▲ 10
-▲ 9
-▲ 8
-▲ 7
-▲ 6
-▲ 5
-▲ 4
-▲ 3
-▲ 2
-▲ 1
-0
-2010 15 20 25 30
-実績値
-26年予算案
-27年予算案
-（資料）フランス政府、Macrobondを基に日本総研作成
-（注）見通しは各年度予算案の公表時点のもの。
-EU目標：▲３％以内
-財政再建は
-計画年度後半に集中
-（％）
-（年）
-フランスの財政赤字と政府計画
-0.0
-0.2
-0.4
-0.6
-0.8
-1.0
-1.2
-1.4
-1.6
-1.8
-2.094
-95
-96
-97
-98
-99
-100
-101
-102
-1 2 3 4 5 6 7 8 9 10 11
-ユーロ名目実効レート
-仏独金利差（右逆目盛）（仏―独）
-（2026年初＝100） （％）
-（資料）BIS、Bloomberg L.P.を基に日本総研作成
-（注）最新値は11月３日。名目実効為替レートはBIS公表のBroadベース。
-（年/月/日）
-ユーロ安
-仏独金利差拡大
-ユーロ名目実効為替レートと仏独10年金利差
-
-2026/
-
-### Page 6
-
-中間選挙後の米国～｢左右｣から｢上下左右｣対立へ、分断構図が複雑化～ 石川智久 11月9日
-米DOGE“看板倒れ”の教訓 －わが国の補助金・租税特別措置見直しの課題－ 河村小百合 11月5日
-フランスの財政・政治不安が重石となるユーロ相場 ― 難航する財政再建と大統領選挙後
-の下振れリスク ―
-立石宗一郎、
-西村朱央 10月30日
-【日本産業政策提言シリーズ③】欧州産業政策の進展と日本への含意 ― 産業政策におけ
-る「ミッション」の重要性と対中競争へのヒント ―
-ネイサン・ベイリス、
-ジェイムズ・
-パターソン、
-井上肇、
-野木森稔
-10月30日
-アフォーダビリティが左右する米中間選挙 ― 選挙後も残る家計の不満と強まる政策対立リス
-ク ―
-森田一至、
-立石宗一郎 10月28日
-フランスの暴動が日本に与える教訓 ～財政悪化は混乱と国家分断を生む恐れ 石川智久 10月23日
-スペイン総選挙後に懸念される移民規制の強化 ― 労働投入量の伸び鈍化を通じて、潜在
-成長率が▲0.5％ポイント低下する可能性も ― 栂野裕貴 10月23日
-
-公表済みのレポート（欧米経済関連）
-詳細は、以下のリンクからPDF形式でご覧いただけます。
-
-### Page 7
-
-日本総合研究所主催 シンポジウムのご案内
-米中対立の常態化や米国の自国第一主義の強まりを背景に、既存の国際経済秩序が揺らいでいます。こうしたなか、各国は存
-在感を高めるグローバルサウス諸国との外交・経済関係の強化を急いでいます。日本も、OECD（経済協力開発機構）などと協調し
-ながら、関係強化を目指していますが、現状はASEANやインドなどに偏重しており、アフリカや中南米との連携は限定的です。本シン
-ポジウムでは、はじめに世界経済の構造変化や日本のグローバルサウス諸国との連携策の現状・課題を多角的に検証します。その
-上で、日本がグローバルサウス諸国との関係を深化させるための具体的な戦略を議論します。
-台頭するグローバルサウス
-多極化世界における共創と日本の役割
-上田 奈生子 氏
-OECD（経済協力開発機構）
-東京センター所長
-遠藤 貢 氏
-東京大学
-大学院総合文化研究科 教授
-末廣 昭 氏
-東京大学名誉教授
-若林 厚仁
-調査部
-マクロ経済研究センター所長
-熊谷 章太郎
-調査部 上席主任研究員
-
-2026年11月13日［金］
-14:30－17:00（開場14:00）
+地區 
+114 年 
+家數 
+(家) 
+    114 年 
+銷售額 
+(百萬元)  
+    平均單店年銷售額(萬元) 
+占比 
+(%) 
+5 年 
+增幅 
+(%) 
+占比 
+(%) 
+5 年 
+增幅 
+(%) 
+109 年 110 年 111 年 112 年 113 年 114 年 
+合計 662 68.9 14.1 2,861 77.8 44.6 341 341 418 427 409 432 
+臺北市 113 11.8 18.9 1,192 33.1 28.7 975 891 1,018 942 917 1,055 
+新北市 102 10.6 27.5 562 15.6 58.6 443 497 554 535 521 551 
+桃園市 60 6.2 25.0 140 3.9 117.4 134 134 149 115 132 234 
+臺中市 145 15.1 11.5 403 11.2 35.8 228 218 276 299 324 278 
+臺南市 121 12.6 -2.4 281 7.6 41.2 161 196 339 334 232 232 
+高雄市 121 12.6 17.5 282 7.8 105.5 133 157 187 247 240 233 
+資料來源:財政部統計處「營利事業家數及銷售額統計」。
 
 ---
-## Document 731: 美光电话会：部分客户需求退潮，数据中心巨头接力“扫货”，2027财年八成产能已锁定
+## Document 734: 美光电话会：部分客户需求退潮，数据中心巨头接力“扫货”，2027财年八成产能已锁定
 
 Source PDF: all report pdf/美光电话会：部分客户需求退潮，数据中心巨头接力“扫货”，2027财年八成产能已锁定.pdf
 Report source: WallstreetCN (Global)
@@ -14807,432 +14670,266 @@ Sanjay Mehrotra：
 会半途⽽废的
 
 ---
-## Document 756: 英伟达「大降薪」
+## Document 793: 麗豐-KY(4137,N_中立)-CTBC261216
 
-Source PDF: all report pdf/英伟达「大降薪」.pdf
-Report source: WallstreetCN (Global)
-Date: 2026-12-18
-Pages: 6
+Source PDF: all report pdf/麗豐-KY(4137,N_中立)-CTBC261216.pdf
+Report source: line報告備份
+Date: 2026-12-16
+Pages: 11
 Extraction status: ok
 
 ### Page 1
 
-⾼位⼊职的顶尖技术⼈才，预期年薪缩⽔数⼗万美元，股权激励占⽐⾼达65%的IC7级⼯程
-师，预期年薪缩⽔幅度更达22%。
-摘要：
-⼀路⾼歌猛进的英伟达，在2026年折戟华尔街。
-截⾄12⽉16⽇收盘，英伟达股价报123.28美元，较年内⾼点回撤约49.3%，年初以来累计下跌
-33.9%，总市值降⾄2.97万亿美元，较巅峰时期⼏乎蒸发了⼀个“英伟达”。这或将是⾃2023年
-⽣成式AI浪潮兴起以来，英伟达股价⾸次出现年度飘绿。
-股价的暴跌，令投资者苦不堪⾔。但眼下，坐不住的远不⽌投资者，这场财富缩⽔的⻛暴，早
-已蔓延⾄英伟达内部。
-过去⼏年，得益于英伟达股价的持续飙升，员⼯通过股权激励实现了个⼈财富的快速积累，诞
-⽣了⼤批百万富翁。
-然⽽，随着年内股价的暴跌，曾经令⼈艳羡的股权激励机制却成了⼀把双刃剑。尤其是对于那
-些股价⾼位⼊职、股权激励占⽐较⾼的顶尖技术⼈才⽽⾔，短短⼏个⽉，预期年薪就已缩⽔了
-数⼗万美元。
-那么，本轮股价下跌究竟给英伟达的员⼯带来了多⼤的冲击？为了留住核⼼⼈才，英伟达⼜需
+個股報告
 
-要付出什么代价？
-被华尔街放⼤的“⾦⼿铐”
-要了解股价下跌对英伟达员⼯的影响，⾸先要搞清楚，英伟达员⼯的⼯资中究竟有多少是由华
-尔街决定的。
-根据公开披露的信息，英伟达薪酬结构主要由基本⼯资、奖⾦（年度奖⾦+签约奖⾦）和股权激
-励构成。其中，常⻅的股权激励采⽤限制性股票单位（RSU）的形式，分四年逐步归属，具体
-安排如下：
-第⼀年归属40%（每季度10.00%）
-第⼆年归属30%（每季度7.50%）
-第三年归属20%（每季度5.00%）
-第四年归属10%（每季度2.50%）
-⾸⻚ 资讯 快讯 ⾏情 ⽇历 APP VIP会员 ⼤师课 ⻅闻历 搜索
+2 0 2 6 / 12 / 16
+
+1
+
+潛在漲幅                                                                                                                        5 . 4 % 
+前日收盤價                       7 2 . 1 0元   
+目標價                                                               7 6 . 0 0元  
+前次目標價  8 0 . 0 0元  
+前次評等 中立
+
+公司基本資訊 
+目前股本(百萬元 )  825 
+市值(億元)  60 
+目前每股淨值 (元 )  6 3 . 4 0  
+外資持股比 (% )  5 2 . 8 4  
+董監持股比 (% )  3 4 . 6 5
+
+營業比重
+
+個股與大盤走勢(%)
+
+賴子璇 
+Sara.lai@ctbcsis.com
+
+生技醫療 
+麗豐-KY (4137 TT)
+
+維持評等 
+中立(Neutral) 
+店均提升抵銷店數下滑，輕型店降門檻拚展店 
+⚫ 3Q26財報優於預期 
+⚫ 門市數仍持續下滑，店均提升為營收主要支撐 
+⚫ 中國消費動能再度降溫， 
+3Q26財報優於預期：麗豐 3Q26營收 10.85億元(YoY+5.9%)；毛利率
+82.1% (YoY-1.3ppts)，年減主因毛利率較低的電商及醫美占比提升；
+營益率 22.3%(YoY-3.3ppts)，主因受毛利率下滑拖累；EPS 2.8元優於
+我們/市場預估的 2.36/2.48元，主因 9月秋冬「五大金剛系列」提前
+備貨帶動營收優於預期。10-11月累計營收 7.16億元(YoY+0.2%)，因
+9月拉貨效應使 11月營收出現修正(YoY-3.4%)。 
+門市數持續下滑，店均提升為營收主要支撐：麗豐中國門市數至 11
+月降至 3,624間，較 2025年底淨減少 250間(-6.5%)，3Q26單季淨減
+少 118間，10、11月再分別減少 44、61間，閉店壓力仍未見緩解。
+公司表示每年退加盟數過往相近，主因在於新加盟主觀望導致新店較
+少。另一方面，公司積極透過線上代運營等數位賦能提升店均，單店
+月均進貨額由去年同期約人民幣 2.1萬元提升至 2.5萬元，為店數下
+滑下營收仍維持成長的主因。公司已於 10 月推出小坪數、加盟金減
+半的輕型店，至 11月已開出 9家，預計年底達 15家。 
+中國消費動能再度降溫：根據中國國家統計局最新發布的數據，11月
+中國社會消費品零售 YoY僅+0.5%，其中與公司較相關的化妝品零售
+11月 YoY轉為-3.3%(10月+2.8%)；實體店面持續承壓，1~11月品牌
+專賣店與百貨店零售額分別下跌 11.2%與 4.1%。房價方面，一線城市
+已率先止穩， 11 月上海 /廣州/深圳新建住宅價格 YoY+3.1%/ 
++0.1%/+0.9%，惟北京仍為-2.3%；二、三線城市新建住宅價格 YoY為
+-1.8%/-3.4%且仍持續月減，因房價尚未全面止跌，預期將持續壓抑潛
+在加盟主的投資意願。 
+殖利率具防禦性，惟成長動能仍待觀察：綜合上述，我們預估 2026/27
+年營收 40.87/39.55億元(YoY+5.4%/-3.2%)，EPS 7.75/6.97元，若明年
+股利維持 10元水準，殖利率近 14%，具下檔防禦性；惟考量中國門
+市數仍持續下滑，終端消費復甦力道疲弱，及輕型店與新型店轉化為
+實質營收仍具高度觀察期，我們維持中立評等，目標價 76元(2027年
+EPS X 11倍 PER)。風險因子：中國消費、競爭。 
+(百萬元) 2022 2023 2024 2025 2026F 2027F 
+營業收入淨額 4,069 4,535 4,067 3,878 4,087 3,955 
+營業毛利淨額 3,358 3,787 3,371 3,184 3,312 3,212 
+營業利益 1,180 1,198 752 737 763 763 
+稅後純益 690 1,034 473 588 640 575 
+公告基本 EPS(元) 8.68 13.03 5.81 7.13 -- -- 
+調整後 EPS(元) 8.68 13.00 5.73 7.13 7.75 6.97 
+營業收入 YoY(%) -22.80% 11.44% -10.32% -4.63% 5.39% -3.24% 
+稅後純益 YoY(%) -49.10% 49.82% -54.27% 24.40% 8.82% -10.13% 
+本益比 17.19 11.67 15.44 12.88 9.30 10.34 
+本淨比 2.55 2.35 1.34 1.44 1.26 1.35 
+股息(元) 7.00 10.12 10.00 10.00 10.00 10.00 
+殖利率(%) 3.36% 6.81% 8.23% 9.05% 13.87% 13.87% 
+ROE(%) 14.30% 21.09% 8.84% 10.87% 12.81% 12.63%
 
 ### Page 2
 
-这套薪酬体系中，员⼯职级越⾼，股权激励的重要性也就越突出。
-据薪酬统计平台Levels.fyi的数据，对于IC1级别的初级⼯程师，其股权激励约占年度综合薪酬的
-13%；到了IC3级别的⾼级⼯程师，这⼀⽐例提升⾄31%；⽽达到IC7级别的杰出⼯程师，股权
-激励占⽐则⾼达65%。
-这意味着，越是公司重点争夺的⾼级技术⼈才，其薪酬中与英伟达股票挂钩的部分越多，其薪
-资弹性就越⼤，也越容易受股价波动的影响。
-过去⼏年，英伟达股价的爆发式增⻓，将这套激励机制的优势发挥到了极致。
-⼀⽅⾯，借助资本市场的财富放⼤效应，英伟达⽤有限的薪酬成本，显著提升了公司薪酬竞争
-⼒。
-根据财报信息，2024—2026财年，英伟达每年确认的股票薪酬费⽤从35.49亿美元增⻓⾄63.86
-亿美元，⽽同期员⼯实际归属的股票市值则从82亿美元飙升⾄222亿美元。以2026财年为例，
-员⼯实际归属的股票市值，已经达到公司当年确认股票薪酬费⽤的3.48倍。
+個股報告
+
+2 0 2 6 / 12 / 16
+
+2 
+ 中央經濟工作會議定調擴內需，政策重心轉向居民增收與服務消費：中共中央
+經濟工作會議於 12月 9~10日召開，再度將「培育和激發內需潛力」列為 2027
+年首要任務，並提出制定以高質量發展促進居民增收的政策措施、優化消費品
+以舊換新政策，同時鼓勵銀髮經濟、體驗消費及文旅、健康等服務消費。我們
+認為政策方向逐步由補貼耐久財的以舊換新，轉向提升居民收入及服務消費，
+中長期有利美容、醫美等體驗型服務需求；惟居民增收措施仍待具體細節，且
+11月城鎮調查失業率維持 5.1%，而 10月 70個大中城市中仍有 49城新房價格
+月減，內需疲弱格局短期難以扭轉，政策效果傳導至消費者及加盟主投資意願
+仍需時間。 
+圖表一、季度財報與預估差異
+
+資料來源：Cmoney、Bloomberg，中信投顧整理 
+圖表二、年度財報與預估差異
+
+資料來源：Cmoney、 Bloomberg，中信投顧整理
 
 ### Page 3
 
-换句话说，即便英伟达不额外增加股票授予数量，只要股价⼀直上涨，员⼯实际获得的薪酬也
-会成倍放⼤。
-另⼀⽅⾯，持续上涨的股价表现叠加分四年逐步归属的规则，⼤幅抬⾼了竞争对⼿的挖⻆成
-本。
-过去⼏年，在⼤举扩充⼈才队伍的同时，英伟达也不断加码股权激励。2024—2026财年，英伟
-达员⼯⼈数增幅为41.9%，同期新授予股权奖励价值的增幅却⾼达76.6%，以此计算，⼈均新授
-予股权奖励价值从17.96万美元增⻓⾄22.35万美元，增幅接近25%。
-随着股权激励的扩⼤，员⼯与公司的利益绑定不断加深。截⾄10⽉25⽇，英伟达未确认的股票
-薪酬费⽤⾼达191亿美元，相当于该财年前三个季度已确认股票薪酬费⽤的3.16倍。
+個股報告
+
+2 0 2 6 / 12 / 16
+
+3 
+(百萬元) 1Q26 2Q26 3Q26 4Q26F 1Q27F 2Q27F 3Q27F 4Q27F 
+營業收入 918 983 1,085 1,100 926 957 1,009 1,063 
+營業成本 187 197 194 198 187 182 182 192 
+營業毛利 731 787 891 902 739 775 827 870 
+營業費用 589 648 649 664 599 581 618 652 
+營業利益 143 139 243 239 140 194 210 219 
+營業外收支淨額 98 63 74 1 -4 6 61 6 
+稅前純益 241 202 316 239 136 200 271 225 
+所得稅 125 77 85 72 53 76 60 67 
+稅後純益 116 125 231 168 83 123 211 157 
+調整後 EPS(元) 1.41 1.51 2.80 2.03 1.01 1.49 2.56 1.91 
+毛利率(%) 79.65% 80.01% 82.12% 82.00% 79.80% 81.00% 82.00% 81.90% 
+營業利益率(%) 15.53% 14.11% 22.35% 21.70% 15.16% 20.24% 20.79% 20.60% 
+稅後純益率(%) 12.67% 12.68% 21.30% 15.23% 8.98% 12.88% 20.93% 14.81% 
+營業收入         
+QoQ(%) -16.73% 7.11% 10.38% 1.39% -15.85% 3.33% 5.47% 5.32% 
+YoY(%) 15.07% 3.21% 5.89% -0.19% 0.87% -2.70% -7.03% -3.42% 
+營業利益         
+QoQ(%) -38.36% -2.70% 74.81% -1.55% -41.23% 38.02% 8.30% 4.36% 
+YoY(%) 49.02% -5.85% -7.78% 3.22% -1.58% 39.60% -13.51% -8.32% 
+稅後純益         
+QoQ(%) -22.91% 7.22% 85.42% -27.52% -50.36% 48.14% 71.40% -25.48% 
+YoY(%) 108.15% -42.34% 40.18% 11.07% -28.48% -1.18% -8.65% -6.08%
+
+PER Band
+
+資料來源：中信、CMoney 
+PBR Band
+
+資料來源：CMoney
 
 ### Page 4
 
-在股价持续攀升的背景下，这些尚未归属的股票，其实际市值可能早已翻倍。对于⼿握数百万
-美元未归属股票的核⼼⼯程师，此时跳槽就要放弃⼀笔⾮常可观的潜在财富，所以即便竞争对
-⼿愿意提供更⾼的薪酬，往往也很难弥补其离职所损失的远期收益。
-股价涨得越⾼，这副“⾦⼿铐”就收得越紧。由此，英伟达形成了⼀个正向的⼈才⻜轮：技术领先
-推动业绩增⻓，业绩增⻓带动股价上升，股价上涨⼜通过股权激励共享成⻓红利，帮助公司吸
-引和留住更多顶尖⼈才，进⼀步巩固技术优势。
-⼀场变相降薪
-然⽽，随着英伟达股价⾃⾼点⼏近腰斩，曾经引以为傲的股权激励机制，正⾯临考验。
-⾸要的问题是薪酬预期的⼤幅缩⽔。假设⼀名新⼊职的IC6级别⾸席⼯程师，年度现⾦薪酬为
-35.9万美元，同时获得70.5万美元、分四年归属的股权激励，按⾸年40%的规则，第⼀年可获得
-价值28.2万美元的股票激励，对应⾸年的综合薪酬为64.1万美元。
-截⾄12⽉16⽇收盘，英伟达年内股价已经下跌了33.9%，静态测算，其股票激励的价值已缩⽔
-⾄18.64万美元，预期综合薪酬也从64.1万美元降⾄54.54万美元，降幅⾼达14.9%。
+個股報告
 
-如果股权激励占⽐更⾼，实际冲击会进⼀步放⼤。例如，对于股权激励占⽐⾼达65%的IC7级别
-⼯程师，同样的股价跌幅，预期年薪将直接缩⽔22%。⽽对于股权激励占⽐13%的IC1级别初级
-⼯程师，预期年薪则仅缩⽔约4.4%。
-更值得关注的是，股价下跌正在加剧英伟达内部新⽼员⼯之间的利益分化。
-根据财报信息，2024财年，英伟达员⼯股票授予加权平均公允价值为每股37.41美元。⽽到了
-2027财年前三个季度，这⼀数字已经⾼达每股189.79美元。以⽬前123.28美元的股价计算，前
-者仍上涨230%，后者却已缩⽔35%。
+2 0 2 6 / 12 / 16
+
+4 
+ESG資訊-環境保護(Environmental)
 
 ### Page 5
 
-这意味着⼊职时间的差别，给员⼯带来了截然不同的财富体验。
-对于⽼员⼯，过去⼏年股价的持续上涨，已为其兑现了丰厚的股票红利，即便⾯临本轮回调，
-综合股票收益仍然会有不错的浮盈，安全垫更⾼；相⽐之下，⾼位⼊职的新员⼯，处境则要尴
-尬得多。不仅没有享受到过去⼏年的财富增⻓红利，还可能⾯临实际薪酬低于预期的困境，这
-相当于刚⼊职不久就遭遇了⼀轮变相降薪。
-这种分化，可能会削弱英伟达在全球⼈才市场上的竞争优势。
-过去⼏年，除了⾏业领先优势和优厚的薪酬待遇，股票升值带来的巨⼤财富想象空间也是英伟
-达吸引全球顶尖⼈才的重要筹码。尤其是，近⼏年随着⾕歌等科技巨头加速⾃研芯⽚、⼤批AI初
-创企业不断涌现，英伟达在⼈才市场所⾯临的竞争也愈发激烈。
-这种背景下，英伟达股价下跌带来的薪酬预期缩⽔，不仅会削弱对潜在求职⼈才的吸引⼒，也
-会增加公司内部核⼼⼈才流失的⻛险。
-代价谁来扛？
-⾯对潜在的⼈才流失压⼒，英伟达已经开始主动调整激励体系。据彭博社等报道，近期公司接
-连推出了多项留⼈措施：
-向部分新员⼯发放补偿性股票奖励，弥补股价下跌导致的初始股权奖励价值损失。
+個股報告
 
-向部分员⼯发放⼀次性特别股票奖励，并将部分股票的归属周期缩短⾄两年，加快员⼯兑现
-速度。
-提前发放年度股票奖励，将原定于2027年3⽉发放的部分股权奖励提前⾄今年12⽉，缓解员
-⼯对未来薪酬的担忧。
-与此同时，英伟达也在加⼤对核⼼管理层的留任激励。根据12⽉9⽇披露的SEC⽂件，英伟达向
-四名核⼼⾼管分别授予⽬标价值1500万美元的留任股票奖励，合计6000万美元，归属期同样为
-两年。此外，CFO Colette Kress因此前担任临时CEO，还额外获得⽬标价值2000万美元的股票
-奖励及25万美元现⾦补贴。
+2 0 2 6 / 12 / 16
+
+5
 
 ### Page 6
 
-⻛险提⽰及免责条款
-市场有⻛险，投资需谨慎。本⽂不构成个⼈投资建议，也未考虑到个别⽤⼾特殊的投资⽬标、财务状况或需要。⽤⼾应考虑本⽂
-中的任何意⻅、观点或结论是否符合其特定状况。据此投资，责任⾃负。
-109 收藏 分享到:
-写评论
-图⽚
-从追加股票奖励到缩短归属周期，英伟达试图通过提⾼激励⼒度、加快收益兑现，弥补股价下
-跌对其⼈才吸引⼒的冲击。
-不过，留住⼈才是有代价的。以今年以来33.9%的股价跌幅为例，如果英伟达完全弥补原有股权
-激励的价值损失，就需要额外授予约51.3%的股票。换⾔之，过去发放100股就能达到的激励效
-果，如今需要发放151股才能实现。
-这不仅会推⾼英伟达未来的股票薪酬费⽤，侵蚀公司利润空间，还有可能导致股权稀释，摊薄
-现有股东的每股收益。即便公司选择通过股票回购来抵消稀释，也需要为此付出更多现⾦。
-当然，对财⼤⽓粗的英伟达⽽⾔，⼀次性股权补偿不⾜为虑。截⾄2026年10⽉25⽇，公司⼿握
-535.12亿美元现⾦储备，仅2027财年前三个季度，经营性现⾦流净额就⾼达1226.75亿美元，
+個股報告
 
-已经超过上⼀财年全年。
-但如果股价⻓期低迷，追加激励成为常态，那么过去由资本市场承担的部分⼈才成本，就会回
-归到公司的利润表或通过股权稀释转嫁给现有股东。
-当股价上涨带来的⼈才竞争红利消失，甚⾄开始反噬公司盈利能⼒与股东回报时，华尔街⼜该
-如何为这家芯⽚巨头定价？
-本⽂来源：36氪
-请发表您的评论
-表情 发布评论
+2 0 2 6 / 12 / 16
 
----
-## Document 759: 英国雇用関連統計（26年11月）－週平均賃金は前年比3.3％で前月から低下
+6 
+ESG資訊-社會責任(Social)
 
-Source PDF: all report pdf/英国雇用関連統計（26年11月）－週平均賃金は前年比3.3％で前月から低下.pdf
-Report source: NLI
-Date: 2026-12-16
-Pages: 2
-Extraction status: ok
+### Page 7
 
-### Page 1
+個股報告
 
-1. 結果の概要：週平均賃金は前月（3.7％）から低下し 3.3％ 
-12月 15日、英国国家統計局（ＯＮＳ）は雇用関連統計を公表し、結果は以下の通りとなった1。 
-【11月】 
-・失業保険申請件数2は前月（168.02万件）から 1.65万件増の 169.67万件となった（図表 1）。 
-・申請件数の雇用者数に対する割合は 4.4％となり、前月（4.4％）から横ばいだった。 
-・給与所得者数3は前月（3028.3万人）から 0.1万人増の 3028.4万人となった。増減数は前月
-（+0.1万人）と横ばい、市場予想4（▲1.0万人）を上回った。 
-【10月（26年 8-10月）の 3か月平均】 
-・失業率は 4.7％で前月（4.6％）から上昇、市場予想（4.6％）を上回った（図表 1）。 
-・就業者は 3459.2万人で 3か月前の 3447.8万人から 11.4万人増加した。増加幅は市場予想
-（+16.0万人）を下回り、前月（+15.5万人）から減少した。 
-・週平均賃金は前年比 3.3％で前月（3.7％）から低下、市場予想（3.4％）を下回った（図表 2）。 
-（図表 1）
+2 0 2 6 / 12 / 16
 
-（図表 2）
-
-2. 結果の詳細：実質賃金上昇率はマイナスに転じる 
-まず求人数を確認すると、26年 9-11月の平均で 70.4万件と前月（26年 8-10月期 69.5万件）
-からやや増加し、3カ月連続の減少から増加に転じた（図表 3）。
-
-1 労働力調査ベースの統計については、回答率の低下を受け、ＯＮＳでは開発中の公式統計という位置付けで公表されている。 
-2 求職者手当（ＪＳＡ：Jobseekerʼs Allowance）、国民保険給付（National Insurance credits）を受けている者に加えて、主に失業
-理由でユニバーサルクレジット（ＵＣ）を受給している者の推計数の合算。なお、ＵＣはＪＳＡより幅広い求職手当てであり、失業者
-数を示す統計としては過大評価している可能性がある。このため、ＯＮＳは開発中の公式統計という位置付けで公表している。 
-3 歳入関税庁（ＨＭＲＣ）の源泉徴収情報を利用した統計。直近データは約 85％のデータから推計。 
-4 Bloomberg集計の中央値。以下の予想値も同様。 
-4.4 
-3.7 
-5.3 
-3.6 
-3.9 
-4.7 
-0
-1
-2
-3
-4
-5
-6
 7
-8
-▲ 20
-▲ 15
-▲ 10
-▲ 5
-0
-5
-10
-15
-18/11
-19/11
-20/11
-21/11
-22/11
-23/11
-24/11
-25/11
-26/11
-英国の失業保険申請件数、失業率（件数、万件） （％）
-（注）季節調整値、割合＝申請者/（雇用者+申請者）。ILO基準失業率は後方3か月移動平均。
-（資料）ONSのデータより取得
-（月次）
-失業率（右軸）
-申請件数の割合（右軸）
-失業保険申請件数（前月差）
-▲ 0.1
-3.3 
-31.7 
-36.4 
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
-▲ 4
-▲ 3
-▲ 2
-▲ 1
-0
-1
-2
-3
-4
-5
-6
-7
-8
+
+### Page 8
+
+個股報告
+
+2 0 2 6 / 12 / 16
+
+8 
+ESG資訊-公司治理(Governance)
+
+### Page 9
+
+個股報告
+
+2 0 2 6 / 12 / 16
+
 9
-10
-18/10 19/10 20/10 21/10 22/10 23/10 24/10 25/10 26/10
-賃金・労働時間の推移
-（前年同月比、％） （時間）
-フルタイム労働者の週当たり労働時間（右軸）
-週当たり賃金（名目）伸び率
-週当たり賃金（実質）伸び率
-パートタイムなど含む労働者の週当たり労働時間（右軸）
-（注）季節調整値、後方3か月移動平均。
-（資料）ONS
-ニッセイ基礎研究所 2026-12-16
 
-英国雇用関連統計（26年 11月） 
-－週平均賃金は前年比 3.3％で前月から低下
+資料來源：證交所
 
-### Page 2
+### Page 10
 
-（図表 4）
+個股報告
 
-労働力調査の結果は、26年 8-10月期の失業率が 4.7％となり、前月（4.6％）から上昇した（前
-掲図表 1）。 失業者数と非労働力人口が増加した一方、就業者数は減少した。労働参加率は 63.7％
-と前月（63.8％）から低下した。 
-（図表 5）
+2 0 2 6 / 12 / 16
 
-（図表 6）
+10 
+資產負債表 2013           損益表           
+(百萬元) 2022 2023 2024 2025 3Q26   (百萬元) 2023 2024 2025 2026F 2027F 
+資產總計 8,677 8,905 8,893 9,524 10,459   營業收入淨額 4,535 4,067 3,878 4,087 3,955 
+流動資產 6,283 6,425 6,132 6,584 7,339   營業成本 748 695 695 776 743 
+現金及約當現金 5,644 4,626 3,357 3,750 3,633   營業毛利淨額 3,787 3,371 3,184 3,312 3,212 
+應收帳款與票據 2 4 4 5 6   營業費用 2,589 2,619 2,446 2,549 2,449 
+存貨 486 388 463 400 419   營業利益 1,198 752 737 763 763 
+採權益法之投資 213 267 262 220 302   EBITDA 1,766 1,069 1,151 1,352 1,170 
+不動產、廠房設備 1,230 1,140 1,658 1,707 1,731   業外收入及支出 248 -7 108 236 69 
+負債總計 4,024 3,756 3,349 4,247 5,230   稅前純益 1,445 745 845 999 832 
+流動負債 1,917 3,435 2,055 3,537 4,769   所得稅 412 272 257 359 257 
+應付帳款及票據 63 61 55 74 42   稅後純益 1,034 473 588 640 575 
+非流動負債 2,107 321 1,294 710 460   公告基本 EPS(元) 13.03 5.81 7.13 - - - - 
+權益總計 4,653 5,149 5,544 5,277 5,230   調整後 EPS(元) 13.00 5.73 7.13 7.75 6.97 
+普通股股本 795 795 825 825 825   註：稅後純益係指本期淨利歸屬於母公司業主。 384.11  
+保留盈餘 3,129 3,606 3,244 3,255 3,149   384.10594 
+母公司業主權益 4,653 5,149 5,544 5,277 5,230     
+負債及權益總計 8,677 8,905 8,893 9,524 10,459
 
-労働時間は 31.7時間（前年差▲0.1時間）、フルタイム労働者では 36.4時間（前年差▲0.1時間）
-となった（前掲図表 2）。名目賃金は前年比で 3.3％となり、前月（3.7％）から低下した。ボーナス
-を除く定期賃金伸び率は前年比 3.4％と前月（3.6％）から低下、市場予想（3.4％）と一致した。
-民間部門の賃金上昇率は前年比 3.1％（前月 3.2％、ボーナス除きは 3.0％）、公的部門は同 4.4％
-（前月 5.3％、ボーナス除きは 4.7％）となり、引き続き公的部門の伸びが民間部門を上回った（図
-表 5）。実質ベースの伸び率は、ボーナス含みで前年比▲0.1％（前月 0.4％）、ボーナス除きで同▲
-0.2％（前月 0.2％）となった。ただし、ＯＮＳは、歳入関税庁（ＨＭＲＣ）の給与関連データの処
-理方法の変更に伴い、26年初以降の週平均賃金の伸び率（前年比）が 0.2％ポイント程度過小推計
-されている可能性があると指摘しており、今後の統計修正には留意が必要である。 
-処遇改善を求めるストライキは、10月の件数が 41件（ 9月 46件）に減少し、労働損失日数も 2.5
-万日（9月 2.9万日）に減少した（図表 6）。 
-86.2
-129.4
-70.4
-30
-40
-50
-60
-70
-80
-90
-100
-110
-120
-130
-▲ 15
-▲ 10
-▲ 5
-0
-5
-10
-15
-20
-25
-30
-35
-2018 2019 2020 2021 2022 2023 2024 2025 2026
-サービス業以外
-居住・飲食・芸術・娯楽業
-その他サービス業
-3か月前との差
-求人数（右軸）
-求人数の変化（要因分解）（3カ月前との差、万人） （万件）
-（注）季節調整値、後方3か月移動平均
-（資料）ONSのデータより取得
-（月次）
-4.4 
-4.3 
-▲ 2
-0
-2
-4
-6
-8
-10
-▲ 30
-▲ 20
-▲ 10
-0
-10
-20
-30
-2018 2019 2020 2021 2022 2023 2024 2025 2026
-給与所得者の前月差（その他産業）
-給与所得者の前月差（居住・飲食・芸術・娯楽業）
-給与所得者データの推移
-（件数、万件） （前年同月比、％）
-月当たり給与（平均値）の伸び率（右軸）
-月当たり給与（中央値）の伸び率（右軸）
-（資料）ONS
-3.3 
-3.1
-12.6 
-0.1 
-7.8 
-4.4 
-▲ 4
-▲ 3
-▲ 2
-▲ 1
-0
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15/1
-16/1
-17/1
-18/1
-19/1
-20/1
-21/1
-22/1
-23/1
-24/1
-25/1
-26/1
-賃金上昇率（ボーナス含む）の推移
-（前年同月比、％）
-（注）季節調整値、後方3か月移動平均
-（資料）ONS
-うち公的部門
-うち民間部門
-週当たり名目賃金伸び率
-0
-100
-200
-300
-400
-500
-600
-700
-800
-0
-10
-20
-30
-40
-50
-60
-70
-80
-90
-2018
-2019
-2020
-2021
-2022
-2023
-2024
-2025
-2026
-英国の労働争議件数と労働損失日数（万日） （件数）
-労働争議件数（公的部門、右軸）
-労働損失日数 労働争議件数（民間部門、右軸）
-（注）季節調整値、20年2月から21年12月まではコロナ禍のためデータなし
-（資料）ONS
-（月次）
-本資料記載のデータは各種の情報源から入手・加工したものであり、その正確性と完全性を保証するものではありません。 
-また、本資料は情報提供が目的であり、記載の意見や予測は、いかなる契約の締結や解約を勧誘するものではありません。
+現金流量表             比率分析      
+(百萬元) 2022 2023 2024 2025 3Q26   (百萬元) 2023 2024 2025 2026F 2027F 
+營業活動現金 278 1,230 575 776 255   成長力分析(%)      
+稅前純益 1,157 1,445 745 845 316   營業收入淨額 11.44% -10.32% -4.63% 5.39% -3.24% 
+折舊及攤銷 344 325 324 293 85   營業毛利淨額 12.77% -10.96% -5.57% 4.03% -3.02% 
+營運資金變動 -48 102 -87 66 -30   營業利益 1.52% -37.22% -1.94% 3.42% 0.01% 
+其他營運現金 -1,176 -643 -408 -429 -116   稅後純益 49.82% -54.27% 24.40% 8.82% -10.13% 
+投資活動現金 963 -1,369 -1,275 -155 1   獲利能力分析(%)      
+資本支出淨額 -57 -249 -486 -220 -33   毛利率 83.50% 82.91% 82.09% 81.03% 81.22% 
+長期投資變動 937 -1,271 -966 2 10   EBITDA(%) 38.94% 26.28% 29.67% 33.08% 29.58% 
+其他投資現金 82 151 177 63 24   營益率 26.42% 18.49% 19.02% 18.66% 19.29% 
+籌資活動現金 -1,604 -751 -796 -164 -449   稅後純益率 22.79% 11.62% 15.16% 15.65% 14.54% 
+長借/公司債變動 254 -1,720 1,095 311 0  ROE(%) 21.09% 8.84% 10.87% 12.81% 12.63% 
+現金增資 0 0 468 0 0  
+發放現金股利 -954 -556 -835 -825 0  
+其他籌資現金 -904 1,526 -1,525 350 -449   
+淨現金流量 -329 -1,018 -1,270 394 342   
+期初現金 5,973 5,644 4,626 3,357 3,291   
+期末現金 5,644 4,626 3,357 3,750 3,633   
+資料來源：中信、CMoney
+
+### Page 11
+
+個股報告
+
+2 0 2 6 / 12 / 16
+
+11 
+投資評等說明  個股評等 Rating 定義 
+買進 Buy (B) 相較於市場指數之回報潛力極具吸引力 
+增加持股 Overweight (OW) 相較於市場指數之回報潛力略有吸引力 
+中立 Neutral (N) 相較於市場指數之回報潛力相似 
+降低持股 Underweight (UW) 相較於市場指數之回報潛力稍低 
+賣出 Sell (S) 相較於市場指數之回報潛力較低 
+未評等 Not Rated (NR)
