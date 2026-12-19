@@ -60,11 +60,23 @@ def viewpoint_candidate_urls(target):
 
 
 PROBE_RETRIES = 2
+RETRYABLE_STATUS = (403, 429, 500, 502, 503, 504)
+BLOCK_COOLDOWN = 60      # 連續被擋時，先等一段時間再繼續
+BLOCK_GIVE_UP = 8        # 冷卻後仍連續被擋這麼多次，就停止探測
 probe_failures = Counter()
+block_state = {"streak": 0, "cooled_down": False}
 
 
 def probe(url, headers, timeout=15, want_content=False):
     """回傳 (狀態, 內容)。狀態為 'ok'、'404' 或其他失敗原因，失敗原因會記錄下來方便排查。"""
+    if block_state["cooled_down"] and block_state["streak"] >= BLOCK_GIVE_UP:
+        probe_failures["連續被擋，略過"] += 1
+        return "blocked", None
+    if not block_state["cooled_down"] and block_state["streak"] >= BLOCK_GIVE_UP:
+        print(f"    ⏳ 連續 {block_state['streak']} 次被擋，等待 {BLOCK_COOLDOWN} 秒後再試...")
+        time.sleep(BLOCK_COOLDOWN)
+        block_state.update(streak=0, cooled_down=True)
+
     reason = None
     for attempt in range(PROBE_RETRIES + 1):
         try:
@@ -75,23 +87,28 @@ def probe(url, headers, timeout=15, want_content=False):
             continue
         try:
             if res.status_code == 404:
+                block_state["streak"] = 0
                 return "404", None
             if res.status_code == 200:
                 if want_content:
                     if res.content[:4] == b"%PDF":
+                        block_state["streak"] = 0
                         return "ok", res.content
                     reason = "200 但不是 PDF"
                 else:
                     if "application/pdf" in res.headers.get("Content-Type", "").lower():
+                        block_state["streak"] = 0
                         return "ok", None
                     reason = f"200 但 Content-Type={res.headers.get('Content-Type', '')[:40]}"
                 break
             reason = f"HTTP {res.status_code}"
-            if res.status_code not in (429, 500, 502, 503, 504):
+            if res.status_code not in RETRYABLE_STATUS:
                 break
-            time.sleep(1 + attempt)
+            time.sleep(3 * (attempt + 1))
         finally:
             res.close()
+    if reason and (reason.startswith("HTTP 403") or reason.startswith("HTTP 429")):
+        block_state["streak"] += 1
     probe_failures[reason] += 1
     return reason, None
 
@@ -108,34 +125,58 @@ def report_probe_failures(label):
     probe_failures.clear()
 
 
+def is_blocked_for_good():
+    return block_state["cooled_down"] and block_state["streak"] >= BLOCK_GIVE_UP
+
+
+def probe_viewpoint_month(target, headers):
+    """回傳 (報告或 None, 是否有非 404 的失敗)。"""
+    month_tag = target.strftime("%b%Y")  # 名稱固定用縮寫，例如 Apr2026
+    uncertain = False
+    for url in viewpoint_candidate_urls(target):
+        status, content = probe(url, headers, want_content=True)
+        if status != "ok":
+            uncertain = uncertain or status != "404"
+            continue
+        date_str = extract_as_of_date(content) or target.strftime("%Y-%m-%d")
+        print(f"    ✅ 命中目標: 發現 {month_tag} 的 Viewpoint 報告！(寶誥日期 {date_str})")
+        return {
+            "Source": "Merrill Lynch (Viewpoint)",
+            "Date": date_str,
+            "Name": f"Viewpoint ({month_tag})",
+            "Link": url,
+            "Type": "PDF"
+        }, False
+    return None, uncertain
+
+
 def scrape_viewpoint(headers):
     print("🔍 正在爬取 Merrill Lynch (美林) - ML Viewpoint (過去 6 個月)...")
     reports = []
     today = datetime.now()
 
-    seen_months = set()
+    targets = []
     for i in range(7):
         # 往前回推 i 個月 (用每月 1 號避免跨月誤差)
         target = (today.replace(day=1) - timedelta(days=i * 30)).replace(day=1)
-        month_tag = target.strftime("%b%Y")  # 名稱固定用縮寫，例如 Apr2026
-        if month_tag in seen_months:
-            continue
-        seen_months.add(month_tag)
+        if all(t.strftime("%b%Y") != target.strftime("%b%Y") for t in targets):
+            targets.append(target)
 
-        for url in viewpoint_candidate_urls(target):
-            content = fetch_pdf(url, headers)
-            if not content:
-                continue
-            date_str = extract_as_of_date(content) or target.strftime("%Y-%m-%d")
-            reports.append({
-                "Source": "Merrill Lynch (Viewpoint)",
-                "Date": date_str,
-                "Name": f"Viewpoint ({month_tag})",
-                "Link": url,
-                "Type": "PDF"
-            })
-            print(f"    ✅ 命中目標: 發現 {month_tag} 的 Viewpoint 報告！(寶誥日期 {date_str})")
-            break
+    retry = []
+    for target in targets:
+        report, uncertain = probe_viewpoint_month(target, headers)
+        if report:
+            reports.append(report)
+        elif uncertain:
+            retry.append(target)
+
+    # 被擋或逾時的月份，最後再試一次
+    if retry and not is_blocked_for_good():
+        print(f"    🔄 重新嘗試 {len(retry)} 個被擋的月份...")
+        for target in retry:
+            report, _ = probe_viewpoint_month(target, headers)
+            if report:
+                reports.append(report)
 
     report_probe_failures("ML Viewpoint")
     print(f"  ✅ ML Viewpoint 最終成功收錄 {len(reports)} 篇【真實 PDF 報告】")
@@ -147,7 +188,9 @@ def scrape_viewpoint(headers):
 def scrape():
     print(f"🔍 正在爬取 Merrill Lynch (美林) - 🎯 啟動 URL 規律盲測探測模式 (過去 {REPORT_WINDOW_DAYS} 天)...")
     reports = []
-    
+    block_state.update(streak=0, cooled_down=False)
+    probe_failures.clear()
+
     # 🌟 升級版 Headers：加入更多的瀏覽器特徵，讓自己看起來像個正常人
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
@@ -161,25 +204,38 @@ def scrape():
     today = datetime.now()
     
     # 迴圈包含今天與之前 REPORT_WINDOW_DAYS 天
+    candidates = []
     for i in range(REPORT_WINDOW_DAYS + 1):
         target_date = today - timedelta(days=i)
-        
         # 美林 CMO 的網址日期格式為：MM-DD-YYYY (例如 02-17-2026)
         mm_dd_yyyy = target_date.strftime("%m-%d-%Y")
         date_str = target_date.strftime("%Y-%m-%d")
-        
         url = f"https://mlaem.fs.ml.com/content/dam/ML/ecomm/pdf/CMO_Merrill_{mm_dd_yyyy}_ada.pdf"
-        
-        status, _ = probe(url, headers, timeout=10)
-        if status == "ok":
-            reports.append({
-                "Source": "Merrill Lynch (CMO)",
-                "Date": date_str,
-                "Name": f"Capital Market Outlook ({date_str})",
-                "Link": url,
-                "Type": "PDF"
-            })
-            print(f"    ✅ 命中目標: 發現 {date_str} 的 CMO 報告！")
+        candidates.append((date_str, url))
+
+    def probe_cmo(batch):
+        failed = []
+        for date_str, url in batch:
+            status, _ = probe(url, headers, timeout=10)
+            if status == "ok":
+                reports.append({
+                    "Source": "Merrill Lynch (CMO)",
+                    "Date": date_str,
+                    "Name": f"Capital Market Outlook ({date_str})",
+                    "Link": url,
+                    "Type": "PDF"
+                })
+                print(f"    ✅ 命中目標: 發現 {date_str} 的 CMO 報告！")
+            elif status != "404":
+                failed.append((date_str, url))
+        return failed
+
+    failed = probe_cmo(candidates)
+    # 被擋或逾時的日期，最後再試一次
+    if failed and not is_blocked_for_good():
+        print(f"    🔄 重新嘗試 {len(failed)} 個被擋的日期...")
+        probe_cmo(failed)
+    reports.sort(key=lambda r: r["Date"], reverse=True)
 
     report_probe_failures("CMO")
     print(f"  ✅ Merrill Lynch 最終成功收錄 {len(reports)} 篇【真實 PDF 報告】")

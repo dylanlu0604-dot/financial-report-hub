@@ -1,4 +1,5 @@
 import re
+import time
 from urllib.parse import urljoin
 from bs4 import BeautifulSoup
 import requests
@@ -67,12 +68,28 @@ REQUEST_HEADERS = {
 }
 
 
+RETRY_DELAYS = (15, 45)  # 偶爾會暫時回 403 / 5xx，等一下再試通常就恢復
+RETRYABLE_STATUS = {403, 429, 500, 502, 503, 504}
+
+
 def fetch_soup(session, url, timeout=30):
     # 網站防火牆會擋無頭瀏覽器 (403 Access Denied)，一般 HTTP 請求則可正常取得。
-    resp = session.get(url, headers=REQUEST_HEADERS, timeout=timeout)
-    if resp.status_code != 200:
-        raise RuntimeError(f"HTTP {resp.status_code}")
-    return BeautifulSoup(resp.text, 'html.parser')
+    last_error = None
+    for attempt in range(len(RETRY_DELAYS) + 1):
+        try:
+            resp = session.get(url, headers=REQUEST_HEADERS, timeout=timeout)
+            if resp.status_code == 200:
+                return BeautifulSoup(resp.text, 'html.parser')
+            last_error = RuntimeError(f"HTTP {resp.status_code}")
+            if resp.status_code not in RETRYABLE_STATUS:
+                break
+        except requests.exceptions.RequestException as e:
+            last_error = e
+        if attempt < len(RETRY_DELAYS):
+            delay = RETRY_DELAYS[attempt]
+            print(f"    ⏳ {url.rsplit('/', 1)[-1]} 暫時無法讀取（{last_error}），{delay} 秒後重試...")
+            time.sleep(delay)
+    raise last_error
 
 
 def scrape():
