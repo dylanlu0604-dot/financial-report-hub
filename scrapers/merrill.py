@@ -1,5 +1,7 @@
 import io
 import re
+import time
+from collections import Counter
 import requests
 from datetime import datetime, timedelta
 from scrapers.utils import REPORT_WINDOW_DAYS
@@ -57,14 +59,53 @@ def viewpoint_candidate_urls(target):
             yield f"{VIEWPOINT_BASE}{tag}{suffix}.pdf"
 
 
+PROBE_RETRIES = 2
+probe_failures = Counter()
+
+
+def probe(url, headers, timeout=15, want_content=False):
+    """回傳 (狀態, 內容)。狀態為 'ok'、'404' 或其他失敗原因，失敗原因會記錄下來方便排查。"""
+    reason = None
+    for attempt in range(PROBE_RETRIES + 1):
+        try:
+            res = requests.get(url, headers=headers, timeout=timeout, stream=not want_content)
+        except requests.exceptions.RequestException as e:
+            reason = type(e).__name__
+            time.sleep(1 + attempt)
+            continue
+        try:
+            if res.status_code == 404:
+                return "404", None
+            if res.status_code == 200:
+                if want_content:
+                    if res.content[:4] == b"%PDF":
+                        return "ok", res.content
+                    reason = "200 但不是 PDF"
+                else:
+                    if "application/pdf" in res.headers.get("Content-Type", "").lower():
+                        return "ok", None
+                    reason = f"200 但 Content-Type={res.headers.get('Content-Type', '')[:40]}"
+                break
+            reason = f"HTTP {res.status_code}"
+            if res.status_code not in (429, 500, 502, 503, 504):
+                break
+            time.sleep(1 + attempt)
+        finally:
+            res.close()
+    probe_failures[reason] += 1
+    return reason, None
+
+
 def fetch_pdf(url, headers):
-    try:
-        res = requests.get(url, headers=headers, timeout=15)
-    except requests.exceptions.RequestException:
-        return None
-    if res.status_code == 200 and res.content[:4] == b"%PDF":
-        return res.content
-    return None
+    status, content = probe(url, headers, want_content=True)
+    return content if status == "ok" else None
+
+
+def report_probe_failures(label):
+    if probe_failures:
+        detail = "、".join(f"{k} ×{v}" for k, v in probe_failures.most_common())
+        print(f"    ⚠️ {label} 有連線失敗（不含 404）：{detail}")
+    probe_failures.clear()
 
 
 def scrape_viewpoint(headers):
@@ -96,6 +137,7 @@ def scrape_viewpoint(headers):
             print(f"    ✅ 命中目標: 發現 {month_tag} 的 Viewpoint 報告！(寶誥日期 {date_str})")
             break
 
+    report_probe_failures("ML Viewpoint")
     print(f"  ✅ ML Viewpoint 最終成功收錄 {len(reports)} 篇【真實 PDF 報告】")
     return reports
 
@@ -128,33 +170,18 @@ def scrape():
         
         url = f"https://mlaem.fs.ml.com/content/dam/ML/ecomm/pdf/CMO_Merrill_{mm_dd_yyyy}_ada.pdf"
         
-        try:
-            # 🌟 終極破解：改用 GET 請求並開啟 stream=True
-            # 這樣伺服器會以為我們真的要下載，但我們拿到底部狀態碼後就立刻切斷連線！
-            res = requests.get(url, headers=headers, stream=True, timeout=5)
-            
-            if res.status_code == 200:
-                # 雙重確認：確保它回傳的真的是 PDF，而不是一個寫著 "找不到網頁" 的 HTML 錯誤頁面
-                if 'application/pdf' in res.headers.get('Content-Type', '').lower() or url.endswith('.pdf'):
-                    title = f"Capital Market Outlook ({date_str})"
-                    reports.append({
-                        "Source": "Merrill Lynch (CMO)",
-                        "Date": date_str,
-                        "Name": title,
-                        "Link": url,
-                        "Type": "PDF"
-                    })
-                    print(f"    ✅ 命中目標: 發現 {date_str} 的 CMO 報告！")
-            
-            # 偵錯機制：如果還是被擋，印出 403 讓我們知道是防火牆的問題
-            elif res.status_code == 403:
-                pass # print(f"    ⚠️ {date_str} 遭遇 403 阻擋") # 若嫌太吵可註解掉
-                
-            res.close() # 🌟 拿完狀態碼就立刻切斷串流，不浪費頻寬下載檔案
-                
-        except requests.exceptions.RequestException as e:
-            pass
+        status, _ = probe(url, headers, timeout=10)
+        if status == "ok":
+            reports.append({
+                "Source": "Merrill Lynch (CMO)",
+                "Date": date_str,
+                "Name": f"Capital Market Outlook ({date_str})",
+                "Link": url,
+                "Type": "PDF"
+            })
+            print(f"    ✅ 命中目標: 發現 {date_str} 的 CMO 報告！")
 
+    report_probe_failures("CMO")
     print(f"  ✅ Merrill Lynch 最終成功收錄 {len(reports)} 篇【真實 PDF 報告】")
 
     # 🌟 一併探測每月的 ML Viewpoint 報告

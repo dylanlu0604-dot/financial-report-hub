@@ -89,7 +89,7 @@ def _goto_with_retry(page, url, *, wait_until, timeout, attempts=2):
         except Exception as exc:
             if attempt == attempts:
                 raise
-            delay = attempt
+            delay = attempt * 2
             print(
                 f"    ⚠️ 頁面載入失敗（{type(exc).__name__}），"
                 f"{delay} 秒後重試..."
@@ -137,49 +137,59 @@ def _scrape_with_context(context, output_dir=PDF_FOLDER, remote_download=False):
         items = recent_reports(catalog)
         print(f"  📋 官方索引共有 {len(catalog['reports'])} 篇，近 {MAX_AGE_DAYS} 天 {len(items)} 篇")
         os.makedirs(output_dir, exist_ok=True)
-        for title, path, published in items:
-            article_url = urljoin(BASE_URL, path)
-            try:
-                if path.lower().endswith(".pdf"):
-                    pdf_url = article_url
-                else:
-                    article_response = _goto_with_retry(
-                        page, article_url, wait_until="domcontentloaded", timeout=30000
-                    )
-                    if not article_response or article_response.status != 200:
-                        raise RuntimeError(f"報告頁 HTTP {article_response.status if article_response else '無回應'}")
-                    pdf_url = report_pdf_url(page.content(), article_url)
-                if not pdf_url:
-                    print(f"    ⚠️ 找不到 PDF：{title[:50]}")
-                    continue
-
-                local_path = os.path.abspath(os.path.join(output_dir, pdf_filename(title, published, pdf_url)))
-                if not is_pdf_file(local_path):
-                    if remote_download:
-                        body = _remote_pdf_body(page, pdf_url)
+        pending = list(items)
+        for pass_no in (1, 2):
+            failed = []
+            if pass_no == 2 and pending:
+                print(f"  🔄 重新嘗試 {len(pending)} 篇失敗的報告...")
+                time.sleep(5)
+            for title, path, published in pending:
+                article_url = urljoin(BASE_URL, path)
+                try:
+                    if path.lower().endswith(".pdf"):
+                        pdf_url = article_url
                     else:
-                        pdf_response = context.request.get(
-                            pdf_url, headers={"Referer": article_url}, timeout=45000
+                        article_response = _goto_with_retry(
+                            page, article_url, wait_until="domcontentloaded", timeout=30000, attempts=3
                         )
-                        body = pdf_response.body()
-                        if pdf_response.status != 200:
-                            raise RuntimeError(f"PDF 下載失敗（HTTP {pdf_response.status}）")
-                    if not body.startswith(b"%PDF"):
-                        raise ValueError("下載內容不是 PDF")
-                    with open(local_path, "wb") as output:
-                        output.write(body)
+                        if not article_response or article_response.status != 200:
+                            raise RuntimeError(f"報告頁 HTTP {article_response.status if article_response else '無回應'}")
+                        pdf_url = report_pdf_url(page.content(), article_url)
+                    if not pdf_url:
+                        print(f"    ⚠️ 找不到 PDF：{title[:50]}")
+                        continue
 
-                reports.append({
-                    "Source": "Mizuho",
-                    "Date": published.isoformat(),
-                    "Name": title,
-                    "Link": pdf_url,
-                    "Type": "PDF",
-                    "LocalPath": local_path,
-                })
-                print(f"    ✅ [{published}] {title[:50]}")
-            except Exception as exc:
-                print(f"    ⚠️ {title[:50]}：{exc}")
+                    local_path = os.path.abspath(os.path.join(output_dir, pdf_filename(title, published, pdf_url)))
+                    if not is_pdf_file(local_path):
+                        if remote_download:
+                            body = _remote_pdf_body(page, pdf_url)
+                        else:
+                            pdf_response = context.request.get(
+                                pdf_url, headers={"Referer": article_url}, timeout=45000
+                            )
+                            body = pdf_response.body()
+                            if pdf_response.status != 200:
+                                raise RuntimeError(f"PDF 下載失敗（HTTP {pdf_response.status}）")
+                        if not body.startswith(b"%PDF"):
+                            raise ValueError("下載內容不是 PDF")
+                        with open(local_path, "wb") as output:
+                            output.write(body)
+
+                    reports.append({
+                        "Source": "Mizuho",
+                        "Date": published.isoformat(),
+                        "Name": title,
+                        "Link": pdf_url,
+                        "Type": "PDF",
+                        "LocalPath": local_path,
+                    })
+                    print(f"    ✅ [{published}] {title[:50]}")
+                except Exception as exc:
+                    print(f"    ⚠️ {title[:50]}：{str(exc).splitlines()[0][:160]}")
+                    failed.append((title, path, published))
+            pending = failed
+            if not pending:
+                break
     finally:
         page.close()
     return reports

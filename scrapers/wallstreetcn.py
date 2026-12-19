@@ -13,6 +13,7 @@ API_URL = "https://api-one-wscn.awtmt.com/apiv1/content/information-flow"
 MAX_REPORTS = 100
 MAX_API_PAGES = 6
 API_PAGE_LIMIT = 20
+API_RETRIES = 3
 API_HEADERS = {
     **HEADERS,
     "X-Ivanka-App": "wscn|web|0.40.40|0.0|0",
@@ -42,9 +43,23 @@ def is_public_article_link(link):
     return bool(link) and "/articles/" in link and "/member/" not in link
 
 
-def scrape_api_reports():
-    reports = []
-    seen_links = set()
+def fetch_api_page(params):
+    last_error = None
+    for attempt in range(1, API_RETRIES + 1):
+        try:
+            response = requests.get(API_URL, params=params, headers=API_HEADERS, timeout=30)
+            response.raise_for_status()
+            return response.json()
+        except Exception as e:
+            last_error = e
+            if attempt < API_RETRIES:
+                print(f"    ⚠️ API 讀取失敗（第 {attempt} 次），{attempt * 3} 秒後重試: {e}")
+                time.sleep(attempt * 3)
+    raise last_error
+
+
+def scrape_api_reports(reports, seen_links):
+    """把 API 抓到的文章逐頁加進 reports；中途失敗時保留已抓到的部分。"""
     cursor = ""
 
     for page_no in range(1, MAX_API_PAGES + 1):
@@ -55,9 +70,7 @@ def scrape_api_reports():
             "limit": API_PAGE_LIMIT,
             "action": "upglide",
         }
-        response = requests.get(API_URL, params=params, headers=API_HEADERS, timeout=30)
-        response.raise_for_status()
-        payload = response.json()
+        payload = fetch_api_page(params)
         data = payload.get("data") or {}
         items = data.get("items") or []
         print(f"  [API] 第 {page_no} 頁讀取 {len(items)} 筆")
@@ -96,19 +109,16 @@ def scrape_api_reports():
         if not cursor:
             break
 
-    return reports
 
-
-def scrape_rss_reports():
-    reports = []
-    seen_links = set()
+def scrape_rss_reports(reports, seen_links):
+    """用 RSS 補上 API 沒抓到的文章，直到達到 MAX_REPORTS。"""
     try:
         response = requests.get(RSS_URL, headers=HEADERS, timeout=30)
         response.raise_for_status()
         root = ET.fromstring(response.content)
     except Exception as e:
         print(f"  ❌ 華爾街見聞 RSS 載入失敗: {e}")
-        return reports
+        return
 
     items = root.findall("./channel/item")
     print(f"  [RSS] 成功讀取 {len(items)} 筆最新項目，開始篩選長文...")
@@ -139,21 +149,22 @@ def scrape_rss_reports():
             "Type": "Web",
         })
 
-    return reports
-
 
 def scrape():
     print("🔍 正在爬取 華爾街見聞 (Global) - 🚀 啟動 API 分頁 + RSS 備援模式...")
+    reports = []
+    seen_links = set()
 
     try:
-        reports = scrape_api_reports()
-        print(f"  ✅ 華爾街見聞 最終成功收錄 {len(reports)} 篇【API 分頁長文】！")
+        scrape_api_reports(reports, seen_links)
+        print(f"  ✅ 華爾街見聞 API 分頁收錄 {len(reports)} 篇")
         return reports
     except Exception as e:
-        print(f"  ⚠️ 華爾街見聞 API 分頁失敗，改用 RSS 備援: {e}")
+        print(f"  ⚠️ 華爾街見聞 API 分頁中斷（已保留 {len(reports)} 篇），改用 RSS 補足: {e}")
 
-    reports = scrape_rss_reports()
-    print(f"  ✅ 華爾街見聞 最終成功收錄 {len(reports)} 篇【RSS 長文報導】！")
+    api_count = len(reports)
+    scrape_rss_reports(reports, seen_links)
+    print(f"  ✅ 華爾街見聞 最終成功收錄 {len(reports)} 篇（API {api_count} 篇 + RSS {len(reports) - api_count} 篇）")
     return reports
 
 
