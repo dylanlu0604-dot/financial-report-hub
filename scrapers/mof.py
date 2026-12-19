@@ -1,5 +1,6 @@
 import os
 import re
+import time
 from playwright.sync_api import sync_playwright
 from playwright_stealth import Stealth
 from datetime import datetime
@@ -27,7 +28,18 @@ def scrape():
             Stealth().apply_stealth_sync(page)
             
             print(f"  🌐 進入財政部統計清單頁面...")
-            page.goto(target_url, wait_until="networkidle", timeout=60000)
+            # 不等 networkidle：頁面上的追蹤程式會讓網路一直不靜止而逾時，改成等表格出現
+            for attempt in range(1, 4):
+                try:
+                    page.goto(target_url, wait_until="domcontentloaded", timeout=60000)
+                    page.wait_for_selector("table.table-list tbody tr", timeout=30000)
+                    break
+                except Exception as load_err:
+                    if attempt == 3:
+                        raise
+                    msg = str(load_err).splitlines()[0][:120]
+                    print(f"  ⚠️ 清單頁載入失敗（{msg}），{10 * attempt} 秒後重試...")
+                    time.sleep(10 * attempt)
             
             # 確保「財政貿易統計」已選取
             try:
@@ -35,6 +47,7 @@ def scrape():
                     page.check("#categoryCode9")
                     page.click("input[value='查 詢']")
                     page.wait_for_timeout(3000)
+                    page.wait_for_selector("table.table-list tbody tr", timeout=30000)
             except: pass
 
             # 🌟 步驟 1：先抓取表格中所有的項目數據，不要在 loop 裡操作 DOM

@@ -121,7 +121,7 @@ def _scrape_with_context(context, output_dir=PDF_FOLDER, remote_download=False):
     page = context.new_page()
     try:
         response = _goto_with_retry(
-            page, INDEX_URL, wait_until="domcontentloaded", timeout=45000
+            page, INDEX_URL, wait_until="domcontentloaded", timeout=45000, attempts=3
         )
         if not response or response.status != 200 or "Access Denied" in page.title():
             raise RuntimeError(f"瑞穗銀行研究頁無法存取（HTTP {response.status if response else '無回應'}）")
@@ -233,10 +233,15 @@ def scrape():
 
     if not reports and os.environ.get("TINYFISH_API_KEY"):
         print("  🔄 改用遠端瀏覽器讀取瑞穗日本研究頁...")
-        try:
-            reports = _scrape_with_remote_browser()
-        except Exception as exc:
-            print(f"  ⚠️ 瑞穗日本研究頁遠端瀏覽器失敗（{type(exc).__name__}）")
+        for session_no in (1, 2):
+            try:
+                reports = _scrape_with_remote_browser()
+                break
+            except Exception as exc:
+                print(f"  ⚠️ 瑞穗日本研究頁遠端瀏覽器失敗（第 {session_no} 次，{type(exc).__name__}）")
+                if session_no == 1:
+                    print("  🔄 30 秒後開新的遠端瀏覽器再試一次...")
+                    time.sleep(30)
 
     if reports:
         print(f"  ✅ Mizuho 最終收錄 {len(reports)} 份 PDF 報告（來源：{reports[0]['Source']}）")

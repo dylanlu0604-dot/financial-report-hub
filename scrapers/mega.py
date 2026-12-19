@@ -1,4 +1,5 @@
 import re
+import time
 from urllib.parse import urljoin
 from playwright.sync_api import sync_playwright
 from playwright_stealth import Stealth
@@ -34,8 +35,16 @@ def scrape():
             Stealth().apply_stealth_sync(page)
             
             # 1. 進入首頁取得合法連線權限
-            page.goto(base_url, wait_until="domcontentloaded", timeout=60000)
-            
+            for attempt in range(1, 4):
+                try:
+                    page.goto(base_url, wait_until="domcontentloaded", timeout=60000)
+                    break
+                except Exception:
+                    if attempt == 3:
+                        raise
+                    print(f"  ⚠️ 首頁載入失敗，{5 * attempt} 秒後重試...")
+                    time.sleep(5 * attempt)
+
             # 2. 針對三個分類，直接發送封包拿資料庫最乾淨的資料
             for cat_name, cat_value in categories.items():
                 print(f"  👉 正在呼叫兆豐後台 API 獲取：『{cat_name}』...")
@@ -52,11 +61,25 @@ def scrape():
                             "page": 1
                         }})
                     }});
-                    return await res.json();
+                    const text = await res.text();
+                    if (!res.ok) throw new Error(`HTTP ${{res.status}}`);
+                    try {{ return JSON.parse(text); }}
+                    catch (e) {{ throw new Error(`回傳不是 JSON（HTTP ${{res.status}}）`); }}
                 }}
                 """
                 try:
-                    data = page.evaluate(fetch_js)
+                    data = None
+                    for attempt in range(1, 4):
+                        try:
+                            data = page.evaluate(fetch_js)
+                            break
+                        except Exception as fetch_err:
+                            if attempt == 3:
+                                raise
+                            msg = str(fetch_err).splitlines()[0][:120]
+                            print(f"    ⚠️ 第 {attempt} 次呼叫失敗（{msg}），重新載入首頁後重試...")
+                            time.sleep(5 * attempt)
+                            page.goto(base_url, wait_until="domcontentloaded", timeout=60000)
                     if data and data.get("result"):
                         items = data.get("data", [])
                         print(f"    📥 成功從資料庫攔截到 {len(items)} 筆真實資料！")
@@ -80,7 +103,7 @@ def scrape():
                     else:
                         print(f"    ⚠️ API 回傳無資料")
                 except Exception as api_err:
-                    print(f"    ❌ API 請求失敗: {api_err}")
+                    print(f"    ❌ API 請求失敗: {str(api_err).splitlines()[0][:160]}")
             browser.close()
     except Exception as e:
         print(f"  ❌ Mega Bank 執行異常: {e}")
