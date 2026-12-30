@@ -3,7 +3,7 @@
 NotebookLM import text with Markdown headings for each report, source PDF, and page boundary.
 
 ---
-## Document 301: The AI Grinch (2026-12-30)
+## Document 288: The AI Grinch (2026-12-30)
 
 Source PDF: all report pdf/The AI Grinch (2026-12-30).pdf
 Report source: Westpac IQ
