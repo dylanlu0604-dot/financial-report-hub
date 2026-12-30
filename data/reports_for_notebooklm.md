@@ -28,6 +28,246 @@
 來源: Westpac IQ | 日期: 2027-01-01 | 頁數: 5 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Westpac%20Economic%20Calendar%20January%202027%20%282027-01-01%29.pdf)
 
+### 宏观日报报告
+來源: 中粮期货 | 日期: 2026-12-30 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%AE%8F%E8%A7%82%E6%97%A5%E6%8A%A5%E6%8A%A5%E5%91%8A.pdf)
+
+### The 2nd step of Google’s TPU expansion apart from through Broadcom/Anthropic
+來源: researchmail轉寄 | 日期: 2026-12-30 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/The%202nd%20step%20of%20Google%E2%80%99s%20TPU%20expansion%20apart%20from%20through%20Broadcom_Anthropic.pdf)
+
+### 平安夜被偷家，5TB截图疯传，谷歌到底丢了什么？最值钱的模型权重丢没丢？
+來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%B9%B3%E5%AE%89%E5%A4%9C%E8%A2%AB%E5%81%B7%E5%AE%B6%EF%BC%8C5TB%E6%88%AA%E5%9B%BE%E7%96%AF%E4%BC%A0%EF%BC%8C%E8%B0%B7%E6%AD%8C%E5%88%B0%E5%BA%95%E4%B8%A2%E4%BA%86%E4%BB%80%E4%B9%88%EF%BC%9F%E6%9C%80%E5%80%BC%E9%92%B1%E7%9A%84%E6%A8%A1%E5%9E%8B%E6%9D%83%E9%87%8D%E4%B8%A2%E6%B2%A1%E4%B8%A2%EF%BC%9F.pdf)
+
+### 2022年7月首次！人民币中间价升破6.70，明年升值势头能否延续？
+來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 1 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2022%E5%B9%B47%E6%9C%88%E9%A6%96%E6%AC%A1%EF%BC%81%E4%BA%BA%E6%B0%91%E5%B8%81%E4%B8%AD%E9%97%B4%E4%BB%B7%E5%8D%87%E7%A0%B46.70%EF%BC%8C%E6%98%8E%E5%B9%B4%E5%8D%87%E5%80%BC%E5%8A%BF%E5%A4%B4%E8%83%BD%E5%90%A6%E5%BB%B6%E7%BB%AD%EF%BC%9F.pdf)
+
+### OpenAI销售人员秋季称，一半潜在客户只考虑Anthropic的模型
+來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 1 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/OpenAI%E9%94%80%E5%94%AE%E4%BA%BA%E5%91%98%E7%A7%8B%E5%AD%A3%E7%A7%B0%EF%BC%8C%E4%B8%80%E5%8D%8A%E6%BD%9C%E5%9C%A8%E5%AE%A2%E6%88%B7%E5%8F%AA%E8%80%83%E8%99%91Anthropic%E7%9A%84%E6%A8%A1%E5%9E%8B.pdf)
+
+### 下一阶段财税改革方向：资本所得或成增收重点，房产税短期难落地
+來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 1 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E4%B8%8B%E4%B8%80%E9%98%B6%E6%AE%B5%E8%B4%A2%E7%A8%8E%E6%94%B9%E9%9D%A9%E6%96%B9%E5%90%91%EF%BC%9A%E8%B5%84%E6%9C%AC%E6%89%80%E5%BE%97%E6%88%96%E6%88%90%E5%A2%9E%E6%94%B6%E9%87%8D%E7%82%B9%EF%BC%8C%E6%88%BF%E4%BA%A7%E7%A8%8E%E7%9F%AD%E6%9C%9F%E9%9A%BE%E8%90%BD%E5%9C%B0.pdf)
+
+### 华为2027年新年致辞：将聚焦AI算力基建，先进半导体供应或长期紧张（附全文）
+來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 1 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%8D%8E%E4%B8%BA2027%E5%B9%B4%E6%96%B0%E5%B9%B4%E8%87%B4%E8%BE%9E%EF%BC%9A%E5%B0%86%E8%81%9A%E7%84%A6AI%E7%AE%97%E5%8A%9B%E5%9F%BA%E5%BB%BA%EF%BC%8C%E5%85%88%E8%BF%9B%E5%8D%8A%E5%AF%BC%E4%BD%93%E4%BE%9B%E5%BA%94%E6%88%96%E9%95%BF%E6%9C%9F%E7%B4%A7%E5%BC%A0%EF%BC%88%E9%99%84%E5%85%A8%E6%96%87%EF%BC%89.pdf)
+
+### 付鹏：高温蒸煮下的美股定价——从 ERP 底层逻辑、历史复盘到 2027 年“先破后立”推演【付鹏说11】
+來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E4%BB%98%E9%B9%8F%EF%BC%9A%E9%AB%98%E6%B8%A9%E8%92%B8%E7%85%AE%E4%B8%8B%E7%9A%84%E7%BE%8E%E8%82%A1%E5%AE%9A%E4%BB%B7%E2%80%94%E2%80%94%E4%BB%8E%20ERP%20%E5%BA%95%E5%B1%82%E9%80%BB%E8%BE%91%E3%80%81%E5%8E%86%E5%8F%B2%E5%A4%8D%E7%9B%98%E5%88%B0%202027%20%E5%B9%B4%E2%80%9C%E5%85%88%E7%A0%B4%E5%90%8E%E7%AB%8B%E2%80%9D%E6%8E%A8%E6%BC%94%E3%80%90%E4%BB%98%E9%B9%8F%E8%AF%B411%E3%80%91.pdf)
+
+### A股三大股指早盘冲高回落，双创指数齐跌，中字头央企走强，网络安全再涨，恒指、恒科指均涨1%，半导体股调整
+來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 1 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/A%E8%82%A1%E4%B8%89%E5%A4%A7%E8%82%A1%E6%8C%87%E6%97%A9%E7%9B%98%E5%86%B2%E9%AB%98%E5%9B%9E%E8%90%BD%EF%BC%8C%E5%8F%8C%E5%88%9B%E6%8C%87%E6%95%B0%E9%BD%90%E8%B7%8C%EF%BC%8C%E4%B8%AD%E5%AD%97%E5%A4%B4%E5%A4%AE%E4%BC%81%E8%B5%B0%E5%BC%BA%EF%BC%8C%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E5%86%8D%E6%B6%A8%EF%BC%8C%E6%81%92%E6%8C%87%E3%80%81%E6%81%92%E7%A7%91%E6%8C%87%E5%9D%87%E6%B6%A81%25%EF%BC%8C%E5%8D%8A%E5%AF%BC%E4%BD%93%E8%82%A1%E8%B0%83%E6%95%B4.pdf)
+
+### 年末的海外市场：抛售一切，只买美元？
+來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 1 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%B9%B4%E6%9C%AB%E7%9A%84%E6%B5%B7%E5%A4%96%E5%B8%82%E5%9C%BA%EF%BC%9A%E6%8A%9B%E5%94%AE%E4%B8%80%E5%88%87%EF%BC%8C%E5%8F%AA%E4%B9%B0%E7%BE%8E%E5%85%83%EF%BC%9F.pdf)
+
+### 美股年末还有钱进场吗？高盛：养老金买盘缩水八成，CTA量化资金或接棒
+來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%BE%8E%E8%82%A1%E5%B9%B4%E6%9C%AB%E8%BF%98%E6%9C%89%E9%92%B1%E8%BF%9B%E5%9C%BA%E5%90%97%EF%BC%9F%E9%AB%98%E7%9B%9B%EF%BC%9A%E5%85%BB%E8%80%81%E9%87%91%E4%B9%B0%E7%9B%98%E7%BC%A9%E6%B0%B4%E5%85%AB%E6%88%90%EF%BC%8CCTA%E9%87%8F%E5%8C%96%E8%B5%84%E9%87%91%E6%88%96%E6%8E%A5%E6%A3%92.pdf)
+
+### 暴利之年！运价飙至纪录高位，全球油轮巨头利润有望翻番
+來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E6%9A%B4%E5%88%A9%E4%B9%8B%E5%B9%B4%EF%BC%81%E8%BF%90%E4%BB%B7%E9%A3%99%E8%87%B3%E7%BA%AA%E5%BD%95%E9%AB%98%E4%BD%8D%EF%BC%8C%E5%85%A8%E7%90%83%E6%B2%B9%E8%BD%AE%E5%B7%A8%E5%A4%B4%E5%88%A9%E6%B6%A6%E6%9C%89%E6%9C%9B%E7%BF%BB%E7%95%AA.pdf)
+
+### 年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！
+來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 12 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%B9%B4%E7%BB%88%E7%A4%BC%E9%81%87%EF%BC%8C%E9%80%81%E7%A4%BC%E9%A6%96%E9%80%89%E4%B8%A8%E8%BF%8E%E6%8E%A52027%EF%BC%8C%E4%B8%BA%E6%96%B0%E7%9A%84%E4%B8%80%E5%B9%B4%E7%95%99%E4%B8%80%E4%B8%AA%E8%A7%81%E9%97%BB%E5%8E%86%E7%9A%84%E4%BD%8D%E7%BD%AE%EF%BC%81.pdf)
+
+### 微软AI掌门人预言：超级智能明年底前到来，8月是白领工作自动化的分水岭，普通人早点做准备
+來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%BE%AE%E8%BD%AFAI%E6%8E%8C%E9%97%A8%E4%BA%BA%E9%A2%84%E8%A8%80%EF%BC%9A%E8%B6%85%E7%BA%A7%E6%99%BA%E8%83%BD%E6%98%8E%E5%B9%B4%E5%BA%95%E5%89%8D%E5%88%B0%E6%9D%A5%EF%BC%8C8%E6%9C%88%E6%98%AF%E7%99%BD%E9%A2%86%E5%B7%A5%E4%BD%9C%E8%87%AA%E5%8A%A8%E5%8C%96%E7%9A%84%E5%88%86%E6%B0%B4%E5%B2%AD%EF%BC%8C%E6%99%AE%E9%80%9A%E4%BA%BA%E6%97%A9%E7%82%B9%E5%81%9A%E5%87%86%E5%A4%87.pdf)
+
+### 185项扫描、三大系统、全程不告知——Anthropic在Claude桌面端“偷看”了什么
+來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/185%E9%A1%B9%E6%89%AB%E6%8F%8F%E3%80%81%E4%B8%89%E5%A4%A7%E7%B3%BB%E7%BB%9F%E3%80%81%E5%85%A8%E7%A8%8B%E4%B8%8D%E5%91%8A%E7%9F%A5%E2%80%94%E2%80%94Anthropic%E5%9C%A8Claude%E6%A1%8C%E9%9D%A2%E7%AB%AF%E2%80%9C%E5%81%B7%E7%9C%8B%E2%80%9D%E4%BA%86%E4%BB%80%E4%B9%88.pdf)
+
+### 开云CEO“语惊四座”：顶级奢侈品客户是“疯子”，也是“待挤奶的牛”
+來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 1 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%BC%80%E4%BA%91CEO%E2%80%9C%E8%AF%AD%E6%83%8A%E5%9B%9B%E5%BA%A7%E2%80%9D%EF%BC%9A%E9%A1%B6%E7%BA%A7%E5%A5%A2%E4%BE%88%E5%93%81%E5%AE%A2%E6%88%B7%E6%98%AF%E2%80%9C%E7%96%AF%E5%AD%90%E2%80%9D%EF%BC%8C%E4%B9%9F%E6%98%AF%E2%80%9C%E5%BE%85%E6%8C%A4%E5%A5%B6%E7%9A%84%E7%89%9B%E2%80%9D.pdf)
+
+### AI安全支出增速将高达50%，高盛称网安已成刚性需求
+來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/AI%E5%AE%89%E5%85%A8%E6%94%AF%E5%87%BA%E5%A2%9E%E9%80%9F%E5%B0%86%E9%AB%98%E8%BE%BE50%25%EF%BC%8C%E9%AB%98%E7%9B%9B%E7%A7%B0%E7%BD%91%E5%AE%89%E5%B7%B2%E6%88%90%E5%88%9A%E6%80%A7%E9%9C%80%E6%B1%82.pdf)
+
+### 获批不到两个月，美国法官暂时叫停Kalshi、Coinbase等三家平台单股永续期货合约
+來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E8%8E%B7%E6%89%B9%E4%B8%8D%E5%88%B0%E4%B8%A4%E4%B8%AA%E6%9C%88%EF%BC%8C%E7%BE%8E%E5%9B%BD%E6%B3%95%E5%AE%98%E6%9A%82%E6%97%B6%E5%8F%AB%E5%81%9CKalshi%E3%80%81Coinbase%E7%AD%89%E4%B8%89%E5%AE%B6%E5%B9%B3%E5%8F%B0%E5%8D%95%E8%82%A1%E6%B0%B8%E7%BB%AD%E6%9C%9F%E8%B4%A7%E5%90%88%E7%BA%A6.pdf)
+
+### 不到4个月再获数亿元融资，清华系千诀科技加码机器人大脑生意
+來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E4%B8%8D%E5%88%B04%E4%B8%AA%E6%9C%88%E5%86%8D%E8%8E%B7%E6%95%B0%E4%BA%BF%E5%85%83%E8%9E%8D%E8%B5%84%EF%BC%8C%E6%B8%85%E5%8D%8E%E7%B3%BB%E5%8D%83%E8%AF%80%E7%A7%91%E6%8A%80%E5%8A%A0%E7%A0%81%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%A4%A7%E8%84%91%E7%94%9F%E6%84%8F.pdf)
+
+### 史无前例！美国五大AI巨头CEO首次同台，2月9日直面民主党主导的国会“烤问”
+來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%8F%B2%E6%97%A0%E5%89%8D%E4%BE%8B%EF%BC%81%E7%BE%8E%E5%9B%BD%E4%BA%94%E5%A4%A7AI%E5%B7%A8%E5%A4%B4CEO%E9%A6%96%E6%AC%A1%E5%90%8C%E5%8F%B0%EF%BC%8C2%E6%9C%889%E6%97%A5%E7%9B%B4%E9%9D%A2%E6%B0%91%E4%B8%BB%E5%85%9A%E4%B8%BB%E5%AF%BC%E7%9A%84%E5%9B%BD%E4%BC%9A%E2%80%9C%E7%83%A4%E9%97%AE%E2%80%9D.pdf)
+
+### Housing sentiment lifts but fewer planning to transact (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Housing%20sentiment%20lifts%20but%20fewer%20planning%20to%20transact%20%282026-12-30%29.pdf)
+
+### Westpac Nowcast Q4 2026: First Estimate (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Westpac%20Nowcast%20Q4%202026_%20First%20Estimate%20%282026-12-30%29.pdf)
+
+### Morning Report (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-30%29.pdf)
+
+### Morning Report (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-30%29.pdf)
+
+### Australian Business Conditions and Confidence, November (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 12 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Australian%20Business%20Conditions%20and%20Confidence%2C%20November%20%282026-12-30%29.pdf)
+
+### Morning Report (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-30%29.pdf)
+
+### Morning Report (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-30%29.pdf)
+
+### Morning Report (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-30%29.pdf)
+
+### Cliff Notes: caution into year end (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 11 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Cliff%20Notes_%20caution%20into%20year%20end%20%282026-12-30%29.pdf)
+
+### November CPI: preview and analysis (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 11 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/November%20CPI_%20preview%20and%20analysis%20%282026-12-30%29.pdf)
+
+### Leading Index remains soft (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Leading%20Index%20remains%20soft%20%282026-12-30%29.pdf)
+
+### Quirks and Features: Seasonal Adjustments in the Monthly CPI (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 16 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Quirks%20and%20Features_%20Seasonal%20Adjustments%20in%20the%20Monthly%20CPI%20%282026-12-30%29.pdf)
+
+### Cliff Notes: shifting tides (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 11 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Cliff%20Notes_%20shifting%20tides%20%282026-12-30%29.pdf)
+
+### Morning Report (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-30%29.pdf)
+
+### Morning Report (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-30%29.pdf)
+
+### The myth-buster national accounts (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 11 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/The%20myth-buster%20national%20accounts%20%282026-12-30%29.pdf)
+
+### Morning Report (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-30%29.pdf)
+
+### Australian national accounts, September quarter 2026 (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 13 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Australian%20national%20accounts%2C%20September%20quarter%202026%20%282026-12-30%29.pdf)
+
+### Q3 GDP Partials & Forecast Update (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 18 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Q3%20GDP%20Partials%20%26%20Forecast%20Update%20%282026-12-30%29.pdf)
+
+### Business Indicators, September Quarter 2026 (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 16 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Business%20Indicators%2C%20September%20Quarter%202026%20%282026-12-30%29.pdf)
+
+### Morning Report (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-30%29.pdf)
+
+### Morning Report (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-30%29.pdf)
+
+### Morning Report (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-30%29.pdf)
+
+### Morning Report (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-30%29.pdf)
+
+### Morning Report (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-30%29.pdf)
+
+### Morning Report (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-30%29.pdf)
+
+### Cliff Notes: byte-sized growth (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 10 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Cliff%20Notes_%20byte-sized%20growth%20%282026-12-30%29.pdf)
+
+### Australia’s Trade in Goods Account, October (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 12 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Australia%E2%80%99s%20Trade%20in%20Goods%20Account%2C%20October%20%282026-12-30%29.pdf)
+
+### Q3 GDP First Impressions: data centres carry growth as productivity turns higher (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 21 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Q3%20GDP%20First%20Impressions_%20data%20centres%20carry%20growth%20as%20productivity%20turns%20higher%20%282026-12-30%29.pdf)
+
+### Papua LNG FID Announcement (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 15 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Papua%20LNG%20FID%20Announcement%20%282026-12-30%29.pdf)
+
+### NZ GDP review chartpack, September quarter 2026 (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 12 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/NZ%20GDP%20review%20chartpack%2C%20September%20quarter%202026%20%282026-12-30%29.pdf)
+
+### First impressions: NZ GDP, September quarter 2026 (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 10 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/First%20impressions_%20NZ%20GDP%2C%20September%20quarter%202026%20%282026-12-30%29.pdf)
+
+### Pacific Economic Update (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 16 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Pacific%20Economic%20Update%20%282026-12-30%29.pdf)
+
+### Westpac McDermott Miller Consumer Confidence, December quarter 2026 (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 12 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Westpac%20McDermott%20Miller%20Consumer%20Confidence%2C%20December%20quarter%202026%20%282026-12-30%29.pdf)
+
+### The AI Grinch (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 265 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/The%20AI%20Grinch%20%282026-12-30%29.pdf)
+
+### Westpac Wailis - PNG Quarterly Economic Update (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 13 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Westpac%20Wailis%20-%20PNG%20Quarterly%20Economic%20Update%20%282026-12-30%29.pdf)
+
+### The FOMC: confident in growth, still troubled by inflation (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 10 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/The%20FOMC_%20confident%20in%20growth%2C%20still%20troubled%20by%20inflation%20%282026-12-30%29.pdf)
+
+### ACCI-Westpac Business Survey Q4 2026 (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 14 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/ACCI-Westpac%20Business%20Survey%20Q4%202026%20%282026-12-30%29.pdf)
+
+### What's the likelihood of RBNZ FX intervention? (2026-12-30)
+來源: Westpac IQ | 日期: 2026-12-30 | 頁數: 12 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/What%27s%20the%20likelihood%20of%20RBNZ%20FX%20intervention_%20%282026-12-30%29.pdf)
+
+### 【泛太攻略】政策利多與獲利，提供日股動能
+來源: CTBC | 日期: 2026-12-29 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E6%B3%9B%E5%A4%AA%E6%94%BB%E7%95%A5%E3%80%91%E6%94%BF%E7%AD%96%E5%88%A9%E5%A4%9A%E8%88%87%E7%8D%B2%E5%88%A9%EF%BC%8C%E6%8F%90%E4%BE%9B%E6%97%A5%E8%82%A1%E5%8B%95%E8%83%BD.pdf)
+
 ### 【產業聚焦】２０２７年科技產業展望：ＡＩ　投資續增，終端需求分化
 來源: CTBC | 日期: 2026-12-29 | 頁數: 14 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E7%94%A2%E6%A5%AD%E8%81%9A%E7%84%A6%E3%80%91%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97%E5%B9%B4%E7%A7%91%E6%8A%80%E7%94%A2%E6%A5%AD%E5%B1%95%E6%9C%9B%EF%BC%9A%EF%BC%A1%EF%BC%A9%E3%80%80%E6%8A%95%E8%B3%87%E7%BA%8C%E5%A2%9E%EF%BC%8C%E7%B5%82%E7%AB%AF%E9%9C%80%E6%B1%82%E5%88%86%E5%8C%96.pdf)
@@ -124,6 +364,10 @@
 來源: line報告備份 | 日期: 2026-12-29 | 頁數: 12 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E5%9C%8B%E6%B3%B0%E8%AD%89%E6%9C%9F%E7%A0%94%E7%A9%B6%E9%83%A8%E3%80%91%E5%AF%8C%E4%B8%96%E9%81%94%286805%20TT%29-%E5%88%9D%E6%AC%A1%E8%A9%95%E7%AD%89%E8%B2%B7%E9%80%B2%28%2B19.3%25%29-%E5%BF%AB%E6%8E%A5%E5%8D%87%E8%A6%8F%EF%BC%8C%E5%AF%8C%E5%8B%A2%E5%BE%85%E7%99%BC-20261229.pdf)
 
+### 全球十大財經事件｜2026/12/30 07:50（台灣時間）
+來源: researchmail轉寄 | 日期: 2026-12-29 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%85%A8%E7%90%83%E5%8D%81%E5%A4%A7%E8%B2%A1%E7%B6%93%E4%BA%8B%E4%BB%B6%EF%BD%9C2026_12_30%2007_50%EF%BC%88%E5%8F%B0%E7%81%A3%E6%99%82%E9%96%93%EF%BC%89.pdf)
+
 ### 聯準會官員發言整理｜2026/12/30 05:01（台灣時間）
 來源: researchmail轉寄 | 日期: 2026-12-29 | 頁數: 5 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E8%81%AF%E6%BA%96%E6%9C%83%E5%AE%98%E5%93%A1%E7%99%BC%E8%A8%80%E6%95%B4%E7%90%86%EF%BD%9C2026_12_30%2005_01%EF%BC%88%E5%8F%B0%E7%81%A3%E6%99%82%E9%96%93%EF%BC%89.pdf)
@@ -132,13 +376,29 @@
 來源: researchmail轉寄 | 日期: 2026-12-29 | 頁數: 6 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2027_%20The%20Year%20Of%20Living%20Dangerously%20With%20AI-Assisted%20Hackers.pdf)
 
-### Coinbase等平台“股票永续合约”被叫停！美国法官：风险太大，7天内暂停
-來源: WallstreetCN (Global) | 日期: 2026-12-29 | 頁數: 3 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Coinbase%E7%AD%89%E5%B9%B3%E5%8F%B0%E2%80%9C%E8%82%A1%E7%A5%A8%E6%B0%B8%E7%BB%AD%E5%90%88%E7%BA%A6%E2%80%9D%E8%A2%AB%E5%8F%AB%E5%81%9C%EF%BC%81%E7%BE%8E%E5%9B%BD%E6%B3%95%E5%AE%98%EF%BC%9A%E9%A3%8E%E9%99%A9%E5%A4%AA%E5%A4%A7%EF%BC%8C7%E5%A4%A9%E5%86%85%E6%9A%82%E5%81%9C.pdf)
+### 明年，冰箱、电视、手机、燃油车等退出国补
+來源: WallstreetCN (Global) | 日期: 2026-12-29 | 頁數: 4 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E6%98%8E%E5%B9%B4%EF%BC%8C%E5%86%B0%E7%AE%B1%E3%80%81%E7%94%B5%E8%A7%86%E3%80%81%E6%89%8B%E6%9C%BA%E3%80%81%E7%87%83%E6%B2%B9%E8%BD%A6%E7%AD%89%E9%80%80%E5%87%BA%E5%9B%BD%E8%A1%A5.pdf)
 
-### 史无前例！美国五大AI巨头CEO首次同台，2月9日直面民主党主导的国会“烤问”
+### 美元、美债收益率和美股难以持续同涨，BTIG更担心美股掉队
+來源: WallstreetCN (Global) | 日期: 2026-12-29 | 頁數: 1 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%BE%8E%E5%85%83%E3%80%81%E7%BE%8E%E5%80%BA%E6%94%B6%E7%9B%8A%E7%8E%87%E5%92%8C%E7%BE%8E%E8%82%A1%E9%9A%BE%E4%BB%A5%E6%8C%81%E7%BB%AD%E5%90%8C%E6%B6%A8%EF%BC%8CBTIG%E6%9B%B4%E6%8B%85%E5%BF%83%E7%BE%8E%E8%82%A1%E6%8E%89%E9%98%9F.pdf)
+
+### “两新”政策再校准：补向何处？
+來源: WallstreetCN (Global) | 日期: 2026-12-29 | 頁數: 1 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E2%80%9C%E4%B8%A4%E6%96%B0%E2%80%9D%E6%94%BF%E7%AD%96%E5%86%8D%E6%A0%A1%E5%87%86%EF%BC%9A%E8%A1%A5%E5%90%91%E4%BD%95%E5%A4%84%EF%BC%9F.pdf)
+
+### AI担忧与美债收益率双重施压，标普年内首现“死叉”，网络安全股普涨，避险买盘推升美元
+來源: WallstreetCN (Global) | 日期: 2026-12-29 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/AI%E6%8B%85%E5%BF%A7%E4%B8%8E%E7%BE%8E%E5%80%BA%E6%94%B6%E7%9B%8A%E7%8E%87%E5%8F%8C%E9%87%8D%E6%96%BD%E5%8E%8B%EF%BC%8C%E6%A0%87%E6%99%AE%E5%B9%B4%E5%86%85%E9%A6%96%E7%8E%B0%E2%80%9C%E6%AD%BB%E5%8F%89%E2%80%9D%EF%BC%8C%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E8%82%A1%E6%99%AE%E6%B6%A8%EF%BC%8C%E9%81%BF%E9%99%A9%E4%B9%B0%E7%9B%98%E6%8E%A8%E5%8D%87%E7%BE%8E%E5%85%83.pdf)
+
+### 每买100美元就卖出97美元，美股散户还会在大跌时接盘吗？
+來源: WallstreetCN (Global) | 日期: 2026-12-29 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E6%AF%8F%E4%B9%B0100%E7%BE%8E%E5%85%83%E5%B0%B1%E5%8D%96%E5%87%BA97%E7%BE%8E%E5%85%83%EF%BC%8C%E7%BE%8E%E8%82%A1%E6%95%A3%E6%88%B7%E8%BF%98%E4%BC%9A%E5%9C%A8%E5%A4%A7%E8%B7%8C%E6%97%B6%E6%8E%A5%E7%9B%98%E5%90%97%EF%BC%9F.pdf)
+
+### 440亿美元七年期美债拍卖需求疲弱，尾差创三年最大，投标倍数降至五年最低
 來源: WallstreetCN (Global) | 日期: 2026-12-29 | 頁數: 3 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%8F%B2%E6%97%A0%E5%89%8D%E4%BE%8B%EF%BC%81%E7%BE%8E%E5%9B%BD%E4%BA%94%E5%A4%A7AI%E5%B7%A8%E5%A4%B4CEO%E9%A6%96%E6%AC%A1%E5%90%8C%E5%8F%B0%EF%BC%8C2%E6%9C%889%E6%97%A5%E7%9B%B4%E9%9D%A2%E6%B0%91%E4%B8%BB%E5%85%9A%E4%B8%BB%E5%AF%BC%E7%9A%84%E5%9B%BD%E4%BC%9A%E2%80%9C%E7%83%A4%E9%97%AE%E2%80%9D.pdf)
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/440%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B8%83%E5%B9%B4%E6%9C%9F%E7%BE%8E%E5%80%BA%E6%8B%8D%E5%8D%96%E9%9C%80%E6%B1%82%E7%96%B2%E5%BC%B1%EF%BC%8C%E5%B0%BE%E5%B7%AE%E5%88%9B%E4%B8%89%E5%B9%B4%E6%9C%80%E5%A4%A7%EF%BC%8C%E6%8A%95%E6%A0%87%E5%80%8D%E6%95%B0%E9%99%8D%E8%87%B3%E4%BA%94%E5%B9%B4%E6%9C%80%E4%BD%8E.pdf)
 
 ### 报道：苹果初步批准三星显示M17 OLED材料套装，拟用于iPhone 20周年款
 來源: WallstreetCN (Global) | 日期: 2026-12-29 | 頁數: 2 頁
@@ -179,10 +439,6 @@
 ### 普京与古巴国家主席通话，就“美国违反国际法准则的行为”表明原则立场
 來源: WallstreetCN (Global) | 日期: 2026-12-29 | 頁數: 1 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E6%99%AE%E4%BA%AC%E4%B8%8E%E5%8F%A4%E5%B7%B4%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E9%80%9A%E8%AF%9D%EF%BC%8C%E5%B0%B1%E2%80%9C%E7%BE%8E%E5%9B%BD%E8%BF%9D%E5%8F%8D%E5%9B%BD%E9%99%85%E6%B3%95%E5%87%86%E5%88%99%E7%9A%84%E8%A1%8C%E4%B8%BA%E2%80%9D%E8%A1%A8%E6%98%8E%E5%8E%9F%E5%88%99%E7%AB%8B%E5%9C%BA.pdf)
-
-### 古巴局势扰动，美股半导体指数跌1%，量子计算股上涨，金油齐涨，美债下挫
-來源: WallstreetCN (Global) | 日期: 2026-12-29 | 頁數: 4 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%8F%A4%E5%B7%B4%E5%B1%80%E5%8A%BF%E6%89%B0%E5%8A%A8%EF%BC%8C%E7%BE%8E%E8%82%A1%E5%8D%8A%E5%AF%BC%E4%BD%93%E6%8C%87%E6%95%B0%E8%B7%8C1%25%EF%BC%8C%E9%87%8F%E5%AD%90%E8%AE%A1%E7%AE%97%E8%82%A1%E4%B8%8A%E6%B6%A8%EF%BC%8C%E9%87%91%E6%B2%B9%E9%BD%90%E6%B6%A8%EF%BC%8C%E7%BE%8E%E5%80%BA%E4%B8%8B%E6%8C%AB.pdf)
 
 ### 揭秘谷歌AI“爆款工厂”：小团队、快速试错，用几十次小赌注换下一个大赢家
 來源: WallstreetCN (Global) | 日期: 2026-12-29 | 頁數: 3 頁
@@ -396,10 +652,6 @@
 來源: WallstreetCN (Global) | 日期: 2026-12-29 | 頁數: 3 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%A8%B3%E5%B8%82%E6%9C%BA%E5%88%B6%E6%8C%81%E7%BB%AD%E5%8F%91%E5%8A%9B%20%E6%9C%AC%E8%BD%AE%E5%80%9F%E9%81%93ETF%E5%85%A5%E5%B8%82%E8%B5%84%E9%87%91%E5%B7%B2%E9%80%BE%E4%B8%87%E4%BA%BF.pdf)
 
-### 年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！
-來源: WallstreetCN (Global) | 日期: 2026-12-29 | 頁數: 12 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%B9%B4%E7%BB%88%E7%A4%BC%E9%81%87%EF%BC%8C%E9%80%81%E7%A4%BC%E9%A6%96%E9%80%89%E4%B8%A8%E8%BF%8E%E6%8E%A52027%EF%BC%8C%E4%B8%BA%E6%96%B0%E7%9A%84%E4%B8%80%E5%B9%B4%E7%95%99%E4%B8%80%E4%B8%AA%E8%A7%81%E9%97%BB%E5%8E%86%E7%9A%84%E4%BD%8D%E7%BD%AE%EF%BC%81.pdf)
-
 ### “真间谍软件”？Anthropic被曝在Claude隐藏扫描软件，详细收集用户电脑信息
 來源: WallstreetCN (Global) | 日期: 2026-12-29 | 頁數: 7 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E2%80%9C%E7%9C%9F%E9%97%B4%E8%B0%8D%E8%BD%AF%E4%BB%B6%E2%80%9D%EF%BC%9FAnthropic%E8%A2%AB%E6%9B%9D%E5%9C%A8Claude%E9%9A%90%E8%97%8F%E6%89%AB%E6%8F%8F%E8%BD%AF%E4%BB%B6%EF%BC%8C%E8%AF%A6%E7%BB%86%E6%94%B6%E9%9B%86%E7%94%A8%E6%88%B7%E7%94%B5%E8%84%91%E4%BF%A1%E6%81%AF.pdf)
@@ -419,162 +671,6 @@
 ### 特朗普称他可能会与古巴领导层沟通，古巴国家主席否认遭袭后寻求对话
 來源: WallstreetCN (Global) | 日期: 2026-12-29 | 頁數: 2 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E4%BB%96%E5%8F%AF%E8%83%BD%E4%BC%9A%E4%B8%8E%E5%8F%A4%E5%B7%B4%E9%A2%86%E5%AF%BC%E5%B1%82%E6%B2%9F%E9%80%9A%EF%BC%8C%E5%8F%A4%E5%B7%B4%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E5%90%A6%E8%AE%A4%E9%81%AD%E8%A2%AD%E5%90%8E%E5%AF%BB%E6%B1%82%E5%AF%B9%E8%AF%9D.pdf)
-
-### Housing sentiment lifts but fewer planning to transact (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 6 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Housing%20sentiment%20lifts%20but%20fewer%20planning%20to%20transact%20%282026-12-29%29.pdf)
-
-### Westpac Nowcast Q4 2026: First Estimate (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 8 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Westpac%20Nowcast%20Q4%202026_%20First%20Estimate%20%282026-12-29%29.pdf)
-
-### Morning Report (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-29%29.pdf)
-
-### Morning Report (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-29%29.pdf)
-
-### Australian Business Conditions and Confidence, November (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 12 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Australian%20Business%20Conditions%20and%20Confidence%2C%20November%20%282026-12-29%29.pdf)
-
-### Morning Report (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-29%29.pdf)
-
-### Morning Report (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-29%29.pdf)
-
-### Morning Report (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-29%29.pdf)
-
-### Cliff Notes: caution into year end (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 11 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Cliff%20Notes_%20caution%20into%20year%20end%20%282026-12-29%29.pdf)
-
-### November CPI: preview and analysis (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 11 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/November%20CPI_%20preview%20and%20analysis%20%282026-12-29%29.pdf)
-
-### Leading Index remains soft (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Leading%20Index%20remains%20soft%20%282026-12-29%29.pdf)
-
-### Quirks and Features: Seasonal Adjustments in the Monthly CPI (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 16 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Quirks%20and%20Features_%20Seasonal%20Adjustments%20in%20the%20Monthly%20CPI%20%282026-12-29%29.pdf)
-
-### Cliff Notes: shifting tides (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 11 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Cliff%20Notes_%20shifting%20tides%20%282026-12-29%29.pdf)
-
-### Morning Report (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-29%29.pdf)
-
-### Morning Report (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-29%29.pdf)
-
-### The myth-buster national accounts (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 11 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/The%20myth-buster%20national%20accounts%20%282026-12-29%29.pdf)
-
-### Morning Report (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-29%29.pdf)
-
-### Australian national accounts, September quarter 2026 (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 13 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Australian%20national%20accounts%2C%20September%20quarter%202026%20%282026-12-29%29.pdf)
-
-### Q3 GDP Partials & Forecast Update (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 18 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Q3%20GDP%20Partials%20%26%20Forecast%20Update%20%282026-12-29%29.pdf)
-
-### Business Indicators, September Quarter 2026 (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 16 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Business%20Indicators%2C%20September%20Quarter%202026%20%282026-12-29%29.pdf)
-
-### Morning Report (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-29%29.pdf)
-
-### Morning Report (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-29%29.pdf)
-
-### Morning Report (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-29%29.pdf)
-
-### Morning Report (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-29%29.pdf)
-
-### Morning Report (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-29%29.pdf)
-
-### Morning Report (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morning%20Report%20%282026-12-29%29.pdf)
-
-### Cliff Notes: byte-sized growth (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 10 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Cliff%20Notes_%20byte-sized%20growth%20%282026-12-29%29.pdf)
-
-### Australia’s Trade in Goods Account, October (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 12 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Australia%E2%80%99s%20Trade%20in%20Goods%20Account%2C%20October%20%282026-12-29%29.pdf)
-
-### Q3 GDP First Impressions: data centres carry growth as productivity turns higher (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 21 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Q3%20GDP%20First%20Impressions_%20data%20centres%20carry%20growth%20as%20productivity%20turns%20higher%20%282026-12-29%29.pdf)
-
-### Papua LNG FID Announcement (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 15 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Papua%20LNG%20FID%20Announcement%20%282026-12-29%29.pdf)
-
-### NZ GDP review chartpack, September quarter 2026 (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 12 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/NZ%20GDP%20review%20chartpack%2C%20September%20quarter%202026%20%282026-12-29%29.pdf)
-
-### First impressions: NZ GDP, September quarter 2026 (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 10 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/First%20impressions_%20NZ%20GDP%2C%20September%20quarter%202026%20%282026-12-29%29.pdf)
-
-### Pacific Economic Update (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 16 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Pacific%20Economic%20Update%20%282026-12-29%29.pdf)
-
-### Westpac McDermott Miller Consumer Confidence, December quarter 2026 (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 12 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Westpac%20McDermott%20Miller%20Consumer%20Confidence%2C%20December%20quarter%202026%20%282026-12-29%29.pdf)
-
-### The AI Grinch (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 265 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/The%20AI%20Grinch%20%282026-12-29%29.pdf)
-
-### Westpac Wailis - PNG Quarterly Economic Update (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 13 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Westpac%20Wailis%20-%20PNG%20Quarterly%20Economic%20Update%20%282026-12-29%29.pdf)
-
-### The FOMC: confident in growth, still troubled by inflation (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 10 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/The%20FOMC_%20confident%20in%20growth%2C%20still%20troubled%20by%20inflation%20%282026-12-29%29.pdf)
-
-### ACCI-Westpac Business Survey Q4 2026 (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 14 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/ACCI-Westpac%20Business%20Survey%20Q4%202026%20%282026-12-29%29.pdf)
-
-### What's the likelihood of RBNZ FX intervention? (2026-12-29)
-來源: Westpac IQ | 日期: 2026-12-29 | 頁數: 12 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/What%27s%20the%20likelihood%20of%20RBNZ%20FX%20intervention_%20%282026-12-29%29.pdf)
 
 ### 【歐洲攻略】２０２７年歐洲基本面韌性存，大選年添波動
 來源: CTBC | 日期: 2026-12-28 | 頁數: 7 頁
@@ -868,94 +964,6 @@
 來源: WallstreetCN (Global) | 日期: 2026-12-28 | 頁數: 9 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%BE%8E%E8%A2%AD%E5%8F%A4%E5%B7%B4%E5%86%B2%E5%87%BB%E2%80%9C%E5%9C%A3%E8%AF%9E%E8%A1%8C%E6%83%85%E2%80%9D%EF%BC%8C%E7%BE%8E%E8%82%A1%E4%B8%89%E5%A4%A7%E6%8C%87%E6%95%B0%E6%94%B6%E8%B7%8C%EF%BC%8C%E8%8A%AF%E7%89%87%E8%82%A1%E9%80%86%E5%8A%BF%E6%94%B6%E6%B6%A8%EF%BC%8C%E7%BE%8E%E5%85%83%E8%B5%B0%E5%BC%BA%EF%BC%8C%E5%A4%A7%E5%AE%97%E5%95%86%E5%93%81%E6%89%BF%E5%8E%8B.pdf)
 
-### Anthropic据报绕过算力中间商，直签52亿美元十年租约，Fluidstack转向自建数据中心
-來源: WallstreetCN (Global) | 日期: 2026-12-28 | 頁數: 4 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Anthropic%E6%8D%AE%E6%8A%A5%E7%BB%95%E8%BF%87%E7%AE%97%E5%8A%9B%E4%B8%AD%E9%97%B4%E5%95%86%EF%BC%8C%E7%9B%B4%E7%AD%BE52%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8D%81%E5%B9%B4%E7%A7%9F%E7%BA%A6%EF%BC%8CFluidstack%E8%BD%AC%E5%90%91%E8%87%AA%E5%BB%BA%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83.pdf)
-
-### 摩尔线程拟发布四款GPU新品，正与重点客户沟通订单需求
-來源: WallstreetCN (Global) | 日期: 2026-12-28 | 頁數: 2 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E6%8B%9F%E5%8F%91%E5%B8%83%E5%9B%9B%E6%AC%BEGPU%E6%96%B0%E5%93%81%EF%BC%8C%E6%AD%A3%E4%B8%8E%E9%87%8D%E7%82%B9%E5%AE%A2%E6%88%B7%E6%B2%9F%E9%80%9A%E8%AE%A2%E5%8D%95%E9%9C%80%E6%B1%82.pdf)
-
-### Anthropic、OpenAI前研究员证词曝光：为抢发新模型降低安全标准，质疑模型安全影响晋升
-來源: WallstreetCN (Global) | 日期: 2026-12-28 | 頁數: 4 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Anthropic%E3%80%81OpenAI%E5%89%8D%E7%A0%94%E7%A9%B6%E5%91%98%E8%AF%81%E8%AF%8D%E6%9B%9D%E5%85%89%EF%BC%9A%E4%B8%BA%E6%8A%A2%E5%8F%91%E6%96%B0%E6%A8%A1%E5%9E%8B%E9%99%8D%E4%BD%8E%E5%AE%89%E5%85%A8%E6%A0%87%E5%87%86%EF%BC%8C%E8%B4%A8%E7%96%91%E6%A8%A1%E5%9E%8B%E5%AE%89%E5%85%A8%E5%BD%B1%E5%93%8D%E6%99%8B%E5%8D%87.pdf)
-
-### 美国战略石油储备连续四周创历史新低，EIA预计明年下半年明显回升
-來源: WallstreetCN (Global) | 日期: 2026-12-28 | 頁數: 4 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%BE%8E%E5%9B%BD%E6%88%98%E7%95%A5%E7%9F%B3%E6%B2%B9%E5%82%A8%E5%A4%87%E8%BF%9E%E7%BB%AD%E5%9B%9B%E5%91%A8%E5%88%9B%E5%8E%86%E5%8F%B2%E6%96%B0%E4%BD%8E%EF%BC%8CEIA%E9%A2%84%E8%AE%A1%E6%98%8E%E5%B9%B4%E4%B8%8B%E5%8D%8A%E5%B9%B4%E6%98%8E%E6%98%BE%E5%9B%9E%E5%8D%87.pdf)
-
-### 暖冬预期主导市场，美国天然气期货创近一年来最大单日跌幅
-來源: WallstreetCN (Global) | 日期: 2026-12-28 | 頁數: 3 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E6%9A%96%E5%86%AC%E9%A2%84%E6%9C%9F%E4%B8%BB%E5%AF%BC%E5%B8%82%E5%9C%BA%EF%BC%8C%E7%BE%8E%E5%9B%BD%E5%A4%A9%E7%84%B6%E6%B0%94%E6%9C%9F%E8%B4%A7%E5%88%9B%E8%BF%91%E4%B8%80%E5%B9%B4%E6%9D%A5%E6%9C%80%E5%A4%A7%E5%8D%95%E6%97%A5%E8%B7%8C%E5%B9%85.pdf)
-
-### 美国11月商品贸易逆差创历史新高，AI投资热潮推高进口，四季度GDP再添压力
-來源: WallstreetCN (Global) | 日期: 2026-12-28 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%BE%8E%E5%9B%BD11%E6%9C%88%E5%95%86%E5%93%81%E8%B4%B8%E6%98%93%E9%80%86%E5%B7%AE%E5%88%9B%E5%8E%86%E5%8F%B2%E6%96%B0%E9%AB%98%EF%BC%8CAI%E6%8A%95%E8%B5%84%E7%83%AD%E6%BD%AE%E6%8E%A8%E9%AB%98%E8%BF%9B%E5%8F%A3%EF%BC%8C%E5%9B%9B%E5%AD%A3%E5%BA%A6GDP%E5%86%8D%E6%B7%BB%E5%8E%8B%E5%8A%9B.pdf)
-
-### 美袭古巴重创邮轮股，比特币同步下跌，美元走强，黄金不涨反跌，原油冲高回落
-來源: WallstreetCN (Global) | 日期: 2026-12-28 | 頁數: 4 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%BE%8E%E8%A2%AD%E5%8F%A4%E5%B7%B4%E9%87%8D%E5%88%9B%E9%82%AE%E8%BD%AE%E8%82%A1%EF%BC%8C%E6%AF%94%E7%89%B9%E5%B8%81%E5%90%8C%E6%AD%A5%E4%B8%8B%E8%B7%8C%EF%BC%8C%E7%BE%8E%E5%85%83%E8%B5%B0%E5%BC%BA%EF%BC%8C%E9%BB%84%E9%87%91%E4%B8%8D%E6%B6%A8%E5%8F%8D%E8%B7%8C%EF%BC%8C%E5%8E%9F%E6%B2%B9%E5%86%B2%E9%AB%98%E5%9B%9E%E8%90%BD.pdf)
-
-### 袭古巴后特朗普首次记者会：我们现在开始第一阶段，但这并不是结束
-來源: WallstreetCN (Global) | 日期: 2026-12-28 | 頁數: 4 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E8%A2%AD%E5%8F%A4%E5%B7%B4%E5%90%8E%E7%89%B9%E6%9C%97%E6%99%AE%E9%A6%96%E6%AC%A1%E8%AE%B0%E8%80%85%E4%BC%9A%EF%BC%9A%E6%88%91%E4%BB%AC%E7%8E%B0%E5%9C%A8%E5%BC%80%E5%A7%8B%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5%EF%BC%8C%E4%BD%86%E8%BF%99%E5%B9%B6%E4%B8%8D%E6%98%AF%E7%BB%93%E6%9D%9F.pdf)
-
-### 美古关系骤然紧张！古巴宣布与美国断交、誓言军事回击，特朗普威胁追加打击
-來源: WallstreetCN (Global) | 日期: 2026-12-28 | 頁數: 4 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%BE%8E%E5%8F%A4%E5%85%B3%E7%B3%BB%E9%AA%A4%E7%84%B6%E7%B4%A7%E5%BC%A0%EF%BC%81%E5%8F%A4%E5%B7%B4%E5%AE%A3%E5%B8%83%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4%E3%80%81%E8%AA%93%E8%A8%80%E5%86%9B%E4%BA%8B%E5%9B%9E%E5%87%BB%EF%BC%8C%E7%89%B9%E6%9C%97%E6%99%AE%E5%A8%81%E8%83%81%E8%BF%BD%E5%8A%A0%E6%89%93%E5%87%BB.pdf)
-
-### “把钱放银行最安全”正在崩塌？圣诞3天，全球10国银行连环失守
-來源: WallstreetCN (Global) | 日期: 2026-12-28 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E2%80%9C%E6%8A%8A%E9%92%B1%E6%94%BE%E9%93%B6%E8%A1%8C%E6%9C%80%E5%AE%89%E5%85%A8%E2%80%9D%E6%AD%A3%E5%9C%A8%E5%B4%A9%E5%A1%8C%EF%BC%9F%E5%9C%A3%E8%AF%9E3%E5%A4%A9%EF%BC%8C%E5%85%A8%E7%90%8310%E5%9B%BD%E9%93%B6%E8%A1%8C%E8%BF%9E%E7%8E%AF%E5%A4%B1%E5%AE%88.pdf)
-
-### MiniMax Research：网络安全需要一个新范式
-來源: WallstreetCN (Global) | 日期: 2026-12-28 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/MiniMax%20Research%EF%BC%9A%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E9%9C%80%E8%A6%81%E4%B8%80%E4%B8%AA%E6%96%B0%E8%8C%83%E5%BC%8F.pdf)
-
-### 从上半年狂热到下半年算账，大摩年终报告撕开2026美股真相：2027开年先过美联储和现金流两道关
-來源: WallstreetCN (Global) | 日期: 2026-12-28 | 頁數: 4 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E4%BB%8E%E4%B8%8A%E5%8D%8A%E5%B9%B4%E7%8B%82%E7%83%AD%E5%88%B0%E4%B8%8B%E5%8D%8A%E5%B9%B4%E7%AE%97%E8%B4%A6%EF%BC%8C%E5%A4%A7%E6%91%A9%E5%B9%B4%E7%BB%88%E6%8A%A5%E5%91%8A%E6%92%95%E5%BC%802026%E7%BE%8E%E8%82%A1%E7%9C%9F%E7%9B%B8%EF%BC%9A2027%E5%BC%80%E5%B9%B4%E5%85%88%E8%BF%87%E7%BE%8E%E8%81%94%E5%82%A8%E5%92%8C%E7%8E%B0%E9%87%91%E6%B5%81%E4%B8%A4%E9%81%93%E5%85%B3.pdf)
-
-### 光模块涨价了？业内反馈：这种物料一直紧缺
-來源: WallstreetCN (Global) | 日期: 2026-12-28 | 頁數: 2 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%85%89%E6%A8%A1%E5%9D%97%E6%B6%A8%E4%BB%B7%E4%BA%86%EF%BC%9F%E4%B8%9A%E5%86%85%E5%8F%8D%E9%A6%88%EF%BC%9A%E8%BF%99%E7%A7%8D%E7%89%A9%E6%96%99%E4%B8%80%E7%9B%B4%E7%B4%A7%E7%BC%BA.pdf)
-
-### 银企直连遇袭，为什么只修补企业端的漏洞还不够？
-來源: WallstreetCN (Global) | 日期: 2026-12-28 | 頁數: 2 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E9%93%B6%E4%BC%81%E7%9B%B4%E8%BF%9E%E9%81%87%E8%A2%AD%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8F%AA%E4%BF%AE%E8%A1%A5%E4%BC%81%E4%B8%9A%E7%AB%AF%E7%9A%84%E6%BC%8F%E6%B4%9E%E8%BF%98%E4%B8%8D%E5%A4%9F%EF%BC%9F.pdf)
-
-### 报道：SK海力士拟明年推出sHBM样品，把内存直接叠在GPU上
-來源: WallstreetCN (Global) | 日期: 2026-12-28 | 頁數: 2 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E6%8A%A5%E9%81%93%EF%BC%9ASK%E6%B5%B7%E5%8A%9B%E5%A3%AB%E6%8B%9F%E6%98%8E%E5%B9%B4%E6%8E%A8%E5%87%BAsHBM%E6%A0%B7%E5%93%81%EF%BC%8C%E6%8A%8A%E5%86%85%E5%AD%98%E7%9B%B4%E6%8E%A5%E5%8F%A0%E5%9C%A8GPU%E4%B8%8A.pdf)
-
-### 网络安全事件频发，日本央行行长急了：地方银行必须加快系统升级
-來源: WallstreetCN (Global) | 日期: 2026-12-28 | 頁數: 2 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E4%BA%8B%E4%BB%B6%E9%A2%91%E5%8F%91%EF%BC%8C%E6%97%A5%E6%9C%AC%E5%A4%AE%E8%A1%8C%E8%A1%8C%E9%95%BF%E6%80%A5%E4%BA%86%EF%BC%9A%E5%9C%B0%E6%96%B9%E9%93%B6%E8%A1%8C%E5%BF%85%E9%A1%BB%E5%8A%A0%E5%BF%AB%E7%B3%BB%E7%BB%9F%E5%8D%87%E7%BA%A7.pdf)
-
-### 利率1.5%仍不够？高盛解读日央行12月纪要：警惕日元贬值与通胀上行，明年3月料再加息
-來源: WallstreetCN (Global) | 日期: 2026-12-28 | 頁數: 2 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%88%A9%E7%8E%871.5%25%E4%BB%8D%E4%B8%8D%E5%A4%9F%EF%BC%9F%E9%AB%98%E7%9B%9B%E8%A7%A3%E8%AF%BB%E6%97%A5%E5%A4%AE%E8%A1%8C12%E6%9C%88%E7%BA%AA%E8%A6%81%EF%BC%9A%E8%AD%A6%E6%83%95%E6%97%A5%E5%85%83%E8%B4%AC%E5%80%BC%E4%B8%8E%E9%80%9A%E8%83%80%E4%B8%8A%E8%A1%8C%EF%BC%8C%E6%98%8E%E5%B9%B43%E6%9C%88%E6%96%99%E5%86%8D%E5%8A%A0%E6%81%AF.pdf)
-
-### DeepSeek技术大神：我还不能“大睡”，明年AI将强到无法想象
-來源: WallstreetCN (Global) | 日期: 2026-12-28 | 頁數: 3 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/DeepSeek%E6%8A%80%E6%9C%AF%E5%A4%A7%E7%A5%9E%EF%BC%9A%E6%88%91%E8%BF%98%E4%B8%8D%E8%83%BD%E2%80%9C%E5%A4%A7%E7%9D%A1%E2%80%9D%EF%BC%8C%E6%98%8E%E5%B9%B4AI%E5%B0%86%E5%BC%BA%E5%88%B0%E6%97%A0%E6%B3%95%E6%83%B3%E8%B1%A1.pdf)
-
-### 芯片出厂前“实测大考”升级！英伟达重组AI芯片测试团队，应对GPU复杂度飙升
-來源: WallstreetCN (Global) | 日期: 2026-12-28 | 頁數: 3 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E8%8A%AF%E7%89%87%E5%87%BA%E5%8E%82%E5%89%8D%E2%80%9C%E5%AE%9E%E6%B5%8B%E5%A4%A7%E8%80%83%E2%80%9D%E5%8D%87%E7%BA%A7%EF%BC%81%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%87%8D%E7%BB%84AI%E8%8A%AF%E7%89%87%E6%B5%8B%E8%AF%95%E5%9B%A2%E9%98%9F%EF%BC%8C%E5%BA%94%E5%AF%B9GPU%E5%A4%8D%E6%9D%82%E5%BA%A6%E9%A3%99%E5%8D%87.pdf)
-
-### 美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”“不会再次打击”
-來源: WallstreetCN (Global) | 日期: 2026-12-28 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%BE%8E%E5%86%9B%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%AE%9E%E6%96%BD%E2%80%9C%E7%B2%BE%E5%87%86%E6%89%93%E5%87%BB%E2%80%9D%EF%BC%81%E5%93%88%E7%93%A6%E9%82%A3%E6%B8%AF%E5%86%9B%E4%BA%8B%E8%AE%BE%E6%96%BD%E9%81%AD%E6%91%A7%E6%AF%81%EF%BC%8C%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E8%A1%8C%E5%8A%A8%E2%80%9C%E5%AE%8C%E5%85%A8%E6%88%90%E5%8A%9F%E2%80%9D%E2%80%9C%E4%B8%8D%E4%BC%9A%E5%86%8D%E6%AC%A1%E6%89%93%E5%87%BB%E2%80%9D.pdf)
-
-### 避险买盘撞上“最拥挤交易”，美元再度拉升，八周连涨后再获新推力
-來源: WallstreetCN (Global) | 日期: 2026-12-28 | 頁數: 3 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E9%81%BF%E9%99%A9%E4%B9%B0%E7%9B%98%E6%92%9E%E4%B8%8A%E2%80%9C%E6%9C%80%E6%8B%A5%E6%8C%A4%E4%BA%A4%E6%98%93%E2%80%9D%EF%BC%8C%E7%BE%8E%E5%85%83%E5%86%8D%E5%BA%A6%E6%8B%89%E5%8D%87%EF%BC%8C%E5%85%AB%E5%91%A8%E8%BF%9E%E6%B6%A8%E5%90%8E%E5%86%8D%E8%8E%B7%E6%96%B0%E6%8E%A8%E5%8A%9B.pdf)
-
-### 抖音明确同质化AI短剧治理细则，上传额度按月调整
-來源: WallstreetCN (Global) | 日期: 2026-12-28 | 頁數: 2 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E6%8A%96%E9%9F%B3%E6%98%8E%E7%A1%AE%E5%90%8C%E8%B4%A8%E5%8C%96AI%E7%9F%AD%E5%89%A7%E6%B2%BB%E7%90%86%E7%BB%86%E5%88%99%EF%BC%8C%E4%B8%8A%E4%BC%A0%E9%A2%9D%E5%BA%A6%E6%8C%89%E6%9C%88%E8%B0%83%E6%95%B4.pdf)
-
 ### 20261228/投資週報/晶片出口法案增添變數，但市場反彈動能延續
 來源: Yuanta (投資週報) | 日期: 2026-12-28 | 頁數: 1 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/20261228_%E6%8A%95%E8%B3%87%E9%80%B1%E5%A0%B1_%E6%99%B6%E7%89%87%E5%87%BA%E5%8F%A3%E6%B3%95%E6%A1%88%E5%A2%9E%E6%B7%BB%E8%AE%8A%E6%95%B8%EF%BC%8C%E4%BD%86%E5%B8%82%E5%A0%B4%E5%8F%8D%E5%BD%88%E5%8B%95%E8%83%BD%E5%BB%B6%E7%BA%8C.pdf)
@@ -1071,10 +1079,6 @@
 ### 战略新题材专题报告：核电零碳证书落地的影响
 來源: 国投期货 | 日期: 2026-12-25 | 頁數: 3 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E6%88%98%E7%95%A5%E6%96%B0%E9%A2%98%E6%9D%90%E4%B8%93%E9%A2%98%E6%8A%A5%E5%91%8A%EF%BC%9A%E6%A0%B8%E7%94%B5%E9%9B%B6%E7%A2%B3%E8%AF%81%E4%B9%A6%E8%90%BD%E5%9C%B0%E7%9A%84%E5%BD%B1%E5%93%8D.pdf)
-
-### 国际宏观资讯双周报
-來源: 中诚信国际 | 日期: 2026-12-25 | 頁數: 12 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%9B%BD%E9%99%85%E5%AE%8F%E8%A7%82%E8%B5%84%E8%AE%AF%E5%8F%8C%E5%91%A8%E6%8A%A5.pdf)
 
 ### アジア・マンスリー2027年1月号 （PDF：1204KB）
 來源: JRI | 日期: 2026-12-25 | 頁數: 15 頁
@@ -1211,6 +1215,10 @@
 ### 全球十大財經事件｜2026/12/24 07:50（台灣時間）
 來源: researchmail轉寄 | 日期: 2026-12-24 | 頁數: 9 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%85%A8%E7%90%83%E5%8D%81%E5%A4%A7%E8%B2%A1%E7%B6%93%E4%BA%8B%E4%BB%B6%EF%BD%9C2026_12_24%2007_50%EF%BC%88%E5%8F%B0%E7%81%A3%E6%99%82%E9%96%93%EF%BC%89.pdf)
+
+### Wrapping up Europe’s Pitch Book with fun facts for the festive season
+來源: ING Think | 日期: 2026-12-23 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Wrapping%20up%20Europe%E2%80%99s%20Pitch%20Book%20with%20fun%20facts%20for%20the%20festive%20season.pdf)
 
 ### 【工業產業攻略】航空國防同步面臨逆風
 來源: CTBC | 日期: 2026-12-23 | 頁數: 2 頁
@@ -1352,13 +1360,13 @@
 來源: Mizuho | 日期: 2026-12-23 | 頁數: 30 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2026-12-23_%EF%BC%BB%E3%81%BF%E3%81%9A%E3%81%BB%E7%B5%8C%E6%B8%88%E3%83%9E%E3%83%B3%E3%82%B9%E3%83%AA%E3%83%BC%EF%BC%BD%E3%81%BF%E3%81%9A%E3%81%BB%E7%B5%8C%E6%B8%88%E3%83%9E%E3%83%B3%E3%82%B9%E3%83%AA%E3%83%BC%EF%BC%882026%E5%B9%B412%E6%9C%88%EF%BC%89_8872ab8e.pdf)
 
-### ［みずほ経済EXPRESS］みずほGDPナウ（2026年12⽉中旬時点）
-來源: Mizuho | 日期: 2026-12-23 | 頁數: 4 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2026-12-23_%EF%BC%BB%E3%81%BF%E3%81%9A%E3%81%BB%E7%B5%8C%E6%B8%88EXPRESS%EF%BC%BD%E3%81%BF%E3%81%9A%E3%81%BBGDP%E3%83%8A%E3%82%A6%EF%BC%882026%E5%B9%B412%E2%BD%89%E4%B8%AD%E6%97%AC%E6%99%82%E7%82%B9%EF%BC%89_84582c54.pdf)
-
 ### ［門間一夫の経済深読み］2020年代型インフレに金融政策は有効か
 來源: Mizuho | 日期: 2026-12-23 | 頁數: 4 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2026-12-23_%EF%BC%BB%E9%96%80%E9%96%93%E4%B8%80%E5%A4%AB%E3%81%AE%E7%B5%8C%E6%B8%88%E6%B7%B1%E8%AA%AD%E3%81%BF%EF%BC%BD2020%E5%B9%B4%E4%BB%A3%E5%9E%8B%E3%82%A4%E3%83%B3%E3%83%95%E3%83%AC%E3%81%AB%E9%87%91%E8%9E%8D%E6%94%BF%E7%AD%96%E3%81%AF%E6%9C%89%E5%8A%B9%E3%81%8B_4dc54c3d.pdf)
+
+### ［みずほ経済EXPRESS］みずほGDPナウ（2026年12⽉中旬時点）
+來源: Mizuho | 日期: 2026-12-23 | 頁數: 4 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2026-12-23_%EF%BC%BB%E3%81%BF%E3%81%9A%E3%81%BB%E7%B5%8C%E6%B8%88EXPRESS%EF%BC%BD%E3%81%BF%E3%81%9A%E3%81%BBGDP%E3%83%8A%E3%82%A6%EF%BC%882026%E5%B9%B412%E2%BD%89%E4%B8%AD%E6%97%AC%E6%99%82%E7%82%B9%EF%BC%89_84582c54.pdf)
 
 ### [005930] 삼성전자(005930) 목표주가를 건드릴 변수는 없다삼성전자(005930) 목표주가를 건드릴 변수는 없다목표주가를 건드릴 변수는 없다 - 기업
 來源: Hankyung | 日期: 2026-12-23 | 頁數: 10 頁
@@ -1379,6 +1387,10 @@
 ### 20261223【投研報告】市場快訊/晶片管制升級，AI產業分化加劇
 來源: Yuanta (市場評論) | 日期: 2026-12-23 | 頁數: 4 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/20261223%E3%80%90%E6%8A%95%E7%A0%94%E5%A0%B1%E5%91%8A%E3%80%91%E5%B8%82%E5%A0%B4%E5%BF%AB%E8%A8%8A_%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E5%8D%87%E7%B4%9A%EF%BC%8CAI%E7%94%A2%E6%A5%AD%E5%88%86%E5%8C%96%E5%8A%A0%E5%8A%87.pdf)
+
+### Polish retail sales remain resilient as government shields consumers from energy shock
+來源: ING Think | 日期: 2026-12-22 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Polish%20retail%20sales%20remain%20resilient%20as%20government%20shields%20consumers%20from%20energy%20shock.pdf)
 
 ### Advanced economies I Growth is strengthening (and so is the risk of a downturn) (2026-12-22)
 來源: BNP Paribas | 日期: 2026-12-22 | 頁數: 6 頁
@@ -1464,9 +1476,9 @@
 來源: Mizuho | 日期: 2026-12-22 | 頁數: 6 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2026-12-22_%EF%BC%BB%E3%81%BF%E3%81%9A%E3%81%BB%E7%B5%8C%E6%B8%88%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%88%EF%BC%BD27%E5%B9%B4%E6%98%A5%E9%97%98%E8%B3%83%E4%B8%8A%E3%81%92%E7%8E%87%E3%81%AF5%EF%BC%85%E7%B6%AD%E6%8C%81%E3%81%B8_bbc65eb6.pdf)
 
-### 全球十大財經事件｜2026/12/23 07:50（台灣時間）
-來源: researchmail轉寄 | 日期: 2026-12-22 | 頁數: 9 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%85%A8%E7%90%83%E5%8D%81%E5%A4%A7%E8%B2%A1%E7%B6%93%E4%BA%8B%E4%BB%B6%EF%BD%9C2026_12_23%2007_50%EF%BC%88%E5%8F%B0%E7%81%A3%E6%99%82%E9%96%93%EF%BC%89.pdf)
+### Polish economic activity rebounds in November as previous weakness fades
+來源: ING Think | 日期: 2026-12-21 | 頁數: 4 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Polish%20economic%20activity%20rebounds%20in%20November%20as%20previous%20weakness%20fades.pdf)
 
 ### The global economy in 2027: Higher for longer rates put the expansion to the test (2026-12-21)
 來源: BNP Paribas | 日期: 2026-12-21 | 頁數: 5 頁
@@ -1632,6 +1644,14 @@
 來源: line報告備份 | 日期: 2026-12-20 | 頁數: 10 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/9802%E9%88%BA%E9%BD%8A%20%E7%B5%B1%E4%B8%80.pdf)
 
+### CEE & CCA week ahead: Polish industrial output and Czech confidence figures
+來源: ING Think | 日期: 2026-12-18 | 頁數: 4 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/CEE%20%26%20CCA%20week%20ahead_%20Polish%20industrial%20output%20and%20Czech%20confidence%20figures.pdf)
+
+### FX Daily: Hawkish BoJ hike gives yen a chance
+來源: ING Think | 日期: 2026-12-18 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/FX%20Daily_%20Hawkish%20BoJ%20hike%20gives%20yen%20a%20chance.pdf)
+
 ### Bi-annual conference | What to expect for the global economy in 2027? (2026-12-18)
 來源: BNP Paribas | 日期: 2026-12-18 | 頁數: 4 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Bi-annual%20conference%20_%20What%20to%20expect%20for%20the%20global%20economy%20in%202027_%20%282026-12-18%29.pdf)
@@ -1639,6 +1659,10 @@
 ### 【淘金週報】後市維持「區間震盪、偏弱整理」看法
 來源: CTBC | 日期: 2026-12-18 | 頁數: 1 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E6%B7%98%E9%87%91%E9%80%B1%E5%A0%B1%E3%80%91%E5%BE%8C%E5%B8%82%E7%B6%AD%E6%8C%81%E3%80%8C%E5%8D%80%E9%96%93%E9%9C%87%E7%9B%AA%E3%80%81%E5%81%8F%E5%BC%B1%E6%95%B4%E7%90%86%E3%80%8D%E7%9C%8B%E6%B3%95.pdf)
+
+### Climate and Sustainability Quarterly: What comes next? (2026-12-18)
+來源: DB Research | 日期: 2026-12-18 | 頁數: 24 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Climate%20and%20Sustainability%20Quarterly_%20What%20comes%20next_%20%282026-12-18%29.pdf)
 
 ### The Week Ahead: Forecasts, data preview, central bank watch (2026-12-18)
 來源: DBS | 日期: 2026-12-18 | 頁數: 7 頁
@@ -1804,6 +1828,26 @@
 來源: Wells Fargo (Economics) | 日期: 2026-12-18 | 頁數: 5 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Economics%20Week%20Ahead%20%282026-12-18%29.pdf)
 
+### Rates Spark: Ending on a high
+來源: ING Think | 日期: 2026-12-17 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Rates%20Spark_%20Ending%20on%20a%20high.pdf)
+
+### Czech National Bank review: Core inflation is the key to rate stability
+來源: ING Think | 日期: 2026-12-17 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Czech%20National%20Bank%20review_%20Core%20inflation%20is%20the%20key%20to%20rate%20stability.pdf)
+
+### Rates Spark: Not everything is aligned for a fully dovish shift
+來源: ING Think | 日期: 2026-12-17 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Rates%20Spark_%20Not%20everything%20is%20aligned%20for%20a%20fully%20dovish%20shift.pdf)
+
+### Chipmaking boom to fuel Dutch manufacturing growth in 2027
+來源: ING Think | 日期: 2026-12-17 | 頁數: 1 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Chipmaking%20boom%20to%20fuel%20Dutch%20manufacturing%20growth%20in%202027.pdf)
+
+### Dutch construction volumes to stagnate in 2027
+來源: ING Think | 日期: 2026-12-17 | 頁數: 4 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Dutch%20construction%20volumes%20to%20stagnate%20in%202027.pdf)
+
 ### 115年12月17日央行理監事會後記者會參考資料
 來源: 中央銀行 (CBC) | 日期: 2026-12-17 | 頁數: 98 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/115%E5%B9%B412%E6%9C%8817%E6%97%A5%E5%A4%AE%E8%A1%8C%E7%90%86%E7%9B%A3%E4%BA%8B%E6%9C%83%E5%BE%8C%E8%A8%98%E8%80%85%E6%9C%83%E5%8F%83%E8%80%83%E8%B3%87%E6%96%99.pdf)
@@ -1888,41 +1932,37 @@
 來源: Sony FG | 日期: 2026-12-17 | 頁數: 5 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E7%B5%8C%E6%B8%88%E3%83%BB%E9%87%91%E5%88%A9%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81%20%282026-12-17%29.pdf)
 
+### What Australia’s gold sale tells us about central bank demand
+來源: ING Think | 日期: 2026-12-16 | 頁數: 4 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/What%20Australia%E2%80%99s%20gold%20sale%20tells%20us%20about%20central%20bank%20demand.pdf)
+
+### Dutch housing market in 2027: less tight, house prices broadly stable
+來源: ING Think | 日期: 2026-12-16 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Dutch%20housing%20market%20in%202027_%20less%20tight%2C%20house%20prices%20broadly%20stable.pdf)
+
+### What’s on the Christmas menu in the age of weight loss drugs?
+來源: ING Think | 日期: 2026-12-16 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/What%E2%80%99s%20on%20the%20Christmas%20menu%20in%20the%20age%20of%20weight%20loss%20drugs_.pdf)
+
 ### French growth: One-off factors and a decline in investment are behind the poor figures for 2026 (2026-12-16)
 來源: BNP Paribas | 日期: 2026-12-16 | 頁數: 4 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/French%20growth_%20One-off%20factors%20and%20a%20decline%20in%20investment%20are%20behind%20the%20poor%20figures%20for%202026%20%282026-12-16%29.pdf)
+
+### Introducing Will.AI.m  - Our prototype AI central banker (2026-12-16)
+來源: DB Research | 日期: 2026-12-16 | 頁數: 7 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Introducing%20Will.AI.m%20%20-%20Our%20prototype%20AI%20central%20banker%20%282026-12-16%29.pdf)
 
 ### 昭和100年―女性の生き方、働き方、暮らし方の変遷と課題：藍の会事務局「藍の会会報」第52号（2026年11月発行）（PDF：645KB）
 來源: JRI | 日期: 2026-12-16 | 頁數: 4 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E6%98%AD%E5%92%8C100%E5%B9%B4%E2%80%95%E5%A5%B3%E6%80%A7%E3%81%AE%E7%94%9F%E3%81%8D%E6%96%B9%E3%80%81%E5%83%8D%E3%81%8D%E6%96%B9%E3%80%81%E6%9A%AE%E3%82%89%E3%81%97%E6%96%B9%E3%81%AE%E5%A4%89%E9%81%B7%E3%81%A8%E8%AA%B2%E9%A1%8C%EF%BC%9A%E8%97%8D%E3%81%AE%E4%BC%9A%E4%BA%8B%E5%8B%99%E5%B1%80%E3%80%8C%E8%97%8D%E3%81%AE%E4%BC%9A%E4%BC%9A%E5%A0%B1%E3%80%8D%E7%AC%AC52%E5%8F%B7%EF%BC%882026%E5%B9%B411%E6%9C%88%E7%99%BA%E8%A1%8C%EF%BC%89%EF%BC%88PDF%EF%BC%9A645KB%EF%BC%89.pdf)
 
-### 261216_gs_TSMC
-來源: line報告備份 | 日期: 2026-12-16 | 頁數: 35 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/261216_gs_TSMC.pdf)
+### We’ve updated our FX forecasts
+來源: ING Think | 日期: 2026-12-15 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/We%E2%80%99ve%20updated%20our%20FX%20forecasts.pdf)
 
-### 一詮(2486,B_買進)-CTBC261216
-來源: line報告備份 | 日期: 2026-12-16 | 頁數: 13 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E4%B8%80%E8%A9%AE%282486%2CB_%E8%B2%B7%E9%80%B2%29-CTBC261216.pdf)
-
-### 富喬(1815,B_買進)-CTBC261216
-來源: line報告備份 | 日期: 2026-12-16 | 頁數: 14 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%AF%8C%E5%96%AC%281815%2CB_%E8%B2%B7%E9%80%B2%29-CTBC261216.pdf)
-
-### 康和投顧-2027散熱產業展望-20261216
-來源: line報告備份 | 日期: 2026-12-16 | 頁數: 10 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%BA%B7%E5%92%8C%E6%8A%95%E9%A1%A7-2027%E6%95%A3%E7%86%B1%E7%94%A2%E6%A5%AD%E5%B1%95%E6%9C%9B-20261216.pdf)
-
-### 康和投顧-AI算力版圖重塑，ASIC量價齊揚_20261216
-來源: line報告備份 | 日期: 2026-12-16 | 頁數: 7 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%BA%B7%E5%92%8C%E6%8A%95%E9%A1%A7-AI%E7%AE%97%E5%8A%9B%E7%89%88%E5%9C%96%E9%87%8D%E5%A1%91%EF%BC%8CASIC%E9%87%8F%E5%83%B9%E9%BD%8A%E6%8F%9A_20261216.pdf)
-
-### 雍智(6683,Note)-CTBC261216
-來源: line報告備份 | 日期: 2026-12-16 | 頁數: 6 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E9%9B%8D%E6%99%BA%286683%2CNote%29-CTBC261216.pdf)
-
-### 麗豐-KY(4137,N_中立)-CTBC261216
-來源: line報告備份 | 日期: 2026-12-16 | 頁數: 11 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E9%BA%97%E8%B1%90-KY%284137%2CN_%E4%B8%AD%E7%AB%8B%29-CTBC261216.pdf)
+### 2027 Year Ahead Global Markets Survey (2026-12-15)
+來源: DB Research | 日期: 2026-12-15 | 頁數: 17 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2027%20Year%20Ahead%20Global%20Markets%20Survey%20%282026-12-15%29.pdf)
 
 ### 為替相場展望2026年12月号：◆ドル円：来春以降、緩やかな円高へ◆ユーロ：対ドルは緩やかなユーロ安へ（PDF：866KB）
 來源: JRI | 日期: 2026-12-15 | 頁數: 6 頁
@@ -1943,6 +1983,10 @@
 ### 【天然資源產業攻略】天然資源供給漸增
 來源: CTBC | 日期: 2026-12-14 | 頁數: 4 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E5%A4%A9%E7%84%B6%E8%B3%87%E6%BA%90%E7%94%A2%E6%A5%AD%E6%94%BB%E7%95%A5%E3%80%91%E5%A4%A9%E7%84%B6%E8%B3%87%E6%BA%90%E4%BE%9B%E7%B5%A6%E6%BC%B8%E5%A2%9E.pdf)
+
+### The Dot-com Dollar (2026-12-14)
+來源: DB Research | 日期: 2026-12-14 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/The%20Dot-com%20Dollar%20%282026-12-14%29.pdf)
 
 ### 投資策略月報：AI獲利驗證期，2027年攻守平衡配置
 來源: Fubon | 日期: 2026-12-14 | 頁數: 26 頁
@@ -2048,6 +2092,14 @@
 來源: CTBC | 日期: 2026-12-10 | 頁數: 3 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E9%9D%9E%E6%A0%B8%E5%BF%83%E6%B6%88%E8%B2%BB%E7%94%A2%E6%A5%AD%E6%94%BB%E7%95%A5%E3%80%91%E5%9F%BA%E6%9C%AC%E9%9D%A2%E6%9C%89%E6%92%90%E4%BD%86%E5%85%A7%E9%83%A8%E5%88%86%E5%8C%96.pdf)
 
+### Friction-maxxing in finance (2026-12-10)
+來源: DB Research | 日期: 2026-12-10 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Friction-maxxing%20in%20finance%20%282026-12-10%29.pdf)
+
+### 2027 Geopolitical Outlook: Charting a fragmented global order (2026-12-10)
+來源: DB Research | 日期: 2026-12-10 | 頁數: 21 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2027%20Geopolitical%20Outlook_%20Charting%20a%20fragmented%20global%20order%20%282026-12-10%29.pdf)
+
 ### ［みずほ経済EXPRESS］12月追加利上げによる家計・企業への影響
 來源: Mizuho | 日期: 2026-12-10 | 頁數: 5 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2026-12-10_%EF%BC%BB%E3%81%BF%E3%81%9A%E3%81%BB%E7%B5%8C%E6%B8%88EXPRESS%EF%BC%BD12%E6%9C%88%E8%BF%BD%E5%8A%A0%E5%88%A9%E4%B8%8A%E3%81%92%E3%81%AB%E3%82%88%E3%82%8B%E5%AE%B6%E8%A8%88%E3%83%BB%E4%BC%81%E6%A5%AD%E3%81%B8%E3%81%AE%E5%BD%B1%E9%9F%BF_11939341.pdf)
@@ -2059,6 +2111,10 @@
 ### Hawkish Fed vs. dovish Warsh
 來源: 渣打銀行 (Market Watch) | 日期: 2026-12-10 | 頁數: 8 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Hawkish%20Fed%20vs.%20dovish%20Warsh.pdf)
+
+### AI in chains: five urgent governance challenges (2026-12-09)
+來源: DB Research | 日期: 2026-12-09 | 頁數: 10 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/AI%20in%20chains_%20five%20urgent%20governance%20challenges%20%282026-12-09%29.pdf)
 
 ### Japan Monthly
 來源: JRI (EN) | 日期: 2026-12-09 | 頁數: 11 頁
@@ -2087,6 +2143,14 @@
 ### Is Singapore the Next Ireland?
 來源: CFR (Follow the Money) | 日期: 2026-12-08 | 頁數: 12 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Is%20Singapore%20the%20Next%20Ireland_%20%282026-12-08%29.pdf)
+
+### Europe Outlook 2027 - A year of consequence (2026-12-08)
+來源: DB Research | 日期: 2026-12-08 | 頁數: 4 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Europe%20Outlook%202027%20-%20A%20year%20of%20consequence%20%282026-12-08%29.pdf)
+
+### Bitcoin: Is the fairy tale over? (2026-12-08)
+來源: DB Research | 日期: 2026-12-08 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Bitcoin_%20Is%20the%20fairy%20tale%20over_%20%282026-12-08%29.pdf)
 
 ### 日本経済展望2026年12月号：【家計の購買力が伸び悩む背景】【供給ショックの頻発がインフレ期待の上振れ要因に】（PDF：1138KB）
 來源: JRI | 日期: 2026-12-08 | 頁數: 11 頁
@@ -2123,6 +2187,10 @@
 ### Markets Overview of 7 December 2026 (2026-12-07)
 來源: BNP Paribas | 日期: 2026-12-07 | 頁數: 2 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Markets%20Overview%20of%207%20December%202026%20%282026-12-07%29.pdf)
+
+### Themes for 2027: A year of narrative contagion (2026-12-07)
+來源: DB Research | 日期: 2026-12-07 | 頁數: 66 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Themes%20for%202027_%20A%20year%20of%20narrative%20contagion%20%282026-12-07%29.pdf)
 
 ### 投資策略週報：市場風險趨緩，逢低布局優質資產
 來源: Fubon | 日期: 2026-12-07 | 頁數: 22 頁
@@ -2180,18 +2248,6 @@
 來源: KGI (凱基證券) | 日期: 2026-12-04 | 頁數: 16 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/KGI%20Weekly%20Kickstart%20%282026-12-04%29.pdf)
 
-### ［みずほ経済EXPRESS］AIブームの恩恵を享受する台湾と韓国
-來源: Mizuho | 日期: 2026-12-04 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2026-12-04_%EF%BC%BB%E3%81%BF%E3%81%9A%E3%81%BB%E7%B5%8C%E6%B8%88EXPRESS%EF%BC%BDAI%E3%83%96%E3%83%BC%E3%83%A0%E3%81%AE%E6%81%A9%E6%81%B5%E3%82%92%E4%BA%AB%E5%8F%97%E3%81%99%E3%82%8B%E5%8F%B0%E6%B9%BE%E3%81%A8%E9%9F%93%E5%9B%BD_2986ba22.pdf)
-
-### ［日銀短観予測］製造業の景況感は改善、非製造業は小幅悪化を予想
-來源: Mizuho | 日期: 2026-12-04 | 頁數: 4 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2026-12-04_%EF%BC%BB%E6%97%A5%E9%8A%80%E7%9F%AD%E8%A6%B3%E4%BA%88%E6%B8%AC%EF%BC%BD%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AE%E6%99%AF%E6%B3%81%E6%84%9F%E3%81%AF%E6%94%B9%E5%96%84%E3%80%81%E9%9D%9E%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AF%E5%B0%8F%E5%B9%85%E6%82%AA%E5%8C%96%E3%82%92%E4%BA%88%E6%83%B3_ac12cbac.pdf)
-
-### ［年末年始のキーワード］2027年のキーワード
-來源: Mizuho | 日期: 2026-12-04 | 頁數: 31 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2026-12-04_%EF%BC%BB%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%81%AE%E3%82%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%89%EF%BC%BD2027%E5%B9%B4%E3%81%AE%E3%82%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%89_e559001e.pdf)
-
 ### Lessons from the Oracle
 來源: 渣打銀行 (Weekly Market Views) | 日期: 2026-12-04 | 頁數: 16 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Lessons%20from%20the%20Oracle.pdf)
@@ -2239,10 +2295,6 @@
 ### Spending goes abroad
 來源: Bank of America | 日期: 2026-12-01 | 頁數: 8 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Spending%20goes%20abroad.pdf)
-
-### 【泛太攻略】獲利與政策支撐，日股具布局機會
-來源: CTBC | 日期: 2026-12-01 | 頁數: 6 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E6%B3%9B%E5%A4%AA%E6%94%BB%E7%95%A5%E3%80%91%E7%8D%B2%E5%88%A9%E8%88%87%E6%94%BF%E7%AD%96%E6%94%AF%E6%92%90%EF%BC%8C%E6%97%A5%E8%82%A1%E5%85%B7%E5%B8%83%E5%B1%80%E6%A9%9F%E6%9C%83.pdf)
 
 ### 【健護產業攻略】創新藥驅動獲利，醫材漸出景氣低谷
 來源: CTBC | 日期: 2026-12-01 | 頁數: 2 頁
@@ -2376,29 +2428,29 @@
 來源: JRI | 日期: 2026-11-26 | 頁數: 8 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E4%B8%AD%E5%9B%BD%E7%B5%8C%E6%B8%88%E5%B1%95%E6%9C%9B2026%E5%B9%B412%E6%9C%88%E5%8F%B7%EF%BC%9A%E6%88%90%E9%95%B7%E7%8E%87%E7%9B%AE%E6%A8%99%E3%81%AF%E9%81%94%E6%88%90%E8%A6%8B%E8%BE%BC%E3%81%BF%E3%82%82%E3%80%81%E6%99%AF%E6%B0%97%E3%81%AF%E6%B8%9B%E9%80%9F%EF%BC%88PDF%EF%BC%9A912KB%EF%BC%89.pdf)
 
-### Argentina | A cold snap a year ahead of the general election (2026-11-25)
-來源: BNP Paribas | 日期: 2026-11-25 | 頁數: 7 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Argentina%20_%20A%20cold%20snap%20a%20year%20ahead%20of%20the%20general%20election%20%282026-11-25%29.pdf)
-
-### Hungary | Towards a reduction in fiscal imbalances (2026-11-25)
+### Brazil | A difficult (fiscal) balancing act (2026-11-25)
 來源: BNP Paribas | 日期: 2026-11-25 | 頁數: 6 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Hungary%20_%20Towards%20a%20reduction%20in%20fiscal%20imbalances%20%282026-11-25%29.pdf)
-
-### Morocco I Fiscal consolidation yet little room for manoeuvre (2026-11-25)
-來源: BNP Paribas | 日期: 2026-11-25 | 頁數: 6 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Morocco%20I%20Fiscal%20consolidation%20yet%20little%20room%20for%20manoeuvre%20%282026-11-25%29.pdf)
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Brazil%20_%20A%20difficult%20%28fiscal%29%20balancing%20act%20%282026-11-25%29.pdf)
 
 ### Türkiye I Growth will weather the investment fund scandal (2026-11-25)
 來源: BNP Paribas | 日期: 2026-11-25 | 頁數: 7 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/T%C3%BCrkiye%20I%20Growth%20will%20weather%20the%20investment%20fund%20scandal%20%282026-11-25%29.pdf)
 
-### Emerging countries | Resilient economies, public finances tested by rising interest rates (2026-11-25)
-來源: BNP Paribas | 日期: 2026-11-25 | 頁數: 8 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Emerging%20countries%20_%20Resilient%20economies%2C%20public%20finances%20tested%20by%20rising%20interest%20rates%20%282026-11-25%29.pdf)
-
-### Brazil | A difficult (fiscal) balancing act (2026-11-25)
+### India | The economy is holding up well (2026-11-25)
 來源: BNP Paribas | 日期: 2026-11-25 | 頁數: 6 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Brazil%20_%20A%20difficult%20%28fiscal%29%20balancing%20act%20%282026-11-25%29.pdf)
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/India%20_%20The%20economy%20is%20holding%20up%20well%20%282026-11-25%29.pdf)
+
+### Indonesia | Solid growth, yet weakened external and public accounts (2026-11-25)
+來源: BNP Paribas | 日期: 2026-11-25 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Indonesia%20_%20Solid%20growth%2C%20yet%20weakened%20external%20and%20public%20accounts%20%282026-11-25%29.pdf)
+
+### Emerging economies | Key indicators as of November 2026 (2026-11-25)
+來源: BNP Paribas | 日期: 2026-11-25 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Emerging%20economies%20_%20Key%20indicators%20as%20of%20November%202026%20%282026-11-25%29.pdf)
+
+### Argentina | A cold snap a year ahead of the general election (2026-11-25)
+來源: BNP Paribas | 日期: 2026-11-25 | 頁數: 7 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Argentina%20_%20A%20cold%20snap%20a%20year%20ahead%20of%20the%20general%20election%20%282026-11-25%29.pdf)
 
 ### Mexico | Fragile economic recovery, insufficient consolidation of public finances (2026-11-25)
 來源: BNP Paribas | 日期: 2026-11-25 | 頁數: 6 頁
@@ -2480,10 +2532,6 @@
 來源: MOF | 日期: 2026-11-19 | 頁數: 1 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%B5%B1%E8%A8%88%E9%80%9A%E5%A0%B1%EF%BC%8D%E4%BB%8A%28115%29%E5%B9%B4%E5%89%8D10%E6%9C%88%E9%9A%B1%E5%BD%A2%E7%9C%BC%E9%8F%A1%E5%87%BA%E5%8F%A34.5%E5%84%84%E7%BE%8E%E5%85%83%EF%BC%8C%E5%85%A8%E5%B9%B4%E6%9C%89%E6%9C%9B%E7%B5%82%E6%AD%A2%E9%80%A32%E5%B9%B4%E4%B8%8B%E6%BB%91%20%282026-11-19%29.pdf)
 
-### Do Italian households have what it takes to finance Europe’s next ideas? (2026-11-18)
-來源: BNP Paribas | 日期: 2026-11-18 | 頁數: 4 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Do%20Italian%20households%20have%20what%20it%20takes%20to%20finance%20Europe%E2%80%99s%20next%20ideas_%20%282026-11-18%29.pdf)
-
 ### 米国経済展望2026年11月号：米民主党勝利を受けて高まるＡＩ投資の減速懸念（PDF：1004KB）
 來源: JRI | 日期: 2026-11-18 | 頁數: 8 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%B1%B3%E5%9B%BD%E7%B5%8C%E6%B8%88%E5%B1%95%E6%9C%9B2026%E5%B9%B411%E6%9C%88%E5%8F%B7%EF%BC%9A%E7%B1%B3%E6%B0%91%E4%B8%BB%E5%85%9A%E5%8B%9D%E5%88%A9%E3%82%92%E5%8F%97%E3%81%91%E3%81%A6%E9%AB%98%E3%81%BE%E3%82%8B%EF%BC%A1%EF%BC%A9%E6%8A%95%E8%B3%87%E3%81%AE%E6%B8%9B%E9%80%9F%E6%87%B8%E5%BF%B5%EF%BC%88PDF%EF%BC%9A1004KB%EF%BC%89.pdf)
@@ -2491,6 +2539,10 @@
 ### 【通訊服務產業攻略】谷歌廣告業務短期逆風壓抑指數
 來源: CTBC | 日期: 2026-11-17 | 頁數: 3 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E9%80%9A%E8%A8%8A%E6%9C%8D%E5%8B%99%E7%94%A2%E6%A5%AD%E6%94%BB%E7%95%A5%E3%80%91%E8%B0%B7%E6%AD%8C%E5%BB%A3%E5%91%8A%E6%A5%AD%E5%8B%99%E7%9F%AD%E6%9C%9F%E9%80%86%E9%A2%A8%E5%A3%93%E6%8A%91%E6%8C%87%E6%95%B8.pdf)
+
+### The Global Economy’s Resilience to Shocks: Four Observations and Three Intertwined Questions (2026-11-16)
+來源: BNP Paribas | 日期: 2026-11-16 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/The%20Global%20Economy%E2%80%99s%20Resilience%20to%20Shocks_%20Four%20Observations%20and%20Three%20Intertwined%20Questions%20%282026-11-16%29.pdf)
 
 ### 投資策略月報：AI意猶未盡．後退原來是前進
 來源: Fubon | 日期: 2026-11-16 | 頁數: 23 頁
