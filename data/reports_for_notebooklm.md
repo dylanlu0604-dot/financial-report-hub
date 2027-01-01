@@ -1,5 +1,585 @@
 # 📊 最新財經報告總覽
 
+### 1102亞泥 國票
+來源: line報告備份 | 日期: 未知日期 | 頁數: 10 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1102%E4%BA%9E%E6%B3%A5%20%E5%9C%8B%E7%A5%A8.pdf)
+
+### 1102亞泥 第一金
+來源: line報告備份 | 日期: 未知日期 | 頁數: 7 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1102%E4%BA%9E%E6%B3%A5%20%E7%AC%AC%E4%B8%80%E9%87%91.pdf)
+
+### 1104環泥 宏遠
+來源: line報告備份 | 日期: 未知日期 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1104%E7%92%B0%E6%B3%A5%20%E5%AE%8F%E9%81%A0.pdf)
+
+### 1210大成 統一
+來源: line報告備份 | 日期: 未知日期 | 頁數: 7 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1210%E5%A4%A7%E6%88%90%20%E7%B5%B1%E4%B8%80.pdf)
+
+### 1256鮮活果汁 兆豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1256%E9%AE%AE%E6%B4%BB%E6%9E%9C%E6%B1%81%20%E5%85%86%E8%B1%90.pdf)
+
+### 1301台塑 元大
+來源: line報告備份 | 日期: 未知日期 | 頁數: 17 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1301%E5%8F%B0%E5%A1%91%20%E5%85%83%E5%A4%A7.pdf)
+
+### 1301台塑 兆豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1301%E5%8F%B0%E5%A1%91%20%E5%85%86%E8%B1%90.pdf)
+
+### 1301台塑 永豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 10 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1301%E5%8F%B0%E5%A1%91%20%E6%B0%B8%E8%B1%90.pdf)
+
+### 1303南亞 台新
+來源: line報告備份 | 日期: 未知日期 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1303%E5%8D%97%E4%BA%9E%20%E5%8F%B0%E6%96%B0.pdf)
+
+### 1303南亞 永豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1303%E5%8D%97%E4%BA%9E%20%E6%B0%B8%E8%B1%90.pdf)
+
+### 1303南亞 統一
+來源: line報告備份 | 日期: 未知日期 | 頁數: 14 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1303%E5%8D%97%E4%BA%9E%20%E7%B5%B1%E4%B8%80.pdf)
+
+### 1304台聚 永豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 10 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1304%E5%8F%B0%E8%81%9A%20%E6%B0%B8%E8%B1%90.pdf)
+
+### 1305華夏 永豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1305%E8%8F%AF%E5%A4%8F%20%E6%B0%B8%E8%B1%90.pdf)
+
+### 1308亞聚 永豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 10 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1308%E4%BA%9E%E8%81%9A%20%E6%B0%B8%E8%B1%90.pdf)
+
+### 1319東陽 國票
+來源: line報告備份 | 日期: 未知日期 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1319%E6%9D%B1%E9%99%BD%20%E5%9C%8B%E7%A5%A8.pdf)
+
+### 1319東陽 國票
+來源: line報告備份 | 日期: 未知日期 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1319%E6%9D%B1%E9%99%BD%20%E5%9C%8B%E7%A5%A8.pdf)
+
+### 1319東陽 永豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1319%E6%9D%B1%E9%99%BD%20%E6%B0%B8%E8%B1%90.pdf)
+
+### 1319東陽 永豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1319%E6%9D%B1%E9%99%BD%20%E6%B0%B8%E8%B1%90.pdf)
+
+### 1476儒鴻 元大
+來源: line報告備份 | 日期: 未知日期 | 頁數: 4 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1476%E5%84%92%E9%B4%BB%20%E5%85%83%E5%A4%A7.pdf)
+
+### 1476儒鴻 國票
+來源: line報告備份 | 日期: 未知日期 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1476%E5%84%92%E9%B4%BB%20%E5%9C%8B%E7%A5%A8.pdf)
+
+### 1476儒鴻 永豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 10 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1476%E5%84%92%E9%B4%BB%20%E6%B0%B8%E8%B1%90.pdf)
+
+### 1476儒鴻 永豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 10 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1476%E5%84%92%E9%B4%BB%20%E6%B0%B8%E8%B1%90.pdf)
+
+### 1476儒鴻 統一
+來源: line報告備份 | 日期: 未知日期 | 頁數: 10 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1476%E5%84%92%E9%B4%BB%20%E7%B5%B1%E4%B8%80.pdf)
+
+### 1476儒鴻 統一
+來源: line報告備份 | 日期: 未知日期 | 頁數: 10 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1476%E5%84%92%E9%B4%BB%20%E7%B5%B1%E4%B8%80.pdf)
+
+### 1476儒鴻 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1476%E5%84%92%E9%B4%BB%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 1476儒鴻 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1476%E5%84%92%E9%B4%BB%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 1477聚陽 元大
+來源: line報告備份 | 日期: 未知日期 | 頁數: 17 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1477%E8%81%9A%E9%99%BD%20%E5%85%83%E5%A4%A7.pdf)
+
+### 1477聚陽 永豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1477%E8%81%9A%E9%99%BD%20%E6%B0%B8%E8%B1%90.pdf)
+
+### 1477聚陽 永豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1477%E8%81%9A%E9%99%BD%20%E6%B0%B8%E8%B1%90.pdf)
+
+### 1477聚陽 統一
+來源: line報告備份 | 日期: 未知日期 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1477%E8%81%9A%E9%99%BD%20%E7%B5%B1%E4%B8%80.pdf)
+
+### 1503士電 台新
+來源: line報告備份 | 日期: 未知日期 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1503%E5%A3%AB%E9%9B%BB%20%E5%8F%B0%E6%96%B0.pdf)
+
+### 1513中興電 國票
+來源: line報告備份 | 日期: 未知日期 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1513%E4%B8%AD%E8%88%88%E9%9B%BB%20%E5%9C%8B%E7%A5%A8.pdf)
+
+### 1513中興電 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1513%E4%B8%AD%E8%88%88%E9%9B%BB%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 1519華城 國票
+來源: line報告備份 | 日期: 未知日期 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1519%E8%8F%AF%E5%9F%8E%20%E5%9C%8B%E7%A5%A8.pdf)
+
+### 1519華城 國票
+來源: line報告備份 | 日期: 未知日期 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1519%E8%8F%AF%E5%9F%8E%20%E5%9C%8B%E7%A5%A8.pdf)
+
+### 1519華城 永豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 7 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1519%E8%8F%AF%E5%9F%8E%20%E6%B0%B8%E8%B1%90.pdf)
+
+### 1527鑽全 宏遠
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1527%E9%91%BD%E5%85%A8%20%E5%AE%8F%E9%81%A0.pdf)
+
+### 1558伸興 宏遠
+來源: line報告備份 | 日期: 未知日期 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1558%E4%BC%B8%E8%88%88%20%E5%AE%8F%E9%81%A0.pdf)
+
+### 1560中砂 宏遠
+來源: line報告備份 | 日期: 未知日期 | 頁數: 7 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1560%E4%B8%AD%E7%A0%82%20%E5%AE%8F%E9%81%A0.pdf)
+
+### 1560中砂 永豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1560%E4%B8%AD%E7%A0%82%20%E6%B0%B8%E8%B1%90.pdf)
+
+### 1560中砂 永豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1560%E4%B8%AD%E7%A0%82%20%E6%B0%B8%E8%B1%90.pdf)
+
+### 1560中砂 玉山
+來源: line報告備份 | 日期: 未知日期 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1560%E4%B8%AD%E7%A0%82%20%E7%8E%89%E5%B1%B1.pdf)
+
+### 1560中砂 玉山
+來源: line報告備份 | 日期: 未知日期 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1560%E4%B8%AD%E7%A0%82%20%E7%8E%89%E5%B1%B1.pdf)
+
+### 1560中砂 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 7 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1560%E4%B8%AD%E7%A0%82%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 1563巧新 元富
+來源: line報告備份 | 日期: 未知日期 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1563%E5%B7%A7%E6%96%B0%20%E5%85%83%E5%AF%8C.pdf)
+
+### 1563巧新 元富
+來源: line報告備份 | 日期: 未知日期 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1563%E5%B7%A7%E6%96%B0%20%E5%85%83%E5%AF%8C.pdf)
+
+### 1563巧新 兆豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 7 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1563%E5%B7%A7%E6%96%B0%20%E5%85%86%E8%B1%90.pdf)
+
+### 1563巧新 兆豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 7 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1563%E5%B7%A7%E6%96%B0%20%E5%85%86%E8%B1%90.pdf)
+
+### 1563巧新 台新
+來源: line報告備份 | 日期: 未知日期 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1563%E5%B7%A7%E6%96%B0%20%E5%8F%B0%E6%96%B0.pdf)
+
+### 1563巧新 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1563%E5%B7%A7%E6%96%B0%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 1563巧新 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1563%E5%B7%A7%E6%96%B0%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 1565精華 永豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 未知 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1565%E7%B2%BE%E8%8F%AF%20%E6%B0%B8%E8%B1%90.pdf)
+
+### 1590亞德客 元富
+來源: line報告備份 | 日期: 未知日期 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1590%E4%BA%9E%E5%BE%B7%E5%AE%A2%20%E5%85%83%E5%AF%8C.pdf)
+
+### 1590亞德客 宏遠
+來源: line報告備份 | 日期: 未知日期 | 頁數: 7 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1590%E4%BA%9E%E5%BE%B7%E5%AE%A2%20%E5%AE%8F%E9%81%A0.pdf)
+
+### 1590亞德客 永豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1590%E4%BA%9E%E5%BE%B7%E5%AE%A2%20%E6%B0%B8%E8%B1%90.pdf)
+
+### 1590亞德客 永豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1590%E4%BA%9E%E5%BE%B7%E5%AE%A2%20%E6%B0%B8%E8%B1%90.pdf)
+
+### 1590亞德客 永豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1590%E4%BA%9E%E5%BE%B7%E5%AE%A2%20%E6%B0%B8%E8%B1%90.pdf)
+
+### 1598岱宇 宏遠
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1598%E5%B2%B1%E5%AE%87%20%E5%AE%8F%E9%81%A0.pdf)
+
+### 1598直得 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 7 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1598%E7%9B%B4%E5%BE%97%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 1605華新 第一金
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1605%E8%8F%AF%E6%96%B0%20%E7%AC%AC%E4%B8%80%E9%87%91.pdf)
+
+### 1727中華化 統一
+來源: line報告備份 | 日期: 未知日期 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1727%E4%B8%AD%E8%8F%AF%E5%8C%96%20%E7%B5%B1%E4%B8%80.pdf)
+
+### 1727中華化 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1727%E4%B8%AD%E8%8F%AF%E5%8C%96%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 1736喬山 宏遠
+來源: line報告備份 | 日期: 未知日期 | 頁數: 10 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1736%E5%96%AC%E5%B1%B1%20%E5%AE%8F%E9%81%A0.pdf)
+
+### 1780 立弘 富邦
+來源: line報告備份 | 日期: 未知日期 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1780%20%E7%AB%8B%E5%BC%98%20%E5%AF%8C%E9%82%A6.pdf)
+
+### 1795美時 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1795%E7%BE%8E%E6%99%82%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 1802台玻 中信託
+來源: line報告備份 | 日期: 未知日期 | 頁數: 10 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1802%E5%8F%B0%E7%8E%BB%20%E4%B8%AD%E4%BF%A1%E8%A8%97.pdf)
+
+### 1802台玻 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1802%E5%8F%B0%E7%8E%BB%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 1802台玻 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1802%E5%8F%B0%E7%8E%BB%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 1802台玻 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1802%E5%8F%B0%E7%8E%BB%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 1802台玻 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1802%E5%8F%B0%E7%8E%BB%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 1802台玻 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1802%E5%8F%B0%E7%8E%BB%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 1802台玻 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1802%E5%8F%B0%E7%8E%BB%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 1810和成 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1810%E5%92%8C%E6%88%90%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 1815富喬 統一
+來源: line報告備份 | 日期: 未知日期 | 頁數: 12 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1815%E5%AF%8C%E5%96%AC%20%E7%B5%B1%E4%B8%80.pdf)
+
+### 2002中鋼 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2002%E4%B8%AD%E9%8B%BC%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 2015豐興 第一金
+來源: line報告備份 | 日期: 未知日期 | 頁數: 7 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2015%E8%B1%90%E8%88%88%20%E7%AC%AC%E4%B8%80%E9%87%91.pdf)
+
+### 2015豐興 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2015%E8%B1%90%E8%88%88%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 202607福邦 PCB
+來源: line報告備份 | 日期: 未知日期 | 頁數: 43 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/202607%E7%A6%8F%E9%82%A6%20PCB.pdf)
+
+### 202607福邦 PCB
+來源: line報告備份 | 日期: 未知日期 | 頁數: 43 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/202607%E7%A6%8F%E9%82%A6%20PCB.pdf)
+
+### 2026H1 福邦PCB
+來源: line報告備份 | 日期: 未知日期 | 頁數: 38 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2026H1%20%E7%A6%8F%E9%82%A6PCB.pdf)
+
+### 2026Q4 PCB產業-需求推動漲價，傳輸靠PTFE解方__福邦投顧_202610
+來源: line報告備份 | 日期: 未知日期 | 頁數: 48 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2026Q4%20PCB%E7%94%A2%E6%A5%AD-%E9%9C%80%E6%B1%82%E6%8E%A8%E5%8B%95%E6%BC%B2%E5%83%B9%EF%BC%8C%E5%82%B3%E8%BC%B8%E9%9D%A0PTFE%E8%A7%A3%E6%96%B9__%E7%A6%8F%E9%82%A6%E6%8A%95%E9%A1%A7_202610.pdf)
+
+### 2026Q4 PCB產業-需求推動漲價，傳輸靠PTFE解方__福邦投顧_202610
+來源: line報告備份 | 日期: 未知日期 | 頁數: 48 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2026Q4%20PCB%E7%94%A2%E6%A5%AD-%E9%9C%80%E6%B1%82%E6%8E%A8%E5%8B%95%E6%BC%B2%E5%83%B9%EF%BC%8C%E5%82%B3%E8%BC%B8%E9%9D%A0PTFE%E8%A7%A3%E6%96%B9__%E7%A6%8F%E9%82%A6%E6%8A%95%E9%A1%A7_202610.pdf)
+
+### 2026年光模块行业蓝皮书
+來源: line報告備份 | 日期: 未知日期 | 頁數: 56 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2026%E5%B9%B4%E5%85%89%E6%A8%A1%E5%9D%97%E8%A1%8C%E4%B8%9A%E8%93%9D%E7%9A%AE%E4%B9%A6.pdf)
+
+### 2027 Year Ahead Outlook
+來源: line報告備份 | 日期: 未知日期 | 頁數: 78 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2027%20Year%20Ahead%20Outlook.pdf)
+
+### 2027大成鋼 兆豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2027%E5%A4%A7%E6%88%90%E9%8B%BC%20%E5%85%86%E8%B1%90.pdf)
+
+### 2027年SRAM中心高階雲端AI加速器將崛起
+來源: line報告備份 | 日期: 未知日期 | 頁數: 10 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2027%E5%B9%B4SRAM%E4%B8%AD%E5%BF%83%E9%AB%98%E9%9A%8E%E9%9B%B2%E7%AB%AFAI%E5%8A%A0%E9%80%9F%E5%99%A8%E5%B0%87%E5%B4%9B%E8%B5%B7.pdf)
+
+### 2030彰源 統一
+來源: line報告備份 | 日期: 未知日期 | 頁數: 7 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2030%E5%BD%B0%E6%BA%90%20%E7%B5%B1%E4%B8%80.pdf)
+
+### 2049上銀 元富
+來源: line報告備份 | 日期: 未知日期 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2049%E4%B8%8A%E9%8A%80%20%E5%85%83%E5%AF%8C.pdf)
+
+### 2049上銀 永豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2049%E4%B8%8A%E9%8A%80%20%E6%B0%B8%E8%B1%90.pdf)
+
+### 2049上銀 第一金
+來源: line報告備份 | 日期: 未知日期 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2049%E4%B8%8A%E9%8A%80%20%E7%AC%AC%E4%B8%80%E9%87%91.pdf)
+
+### 2049上銀 第一金
+來源: line報告備份 | 日期: 未知日期 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2049%E4%B8%8A%E9%8A%80%20%E7%AC%AC%E4%B8%80%E9%87%91.pdf)
+
+### 2049上銀 統一
+來源: line報告備份 | 日期: 未知日期 | 頁數: 13 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2049%E4%B8%8A%E9%8A%80%20%E7%B5%B1%E4%B8%80.pdf)
+
+### 2049上銀 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2049%E4%B8%8A%E9%8A%80%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 2059川湖 元大
+來源: line報告備份 | 日期: 未知日期 | 頁數: 20 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2059%E5%B7%9D%E6%B9%96%20%E5%85%83%E5%A4%A7.pdf)
+
+### 2059川湖 元富
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2059%E5%B7%9D%E6%B9%96%20%E5%85%83%E5%AF%8C.pdf)
+
+### 2059川湖 合庫
+來源: line報告備份 | 日期: 未知日期 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2059%E5%B7%9D%E6%B9%96%20%E5%90%88%E5%BA%AB.pdf)
+
+### 2059川湖 國票
+來源: line報告備份 | 日期: 未知日期 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2059%E5%B7%9D%E6%B9%96%20%E5%9C%8B%E7%A5%A8.pdf)
+
+### 2059川湖 永豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2059%E5%B7%9D%E6%B9%96%20%E6%B0%B8%E8%B1%90.pdf)
+
+### 2059川湖 統一
+來源: line報告備份 | 日期: 未知日期 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2059%E5%B7%9D%E6%B9%96%20%E7%B5%B1%E4%B8%80.pdf)
+
+### 2059川湖 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 7 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2059%E5%B7%9D%E6%B9%96%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 2201裕隆 元富
+來源: line報告備份 | 日期: 未知日期 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2201%E8%A3%95%E9%9A%86%20%E5%85%83%E5%AF%8C.pdf)
+
+### 2201裕隆 統一
+來源: line報告備份 | 日期: 未知日期 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2201%E8%A3%95%E9%9A%86%20%E7%B5%B1%E4%B8%80.pdf)
+
+### 2233宇隆 兆豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2233%E5%AE%87%E9%9A%86%20%E5%85%86%E8%B1%90.pdf)
+
+### 2233宇隆 宏遠
+來源: line報告備份 | 日期: 未知日期 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2233%E5%AE%87%E9%9A%86%20%E5%AE%8F%E9%81%A0.pdf)
+
+### 2233宇隆 玉山
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2233%E5%AE%87%E9%9A%86%20%E7%8E%89%E5%B1%B1.pdf)
+
+### 2247汎德 統一
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2247%E6%B1%8E%E5%BE%B7%20%E7%B5%B1%E4%B8%80.pdf)
+
+### 2247汎德永業 統一
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2247%E6%B1%8E%E5%BE%B7%E6%B0%B8%E6%A5%AD%20%E7%B5%B1%E4%B8%80.pdf)
+
+### 2248華勝 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2248%E8%8F%AF%E5%8B%9D%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 2248華勝 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2248%E8%8F%AF%E5%8B%9D%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 2301光寶科 元大
+來源: line報告備份 | 日期: 未知日期 | 頁數: 18 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2301%E5%85%89%E5%AF%B6%E7%A7%91%20%E5%85%83%E5%A4%A7.pdf)
+
+### 2301光寶科 國泰
+來源: line報告備份 | 日期: 未知日期 | 頁數: 10 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2301%E5%85%89%E5%AF%B6%E7%A7%91%20%E5%9C%8B%E6%B3%B0.pdf)
+
+### 2301光寶科 國票
+來源: line報告備份 | 日期: 未知日期 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2301%E5%85%89%E5%AF%B6%E7%A7%91%20%E5%9C%8B%E7%A5%A8.pdf)
+
+### 2301光寶科 宏遠
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2301%E5%85%89%E5%AF%B6%E7%A7%91%20%E5%AE%8F%E9%81%A0.pdf)
+
+### 2301光寶科 統一
+來源: line報告備份 | 日期: 未知日期 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2301%E5%85%89%E5%AF%B6%E7%A7%91%20%E7%B5%B1%E4%B8%80.pdf)
+
+### 2303聯電 統一
+來源: line報告備份 | 日期: 未知日期 | 頁數: 7 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2303%E8%81%AF%E9%9B%BB%20%E7%B5%B1%E4%B8%80.pdf)
+
+### 2303聯電 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2303%E8%81%AF%E9%9B%BB%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 2303聯電 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2303%E8%81%AF%E9%9B%BB%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 2308台達電 元大
+來源: line報告備份 | 日期: 未知日期 | 頁數: 20 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2308%E5%8F%B0%E9%81%94%E9%9B%BB%20%E5%85%83%E5%A4%A7.pdf)
+
+### 2308台達電 兆豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 7 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2308%E5%8F%B0%E9%81%94%E9%9B%BB%20%E5%85%86%E8%B1%90.pdf)
+
+### 2308台達電 宏遠
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2308%E5%8F%B0%E9%81%94%E9%9B%BB%20%E5%AE%8F%E9%81%A0.pdf)
+
+### 2308台達電 宏遠
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2308%E5%8F%B0%E9%81%94%E9%9B%BB%20%E5%AE%8F%E9%81%A0.pdf)
+
+### 2308台達電 永豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2308%E5%8F%B0%E9%81%94%E9%9B%BB%20%E6%B0%B8%E8%B1%90.pdf)
+
+### 2308台達電 統一
+來源: line報告備份 | 日期: 未知日期 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2308%E5%8F%B0%E9%81%94%E9%9B%BB%20%E7%B5%B1%E4%B8%80.pdf)
+
+### 2308台達電 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2308%E5%8F%B0%E9%81%94%E9%9B%BB%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 2308台達電 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2308%E5%8F%B0%E9%81%94%E9%9B%BB%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 2308台達電 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2308%E5%8F%B0%E9%81%94%E9%9B%BB%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 2308台達電 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2308%E5%8F%B0%E9%81%94%E9%9B%BB%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 2312金寶 合庫
+來源: line報告備份 | 日期: 未知日期 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2312%E9%87%91%E5%AF%B6%20%E5%90%88%E5%BA%AB.pdf)
+
+### 2313華通 元大
+來源: line報告備份 | 日期: 未知日期 | 頁數: 16 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2313%E8%8F%AF%E9%80%9A%20%E5%85%83%E5%A4%A7.pdf)
+
+### 2313華通 國票
+來源: line報告備份 | 日期: 未知日期 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2313%E8%8F%AF%E9%80%9A%20%E5%9C%8B%E7%A5%A8.pdf)
+
+### 2313華通 宏遠
+來源: line報告備份 | 日期: 未知日期 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2313%E8%8F%AF%E9%80%9A%20%E5%AE%8F%E9%81%A0.pdf)
+
+### 2313華通 統一
+來源: line報告備份 | 日期: 未知日期 | 頁數: 10 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2313%E8%8F%AF%E9%80%9A%20%E7%B5%B1%E4%B8%80.pdf)
+
+### 2317鴻海 宏遠
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2317%E9%B4%BB%E6%B5%B7%20%E5%AE%8F%E9%81%A0.pdf)
+
+### 2317鴻海 宏遠
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2317%E9%B4%BB%E6%B5%B7%20%E5%AE%8F%E9%81%A0.pdf)
+
+### 2317鴻海 永豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 7 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2317%E9%B4%BB%E6%B5%B7%20%E6%B0%B8%E8%B1%90.pdf)
+
+### 2317鴻海 永豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 7 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2317%E9%B4%BB%E6%B5%B7%20%E6%B0%B8%E8%B1%90.pdf)
+
+### 2317鴻海 永豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 7 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2317%E9%B4%BB%E6%B5%B7%20%E6%B0%B8%E8%B1%90.pdf)
+
+### 2317鴻海 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2317%E9%B4%BB%E6%B5%B7%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 2317鴻海 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2317%E9%B4%BB%E6%B5%B7%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 2317鴻海 群益
+來源: line報告備份 | 日期: 未知日期 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2317%E9%B4%BB%E6%B5%B7%20%E7%BE%A4%E7%9B%8A.pdf)
+
+### 2324仁寶 元富
+來源: line報告備份 | 日期: 未知日期 | 頁數: 7 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2324%E4%BB%81%E5%AF%B6%20%E5%85%83%E5%AF%8C.pdf)
+
+### 2324仁寶 元富
+來源: line報告備份 | 日期: 未知日期 | 頁數: 7 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2324%E4%BB%81%E5%AF%B6%20%E5%85%83%E5%AF%8C.pdf)
+
+### 2327國巨 元富
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2327%E5%9C%8B%E5%B7%A8%20%E5%85%83%E5%AF%8C.pdf)
+
+### 2327國巨 兆豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2327%E5%9C%8B%E5%B7%A8%20%E5%85%86%E8%B1%90.pdf)
+
+### 2327國巨 兆豐
+來源: line報告備份 | 日期: 未知日期 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2327%E5%9C%8B%E5%B7%A8%20%E5%85%86%E8%B1%90.pdf)
+
 ### 2027年01月投資月報/AI 投資回報受檢驗，Fed動向牽動股債走勢
 來源: Yuanta (投資月報) | 日期: 未知日期 | 頁數: 11 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2027%E5%B9%B401%E6%9C%88%E6%8A%95%E8%B3%87%E6%9C%88%E5%A0%B1_AI%20%E6%8A%95%E8%B3%87%E5%9B%9E%E5%A0%B1%E5%8F%97%E6%AA%A2%E9%A9%97%EF%BC%8CFed%E5%8B%95%E5%90%91%E7%89%BD%E5%8B%95%E8%82%A1%E5%82%B5%E8%B5%B0%E5%8B%A2.pdf)
@@ -23,6 +603,90 @@
 ### 2026年10月投資月報
 來源: Yuanta (投資月報) | 日期: 未知日期 | 頁數: 11 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2026%E5%B9%B410%E6%9C%88%E6%8A%95%E8%B3%87%E6%9C%88%E5%A0%B1.pdf)
+
+### 每日资讯
+來源: 联合信用管理 | 日期: 2027-01-01 | 頁數: 1 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E6%AF%8F%E6%97%A5%E8%B5%84%E8%AE%AF.pdf)
+
+### 每日资讯
+來源: 联合信用管理 | 日期: 2027-01-01 | 頁數: 1 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E6%AF%8F%E6%97%A5%E8%B5%84%E8%AE%AF.pdf)
+
+### 美国加征关税，但高库存或抑制进口、令上半年伦铜承压
+來源: WallstreetCN (Global) | 日期: 2027-01-01 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%BE%8E%E5%9B%BD%E5%8A%A0%E5%BE%81%E5%85%B3%E7%A8%8E%EF%BC%8C%E4%BD%86%E9%AB%98%E5%BA%93%E5%AD%98%E6%88%96%E6%8A%91%E5%88%B6%E8%BF%9B%E5%8F%A3%E3%80%81%E4%BB%A4%E4%B8%8A%E5%8D%8A%E5%B9%B4%E4%BC%A6%E9%93%9C%E6%89%BF%E5%8E%8B.pdf)
+
+### 从“开门红”到“关门黑”！AI交易退潮，对冲基金或迎2022年以来最差年份
+來源: WallstreetCN (Global) | 日期: 2027-01-01 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E4%BB%8E%E2%80%9C%E5%BC%80%E9%97%A8%E7%BA%A2%E2%80%9D%E5%88%B0%E2%80%9C%E5%85%B3%E9%97%A8%E9%BB%91%E2%80%9D%EF%BC%81AI%E4%BA%A4%E6%98%93%E9%80%80%E6%BD%AE%EF%BC%8C%E5%AF%B9%E5%86%B2%E5%9F%BA%E9%87%91%E6%88%96%E8%BF%8E2022%E5%B9%B4%E4%BB%A5%E6%9D%A5%E6%9C%80%E5%B7%AE%E5%B9%B4%E4%BB%BD.pdf)
+
+### 全球主权基金2026年减配美国，加码亚洲市场，对华投资翻四倍
+來源: WallstreetCN (Global) | 日期: 2027-01-01 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%85%A8%E7%90%83%E4%B8%BB%E6%9D%83%E5%9F%BA%E9%87%912026%E5%B9%B4%E5%87%8F%E9%85%8D%E7%BE%8E%E5%9B%BD%EF%BC%8C%E5%8A%A0%E7%A0%81%E4%BA%9A%E6%B4%B2%E5%B8%82%E5%9C%BA%EF%BC%8C%E5%AF%B9%E5%8D%8E%E6%8A%95%E8%B5%84%E7%BF%BB%E5%9B%9B%E5%80%8D.pdf)
+
+### 2026年造车新势力交付成绩单：零跑超100万辆摘销冠，鸿蒙智行超47万辆，小鹏超45万辆，小米超43万辆，理想超40万辆
+來源: WallstreetCN (Global) | 日期: 2027-01-01 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2026%E5%B9%B4%E9%80%A0%E8%BD%A6%E6%96%B0%E5%8A%BF%E5%8A%9B%E4%BA%A4%E4%BB%98%E6%88%90%E7%BB%A9%E5%8D%95%EF%BC%9A%E9%9B%B6%E8%B7%91%E8%B6%85100%E4%B8%87%E8%BE%86%E6%91%98%E9%94%80%E5%86%A0%EF%BC%8C%E9%B8%BF%E8%92%99%E6%99%BA%E8%A1%8C%E8%B6%8547%E4%B8%87%E8%BE%86%EF%BC%8C%E5%B0%8F%E9%B9%8F%E8%B6%8545%E4%B8%87%E8%BE%86%EF%BC%8C%E5%B0%8F%E7%B1%B3%E8%B6%8543%E4%B8%87%E8%BE%86%EF%BC%8C%E7%90%86%E6%83%B3%E8%B6%8540%E4%B8%87%E8%BE%86.pdf)
+
+### 2027年资本市场：关注“预期差”
+來源: WallstreetCN (Global) | 日期: 2027-01-01 | 頁數: 10 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2027%E5%B9%B4%E8%B5%84%E6%9C%AC%E5%B8%82%E5%9C%BA%EF%BC%9A%E5%85%B3%E6%B3%A8%E2%80%9C%E9%A2%84%E6%9C%9F%E5%B7%AE%E2%80%9D.pdf)
+
+### 2026年，金银史诗级暴跌
+來源: WallstreetCN (Global) | 日期: 2027-01-01 | 頁數: 4 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2026%E5%B9%B4%EF%BC%8C%E9%87%91%E9%93%B6%E5%8F%B2%E8%AF%97%E7%BA%A7%E6%9A%B4%E8%B7%8C.pdf)
+
+### 一针降价百万！“抗癌针”医保支付新标准落地实施
+來源: WallstreetCN (Global) | 日期: 2027-01-01 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E4%B8%80%E9%92%88%E9%99%8D%E4%BB%B7%E7%99%BE%E4%B8%87%EF%BC%81%E2%80%9C%E6%8A%97%E7%99%8C%E9%92%88%E2%80%9D%E5%8C%BB%E4%BF%9D%E6%94%AF%E4%BB%98%E6%96%B0%E6%A0%87%E5%87%86%E8%90%BD%E5%9C%B0%E5%AE%9E%E6%96%BD.pdf)
+
+### 马斯克Grok 5发布，2.9万个智能体重建曼哈顿，科技投资人：Grok已跻身"AI四强"
+來源: WallstreetCN (Global) | 日期: 2027-01-01 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E9%A9%AC%E6%96%AF%E5%85%8BGrok%205%E5%8F%91%E5%B8%83%EF%BC%8C2.9%E4%B8%87%E4%B8%AA%E6%99%BA%E8%83%BD%E4%BD%93%E9%87%8D%E5%BB%BA%E6%9B%BC%E5%93%88%E9%A1%BF%EF%BC%8C%E7%A7%91%E6%8A%80%E6%8A%95%E8%B5%84%E4%BA%BA%EF%BC%9AGrok%E5%B7%B2%E8%B7%BB%E8%BA%AB_AI%E5%9B%9B%E5%BC%BA_.pdf)
+
+### 韩国12月出口翻倍，芯片贡献近四分之三增量
+來源: WallstreetCN (Global) | 日期: 2027-01-01 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E9%9F%A9%E5%9B%BD12%E6%9C%88%E5%87%BA%E5%8F%A3%E7%BF%BB%E5%80%8D%EF%BC%8C%E8%8A%AF%E7%89%87%E8%B4%A1%E7%8C%AE%E8%BF%91%E5%9B%9B%E5%88%86%E4%B9%8B%E4%B8%89%E5%A2%9E%E9%87%8F.pdf)
+
+### 跌宕起伏的2026--一文回顾过去12个月海外市场发生了什么？
+來源: WallstreetCN (Global) | 日期: 2027-01-01 | 頁數: 17 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E8%B7%8C%E5%AE%95%E8%B5%B7%E4%BC%8F%E7%9A%842026--%E4%B8%80%E6%96%87%E5%9B%9E%E9%A1%BE%E8%BF%87%E5%8E%BB12%E4%B8%AA%E6%9C%88%E6%B5%B7%E5%A4%96%E5%B8%82%E5%9C%BA%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88%EF%BC%9F.pdf)
+
+### Anthropic工程主管道歉：承认隐私处理失误，正在审查数据收集做法
+來源: WallstreetCN (Global) | 日期: 2027-01-01 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Anthropic%E5%B7%A5%E7%A8%8B%E4%B8%BB%E7%AE%A1%E9%81%93%E6%AD%89%EF%BC%9A%E6%89%BF%E8%AE%A4%E9%9A%90%E7%A7%81%E5%A4%84%E7%90%86%E5%A4%B1%E8%AF%AF%EF%BC%8C%E6%AD%A3%E5%9C%A8%E5%AE%A1%E6%9F%A5%E6%95%B0%E6%8D%AE%E6%94%B6%E9%9B%86%E5%81%9A%E6%B3%95.pdf)
+
+### 特斯拉亮出第三代“擎天柱”，全程自主无遥控、手部灵巧丝滑，网友：“真实得像在骗人”
+來源: WallstreetCN (Global) | 日期: 2027-01-01 | 頁數: 9 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%89%B9%E6%96%AF%E6%8B%89%E4%BA%AE%E5%87%BA%E7%AC%AC%E4%B8%89%E4%BB%A3%E2%80%9C%E6%93%8E%E5%A4%A9%E6%9F%B1%E2%80%9D%EF%BC%8C%E5%85%A8%E7%A8%8B%E8%87%AA%E4%B8%BB%E6%97%A0%E9%81%A5%E6%8E%A7%E3%80%81%E6%89%8B%E9%83%A8%E7%81%B5%E5%B7%A7%E4%B8%9D%E6%BB%91%EF%BC%8C%E7%BD%91%E5%8F%8B%EF%BC%9A%E2%80%9C%E7%9C%9F%E5%AE%9E%E5%BE%97%E5%83%8F%E5%9C%A8%E9%AA%97%E4%BA%BA%E2%80%9D.pdf)
+
+### 年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！
+來源: WallstreetCN (Global) | 日期: 2027-01-01 | 頁數: 12 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%B9%B4%E7%BB%88%E7%A4%BC%E9%81%87%EF%BC%8C%E9%80%81%E7%A4%BC%E9%A6%96%E9%80%89%E4%B8%A8%E8%BF%8E%E6%8E%A52027%EF%BC%8C%E4%B8%BA%E6%96%B0%E7%9A%84%E4%B8%80%E5%B9%B4%E7%95%99%E4%B8%80%E4%B8%AA%E8%A7%81%E9%97%BB%E5%8E%86%E7%9A%84%E4%BD%8D%E7%BD%AE%EF%BC%81.pdf)
+
+### 四连涨强势收官！美元2026年涨超9%，创2015年来最强年度表现
+來源: WallstreetCN (Global) | 日期: 2027-01-01 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%9B%9B%E8%BF%9E%E6%B6%A8%E5%BC%BA%E5%8A%BF%E6%94%B6%E5%AE%98%EF%BC%81%E7%BE%8E%E5%85%832026%E5%B9%B4%E6%B6%A8%E8%B6%859%25%EF%BC%8C%E5%88%9B2015%E5%B9%B4%E6%9D%A5%E6%9C%80%E5%BC%BA%E5%B9%B4%E5%BA%A6%E8%A1%A8%E7%8E%B0.pdf)
+
+### 存储“年末翻车”：DDR5合约价跌近10%，NAND两个月挫逾20%
+來源: WallstreetCN (Global) | 日期: 2027-01-01 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%AD%98%E5%82%A8%E2%80%9C%E5%B9%B4%E6%9C%AB%E7%BF%BB%E8%BD%A6%E2%80%9D%EF%BC%9ADDR5%E5%90%88%E7%BA%A6%E4%BB%B7%E8%B7%8C%E8%BF%9110%25%EF%BC%8CNAND%E4%B8%A4%E4%B8%AA%E6%9C%88%E6%8C%AB%E9%80%BE20%25.pdf)
+
+### 断返佣、堵黑市，电车八年旧账集中到期
+來源: WallstreetCN (Global) | 日期: 2027-01-01 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E6%96%AD%E8%BF%94%E4%BD%A3%E3%80%81%E5%A0%B5%E9%BB%91%E5%B8%82%EF%BC%8C%E7%94%B5%E8%BD%A6%E5%85%AB%E5%B9%B4%E6%97%A7%E8%B4%A6%E9%9B%86%E4%B8%AD%E5%88%B0%E6%9C%9F.pdf)
+
+### 广州中院裁定：恒大地产集团破产
+來源: WallstreetCN (Global) | 日期: 2027-01-01 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%B9%BF%E5%B7%9E%E4%B8%AD%E9%99%A2%E8%A3%81%E5%AE%9A%EF%BC%9A%E6%81%92%E5%A4%A7%E5%9C%B0%E4%BA%A7%E9%9B%86%E5%9B%A2%E7%A0%B4%E4%BA%A7.pdf)
+
+### 美债年末大抛售，10年期收益率逼近5.2%，创1999年来最高年终水平
+來源: WallstreetCN (Global) | 日期: 2027-01-01 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%BE%8E%E5%80%BA%E5%B9%B4%E6%9C%AB%E5%A4%A7%E6%8A%9B%E5%94%AE%EF%BC%8C10%E5%B9%B4%E6%9C%9F%E6%94%B6%E7%9B%8A%E7%8E%87%E9%80%BC%E8%BF%915.2%25%EF%BC%8C%E5%88%9B1999%E5%B9%B4%E6%9D%A5%E6%9C%80%E9%AB%98%E5%B9%B4%E7%BB%88%E6%B0%B4%E5%B9%B3.pdf)
+
+### 博道基金董事长莫泰山：A股权益投资将重回阿尔法时代
+來源: WallstreetCN (Global) | 日期: 2027-01-01 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%8D%9A%E9%81%93%E5%9F%BA%E9%87%91%E8%91%A3%E4%BA%8B%E9%95%BF%E8%8E%AB%E6%B3%B0%E5%B1%B1%EF%BC%9AA%E8%82%A1%E6%9D%83%E7%9B%8A%E6%8A%95%E8%B5%84%E5%B0%86%E9%87%8D%E5%9B%9E%E9%98%BF%E5%B0%94%E6%B3%95%E6%97%B6%E4%BB%A3.pdf)
 
 ### Housing sentiment lifts but fewer planning to transact (2027-01-01)
 來源: Westpac IQ | 日期: 2027-01-01 | 頁數: 6 頁
@@ -183,6 +847,10 @@
 ### What's the likelihood of RBNZ FX intervention? (2027-01-01)
 來源: Westpac IQ | 日期: 2027-01-01 | 頁數: 12 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/What%27s%20the%20likelihood%20of%20RBNZ%20FX%20intervention_%20%282027-01-01%29.pdf)
+
+### US copper tariffs deepen global supply divide
+來源: ING Think | 日期: 2026-12-31 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/US%20copper%20tariffs%20deepen%20global%20supply%20divide.pdf)
 
 ### 2026年12月31日國泰世華投資研究報告
 來源: Cathay | 日期: 2026-12-31 | 頁數: 20 頁
@@ -400,10 +1068,6 @@
 來源: WallstreetCN (Global) | 日期: 2026-12-31 | 頁數: 4 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2026%E5%B9%B4%EF%BC%8C%E4%BB%A5%E9%93%9C%E5%BC%80%E5%A7%8B%EF%BC%8C%E4%BB%A5%E9%93%9C%E7%BB%93%E6%9D%9F%E2%80%94%E2%80%94%E5%AE%8C%E5%85%A8%E8%B6%85%E9%A2%84%E6%9C%9F%E7%9A%84%E9%93%9C%E5%85%B3%E7%A8%8E.pdf)
 
-### 年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！
-來源: WallstreetCN (Global) | 日期: 2026-12-31 | 頁數: 12 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%B9%B4%E7%BB%88%E7%A4%BC%E9%81%87%EF%BC%8C%E9%80%81%E7%A4%BC%E9%A6%96%E9%80%89%E4%B8%A8%E8%BF%8E%E6%8E%A52027%EF%BC%8C%E4%B8%BA%E6%96%B0%E7%9A%84%E4%B8%80%E5%B9%B4%E7%95%99%E4%B8%80%E4%B8%AA%E8%A7%81%E9%97%BB%E5%8E%86%E7%9A%84%E4%BD%8D%E7%BD%AE%EF%BC%81.pdf)
-
 ### 腾讯发布新年全员信：所有核心业务站上AI前线，开启新一轮创业
 來源: WallstreetCN (Global) | 日期: 2026-12-31 | 頁數: 4 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E8%85%BE%E8%AE%AF%E5%8F%91%E5%B8%83%E6%96%B0%E5%B9%B4%E5%85%A8%E5%91%98%E4%BF%A1%EF%BC%9A%E6%89%80%E6%9C%89%E6%A0%B8%E5%BF%83%E4%B8%9A%E5%8A%A1%E7%AB%99%E4%B8%8AAI%E5%89%8D%E7%BA%BF%EF%BC%8C%E5%BC%80%E5%90%AF%E6%96%B0%E4%B8%80%E8%BD%AE%E5%88%9B%E4%B8%9A.pdf)
@@ -516,34 +1180,6 @@
 來源: Fubon | 日期: 2026-12-30 | 頁數: 4 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E4%B8%BB%E8%A6%81%E7%94%A2%E6%A5%AD%E7%B8%BD%E8%A9%95%EF%BC%9A%E5%88%86%E6%95%A3%E9%85%8D%E7%BD%AE%E8%BF%8E%E8%BC%AA%E5%8B%95.pdf)
 
-### 【摩根士丹利】：2027年北美大型銀行展望：成長但放緩，產業評等降至中立
-來源: line報告備份 | 日期: 2026-12-30 | 頁數: 91 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E6%91%A9%E6%A0%B9%E5%A3%AB%E4%B8%B9%E5%88%A9%E3%80%91%EF%BC%9A2027%E5%B9%B4%E5%8C%97%E7%BE%8E%E5%A4%A7%E5%9E%8B%E9%8A%80%E8%A1%8C%E5%B1%95%E6%9C%9B%EF%BC%9A%E6%88%90%E9%95%B7%E4%BD%86%E6%94%BE%E7%B7%A9%EF%BC%8C%E7%94%A2%E6%A5%AD%E8%A9%95%E7%AD%89%E9%99%8D%E8%87%B3%E4%B8%AD%E7%AB%8B.pdf)
-
-### 【摩根士丹利】：台積電4Q26財報與2027年財測前瞻：資本支出不減速，重申優於大盤
-來源: line報告備份 | 日期: 2026-12-30 | 頁數: 18 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E6%91%A9%E6%A0%B9%E5%A3%AB%E4%B8%B9%E5%88%A9%E3%80%91%EF%BC%9A%E5%8F%B0%E7%A9%8D%E9%9B%BB4Q26%E8%B2%A1%E5%A0%B1%E8%88%872027%E5%B9%B4%E8%B2%A1%E6%B8%AC%E5%89%8D%E7%9E%BB%EF%BC%9A%E8%B3%87%E6%9C%AC%E6%94%AF%E5%87%BA%E4%B8%8D%E6%B8%9B%E9%80%9F%EF%BC%8C%E9%87%8D%E7%94%B3%E5%84%AA%E6%96%BC%E5%A4%A7%E7%9B%A4.pdf)
-
-### 【瑞銀】：中國經濟展望：2026年數據走強，AI與石油兩大產業撐盤
-來源: line報告備份 | 日期: 2026-12-30 | 頁數: 9 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E7%91%9E%E9%8A%80%E3%80%91%EF%BC%9A%E4%B8%AD%E5%9C%8B%E7%B6%93%E6%BF%9F%E5%B1%95%E6%9C%9B%EF%BC%9A2026%E5%B9%B4%E6%95%B8%E6%93%9A%E8%B5%B0%E5%BC%B7%EF%BC%8CAI%E8%88%87%E7%9F%B3%E6%B2%B9%E5%85%A9%E5%A4%A7%E7%94%A2%E6%A5%AD%E6%92%90%E7%9B%A4.pdf)
-
-### 【資誠】：2026年全球AI就業晴雨表：AI時代就業的兩種未來
-來源: line報告備份 | 日期: 2026-12-30 | 頁數: 26 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E8%B3%87%E8%AA%A0%E3%80%91%EF%BC%9A2026%E5%B9%B4%E5%85%A8%E7%90%83AI%E5%B0%B1%E6%A5%AD%E6%99%B4%E9%9B%A8%E8%A1%A8%EF%BC%9AAI%E6%99%82%E4%BB%A3%E5%B0%B1%E6%A5%AD%E7%9A%84%E5%85%A9%E7%A8%AE%E6%9C%AA%E4%BE%86.pdf)
-
-### 【高盛】：全球經濟指標更新：2026年全球成長2.8%，無懼伊朗戰事展現韌性
-來源: line報告備份 | 日期: 2026-12-30 | 頁數: 30 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E9%AB%98%E7%9B%9B%E3%80%91%EF%BC%9A%E5%85%A8%E7%90%83%E7%B6%93%E6%BF%9F%E6%8C%87%E6%A8%99%E6%9B%B4%E6%96%B0%EF%BC%9A2026%E5%B9%B4%E5%85%A8%E7%90%83%E6%88%90%E9%95%B72.8%25%EF%BC%8C%E7%84%A1%E6%87%BC%E4%BC%8A%E6%9C%97%E6%88%B0%E4%BA%8B%E5%B1%95%E7%8F%BE%E9%9F%8C%E6%80%A7.pdf)
-
-### 【高盛】：圖解2026年中國經濟：油價與AI主導，出口再超預期
-來源: line報告備份 | 日期: 2026-12-30 | 頁數: 13 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E9%AB%98%E7%9B%9B%E3%80%91%EF%BC%9A%E5%9C%96%E8%A7%A32026%E5%B9%B4%E4%B8%AD%E5%9C%8B%E7%B6%93%E6%BF%9F%EF%BC%9A%E6%B2%B9%E5%83%B9%E8%88%87AI%E4%B8%BB%E5%B0%8E%EF%BC%8C%E5%87%BA%E5%8F%A3%E5%86%8D%E8%B6%85%E9%A0%90%E6%9C%9F.pdf)
-
-### 【高盛】：美國經濟分析：2027年十大問題，GDP成長約2%、可望避開衰退
-來源: line報告備份 | 日期: 2026-12-30 | 頁數: 18 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E9%AB%98%E7%9B%9B%E3%80%91%EF%BC%9A%E7%BE%8E%E5%9C%8B%E7%B6%93%E6%BF%9F%E5%88%86%E6%9E%90%EF%BC%9A2027%E5%B9%B4%E5%8D%81%E5%A4%A7%E5%95%8F%E9%A1%8C%EF%BC%8CGDP%E6%88%90%E9%95%B7%E7%B4%842%25%E3%80%81%E5%8F%AF%E6%9C%9B%E9%81%BF%E9%96%8B%E8%A1%B0%E9%80%80.pdf)
-
 ### 全球十大財經事件｜2026/12/31 07:50（台灣時間）
 來源: researchmail轉寄 | 日期: 2026-12-30 | 頁數: 9 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%85%A8%E7%90%83%E5%8D%81%E5%A4%A7%E8%B2%A1%E7%B6%93%E4%BA%8B%E4%BB%B6%EF%BD%9C2026_12_31%2007_50%EF%BC%88%E5%8F%B0%E7%81%A3%E6%99%82%E9%96%93%EF%BC%89.pdf)
@@ -619,74 +1255,6 @@
 ### AI攻击升级、全球银行业加紧网安防御，欧洲多行限制线上服务，中国协会敦促全面排查风险隐患
 來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 2 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/AI%E6%94%BB%E5%87%BB%E5%8D%87%E7%BA%A7%E3%80%81%E5%85%A8%E7%90%83%E9%93%B6%E8%A1%8C%E4%B8%9A%E5%8A%A0%E7%B4%A7%E7%BD%91%E5%AE%89%E9%98%B2%E5%BE%A1%EF%BC%8C%E6%AC%A7%E6%B4%B2%E5%A4%9A%E8%A1%8C%E9%99%90%E5%88%B6%E7%BA%BF%E4%B8%8A%E6%9C%8D%E5%8A%A1%EF%BC%8C%E4%B8%AD%E5%9B%BD%E5%8D%8F%E4%BC%9A%E6%95%A6%E4%BF%83%E5%85%A8%E9%9D%A2%E6%8E%92%E6%9F%A5%E9%A3%8E%E9%99%A9%E9%9A%90%E6%82%A3.pdf)
-
-### 96岁索罗斯重组家族办公室，重启名震华尔街的“量子”之名，儿子将获得直接监督权
-來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 2 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/96%E5%B2%81%E7%B4%A2%E7%BD%97%E6%96%AF%E9%87%8D%E7%BB%84%E5%AE%B6%E6%97%8F%E5%8A%9E%E5%85%AC%E5%AE%A4%EF%BC%8C%E9%87%8D%E5%90%AF%E5%90%8D%E9%9C%87%E5%8D%8E%E5%B0%94%E8%A1%97%E7%9A%84%E2%80%9C%E9%87%8F%E5%AD%90%E2%80%9D%E4%B9%8B%E5%90%8D%EF%BC%8C%E5%84%BF%E5%AD%90%E5%B0%86%E8%8E%B7%E5%BE%97%E7%9B%B4%E6%8E%A5%E7%9B%91%E7%9D%A3%E6%9D%83.pdf)
-
-### AI故事降温、合并SpaceX落空，特斯拉股价今年跌12%
-來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 3 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/AI%E6%95%85%E4%BA%8B%E9%99%8D%E6%B8%A9%E3%80%81%E5%90%88%E5%B9%B6SpaceX%E8%90%BD%E7%A9%BA%EF%BC%8C%E7%89%B9%E6%96%AF%E6%8B%89%E8%82%A1%E4%BB%B7%E4%BB%8A%E5%B9%B4%E8%B7%8C12%25.pdf)
-
-### 国内金饰零售价跌破每克1100元关口，一个月降近100元
-來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 1 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%9B%BD%E5%86%85%E9%87%91%E9%A5%B0%E9%9B%B6%E5%94%AE%E4%BB%B7%E8%B7%8C%E7%A0%B4%E6%AF%8F%E5%85%8B1100%E5%85%83%E5%85%B3%E5%8F%A3%EF%BC%8C%E4%B8%80%E4%B8%AA%E6%9C%88%E9%99%8D%E8%BF%91100%E5%85%83.pdf)
-
-### 芯片繁荣没传导给老百姓！野村：消费恐连缩两季，韩国Q4 GDP增速或归零
-來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 3 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E8%8A%AF%E7%89%87%E7%B9%81%E8%8D%A3%E6%B2%A1%E4%BC%A0%E5%AF%BC%E7%BB%99%E8%80%81%E7%99%BE%E5%A7%93%EF%BC%81%E9%87%8E%E6%9D%91%EF%BC%9A%E6%B6%88%E8%B4%B9%E6%81%90%E8%BF%9E%E7%BC%A9%E4%B8%A4%E5%AD%A3%EF%BC%8C%E9%9F%A9%E5%9B%BDQ4%20GDP%E5%A2%9E%E9%80%9F%E6%88%96%E5%BD%92%E9%9B%B6.pdf)
-
-### 刚删掉“秘密扫描器”又被扒出俩！Claude桌面端再曝隐藏追踪工具，其中一个可远程触发
-來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 4 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%88%9A%E5%88%A0%E6%8E%89%E2%80%9C%E7%A7%98%E5%AF%86%E6%89%AB%E6%8F%8F%E5%99%A8%E2%80%9D%E5%8F%88%E8%A2%AB%E6%89%92%E5%87%BA%E4%BF%A9%EF%BC%81Claude%E6%A1%8C%E9%9D%A2%E7%AB%AF%E5%86%8D%E6%9B%9D%E9%9A%90%E8%97%8F%E8%BF%BD%E8%B8%AA%E5%B7%A5%E5%85%B7%EF%BC%8C%E5%85%B6%E4%B8%AD%E4%B8%80%E4%B8%AA%E5%8F%AF%E8%BF%9C%E7%A8%8B%E8%A7%A6%E5%8F%91.pdf)
-
-### 西半球资源大洗牌，继委内瑞拉石油后，古巴50万吨钴矿成特朗普新目标？
-來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 3 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E8%A5%BF%E5%8D%8A%E7%90%83%E8%B5%84%E6%BA%90%E5%A4%A7%E6%B4%97%E7%89%8C%EF%BC%8C%E7%BB%A7%E5%A7%94%E5%86%85%E7%91%9E%E6%8B%89%E7%9F%B3%E6%B2%B9%E5%90%8E%EF%BC%8C%E5%8F%A4%E5%B7%B450%E4%B8%87%E5%90%A8%E9%92%B4%E7%9F%BF%E6%88%90%E7%89%B9%E6%9C%97%E6%99%AE%E6%96%B0%E7%9B%AE%E6%A0%87%EF%BC%9F.pdf)
-
-### 量子加密技术再获验证！Quantum X Labs完成第二次硬件实验，盘前涨超5%
-來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 3 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E9%87%8F%E5%AD%90%E5%8A%A0%E5%AF%86%E6%8A%80%E6%9C%AF%E5%86%8D%E8%8E%B7%E9%AA%8C%E8%AF%81%EF%BC%81Quantum%20X%20Labs%E5%AE%8C%E6%88%90%E7%AC%AC%E4%BA%8C%E6%AC%A1%E7%A1%AC%E4%BB%B6%E5%AE%9E%E9%AA%8C%EF%BC%8C%E7%9B%98%E5%89%8D%E6%B6%A8%E8%B6%855%25.pdf)
-
-### 玉渊谭天：智谱等国产大模型企业正在推进国产芯片适配工作 近期就会有好消息发布
-來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 7 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%8E%89%E6%B8%8A%E8%B0%AD%E5%A4%A9%EF%BC%9A%E6%99%BA%E8%B0%B1%E7%AD%89%E5%9B%BD%E4%BA%A7%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%BC%81%E4%B8%9A%E6%AD%A3%E5%9C%A8%E6%8E%A8%E8%BF%9B%E5%9B%BD%E4%BA%A7%E8%8A%AF%E7%89%87%E9%80%82%E9%85%8D%E5%B7%A5%E4%BD%9C%20%E8%BF%91%E6%9C%9F%E5%B0%B1%E4%BC%9A%E6%9C%89%E5%A5%BD%E6%B6%88%E6%81%AF%E5%8F%91%E5%B8%83.pdf)
-
-### 美联储会议纪要今夜揭晓，10年期美债收益率逼近5.1%关口，1月加息概率接近90%
-來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 2 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%BE%8E%E8%81%94%E5%82%A8%E4%BC%9A%E8%AE%AE%E7%BA%AA%E8%A6%81%E4%BB%8A%E5%A4%9C%E6%8F%AD%E6%99%93%EF%BC%8C10%E5%B9%B4%E6%9C%9F%E7%BE%8E%E5%80%BA%E6%94%B6%E7%9B%8A%E7%8E%87%E9%80%BC%E8%BF%915.1%25%E5%85%B3%E5%8F%A3%EF%BC%8C1%E6%9C%88%E5%8A%A0%E6%81%AF%E6%A6%82%E7%8E%87%E6%8E%A5%E8%BF%9190%25.pdf)
-
-### AI狂奔的2026年：从冲击就业到颠覆网络安全，2027年风险还将升级？
-來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 3 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/AI%E7%8B%82%E5%A5%94%E7%9A%842026%E5%B9%B4%EF%BC%9A%E4%BB%8E%E5%86%B2%E5%87%BB%E5%B0%B1%E4%B8%9A%E5%88%B0%E9%A2%A0%E8%A6%86%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%EF%BC%8C2027%E5%B9%B4%E9%A3%8E%E9%99%A9%E8%BF%98%E5%B0%86%E5%8D%87%E7%BA%A7%EF%BC%9F.pdf)
-
-### 银行持债超116万亿元，低利率下的再投资难题
-來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 1 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E9%93%B6%E8%A1%8C%E6%8C%81%E5%80%BA%E8%B6%85116%E4%B8%87%E4%BA%BF%E5%85%83%EF%BC%8C%E4%BD%8E%E5%88%A9%E7%8E%87%E4%B8%8B%E7%9A%84%E5%86%8D%E6%8A%95%E8%B5%84%E9%9A%BE%E9%A2%98.pdf)
-
-### AI敲响全球加密系统警钟！后量子密码迁移潮来袭，咨询公司订单激增
-來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 3 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/AI%E6%95%B2%E5%93%8D%E5%85%A8%E7%90%83%E5%8A%A0%E5%AF%86%E7%B3%BB%E7%BB%9F%E8%AD%A6%E9%92%9F%EF%BC%81%E5%90%8E%E9%87%8F%E5%AD%90%E5%AF%86%E7%A0%81%E8%BF%81%E7%A7%BB%E6%BD%AE%E6%9D%A5%E8%A2%AD%EF%BC%8C%E5%92%A8%E8%AF%A2%E5%85%AC%E5%8F%B8%E8%AE%A2%E5%8D%95%E6%BF%80%E5%A2%9E.pdf)
-
-### 外卖补贴“十条”落地！禁止长期大额补贴，不得让商家骑手承担补贴成本
-來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 3 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%A4%96%E5%8D%96%E8%A1%A5%E8%B4%B4%E2%80%9C%E5%8D%81%E6%9D%A1%E2%80%9D%E8%90%BD%E5%9C%B0%EF%BC%81%E7%A6%81%E6%AD%A2%E9%95%BF%E6%9C%9F%E5%A4%A7%E9%A2%9D%E8%A1%A5%E8%B4%B4%EF%BC%8C%E4%B8%8D%E5%BE%97%E8%AE%A9%E5%95%86%E5%AE%B6%E9%AA%91%E6%89%8B%E6%89%BF%E6%8B%85%E8%A1%A5%E8%B4%B4%E6%88%90%E6%9C%AC.pdf)
-
-### 美军突袭委内瑞拉、中东战火冲击全球能源市场、美联储重启加息……一文盘点2026年全球十大宏观事件
-來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 9 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%BE%8E%E5%86%9B%E7%AA%81%E8%A2%AD%E5%A7%94%E5%86%85%E7%91%9E%E6%8B%89%E3%80%81%E4%B8%AD%E4%B8%9C%E6%88%98%E7%81%AB%E5%86%B2%E5%87%BB%E5%85%A8%E7%90%83%E8%83%BD%E6%BA%90%E5%B8%82%E5%9C%BA%E3%80%81%E7%BE%8E%E8%81%94%E5%82%A8%E9%87%8D%E5%90%AF%E5%8A%A0%E6%81%AF%E2%80%A6%E2%80%A6%E4%B8%80%E6%96%87%E7%9B%98%E7%82%B92026%E5%B9%B4%E5%85%A8%E7%90%83%E5%8D%81%E5%A4%A7%E5%AE%8F%E8%A7%82%E4%BA%8B%E4%BB%B6.pdf)
-
-### AI焦虑笼罩传媒行业！美股传媒娱乐指数今年跌4.6%，创2022年以来最差表现
-來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 3 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/AI%E7%84%A6%E8%99%91%E7%AC%BC%E7%BD%A9%E4%BC%A0%E5%AA%92%E8%A1%8C%E4%B8%9A%EF%BC%81%E7%BE%8E%E8%82%A1%E4%BC%A0%E5%AA%92%E5%A8%B1%E4%B9%90%E6%8C%87%E6%95%B0%E4%BB%8A%E5%B9%B4%E8%B7%8C4.6%25%EF%BC%8C%E5%88%9B2022%E5%B9%B4%E4%BB%A5%E6%9D%A5%E6%9C%80%E5%B7%AE%E8%A1%A8%E7%8E%B0.pdf)
-
-### 美媒爆：特朗普仍考虑未来几周恢复对伊朗军事行动
-來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 2 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%BE%8E%E5%AA%92%E7%88%86%EF%BC%9A%E7%89%B9%E6%9C%97%E6%99%AE%E4%BB%8D%E8%80%83%E8%99%91%E6%9C%AA%E6%9D%A5%E5%87%A0%E5%91%A8%E6%81%A2%E5%A4%8D%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8.pdf)
-
-### 特朗普连发5张图谈古巴局势，称“古巴行情”创造买入机会，搬出马杜罗被捕、袭击伊朗行动事件后上涨数据类比
-來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 2 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%89%B9%E6%9C%97%E6%99%AE%E8%BF%9E%E5%8F%915%E5%BC%A0%E5%9B%BE%E8%B0%88%E5%8F%A4%E5%B7%B4%E5%B1%80%E5%8A%BF%EF%BC%8C%E7%A7%B0%E2%80%9C%E5%8F%A4%E5%B7%B4%E8%A1%8C%E6%83%85%E2%80%9D%E5%88%9B%E9%80%A0%E4%B9%B0%E5%85%A5%E6%9C%BA%E4%BC%9A%EF%BC%8C%E6%90%AC%E5%87%BA%E9%A9%AC%E6%9D%9C%E7%BD%97%E8%A2%AB%E6%8D%95%E3%80%81%E8%A2%AD%E5%87%BB%E4%BC%8A%E6%9C%97%E8%A1%8C%E5%8A%A8%E4%BA%8B%E4%BB%B6%E5%90%8E%E4%B8%8A%E6%B6%A8%E6%95%B0%E6%8D%AE%E7%B1%BB%E6%AF%94.pdf)
 
 ### 2027年宏观经济及资产配置展望：均衡回归中迈向复苏
 來源: 东海证券 | 日期: 2026-12-29 | 頁數: 45 頁
@@ -844,14 +1412,6 @@
 來源: 民银证券 | 日期: 2026-12-28 | 頁數: 17 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E6%B5%B7%E5%A4%96%E5%AE%8F%E8%A7%82%E5%91%A8%E6%8A%A5%EF%BC%882026%E5%B9%B4%E7%AC%AC49%E6%9C%9F%EF%BC%89%EF%BC%9A2027%E5%B9%B4%E5%85%A8%E7%90%83%E7%BB%8F%E6%B5%8E%E5%B0%86%E9%9D%A2%E4%B8%B4%E5%93%AA%E4%BA%9B%E9%87%8D%E5%A4%A7%E9%A3%8E%E9%99%A9.pdf)
 
-### 宏观周度报告：海外偏好回暖 国内继续承压
-來源: 中粮期货 | 日期: 2026-12-28 | 頁數: 22 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%AE%8F%E8%A7%82%E5%91%A8%E5%BA%A6%E6%8A%A5%E5%91%8A%EF%BC%9A%E6%B5%B7%E5%A4%96%E5%81%8F%E5%A5%BD%E5%9B%9E%E6%9A%96%20%E5%9B%BD%E5%86%85%E7%BB%A7%E7%BB%AD%E6%89%BF%E5%8E%8B.pdf)
-
-### 2026新加坡宏观经济评论报告合辑
-來源: 新加坡金管局 | 日期: 2026-12-28 | 頁數: 127 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2026%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%AE%8F%E8%A7%82%E7%BB%8F%E6%B5%8E%E8%AF%84%E8%AE%BA%E6%8A%A5%E5%91%8A%E5%90%88%E8%BE%91.pdf)
-
 ### 匯率市場總評：美元將洋洋得意
 來源: Fubon | 日期: 2026-12-28 | 頁數: 5 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%8C%AF%E7%8E%87%E5%B8%82%E5%A0%B4%E7%B8%BD%E8%A9%95%EF%BC%9A%E7%BE%8E%E5%85%83%E5%B0%87%E6%B4%8B%E6%B4%8B%E5%BE%97%E6%84%8F.pdf)
@@ -868,26 +1428,6 @@
 來源: line報告備份 | 日期: 2026-12-28 | 頁數: 13 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/261228_ubs_semi.pdf)
 
-### 3563牧德 元大
-來源: line報告備份 | 日期: 2026-12-28 | 頁數: 16 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/3563%E7%89%A7%E5%BE%B7%20%E5%85%83%E5%A4%A7.pdf)
-
-### 5434崇越 永豐
-來源: line報告備份 | 日期: 2026-12-28 | 頁數: 8 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/5434%E5%B4%87%E8%B6%8A%20%E6%B0%B8%E8%B1%90.pdf)
-
-### 6139亞翔 宏遠
-來源: line報告備份 | 日期: 2026-12-28 | 頁數: 7 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/6139%E4%BA%9E%E7%BF%94%20%E5%AE%8F%E9%81%A0.pdf)
-
-### 6196帆宣 第一金
-來源: line報告備份 | 日期: 2026-12-28 | 頁數: 8 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/6196%E5%B8%86%E5%AE%A3%20%E7%AC%AC%E4%B8%80%E9%87%91.pdf)
-
-### 6472保瑞 玉山
-來源: line報告備份 | 日期: 2026-12-28 | 頁數: 6 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/6472%E4%BF%9D%E7%91%9E%20%E7%8E%89%E5%B1%B1.pdf)
-
 ### 6834天二科技20261228-台新投顧報告
 來源: line報告備份 | 日期: 2026-12-28 | 頁數: 7 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/6834%E5%A4%A9%E4%BA%8C%E7%A7%91%E6%8A%8020261228-%E5%8F%B0%E6%96%B0%E6%8A%95%E9%A1%A7%E5%A0%B1%E5%91%8A.pdf)
@@ -903,70 +1443,6 @@
 ### 【國泰證期研究部】宏捷科(8086 TT)-買進轉中立(+12.7%)-庫存逆風、靜待春暖-20261228
 來源: line報告備份 | 日期: 2026-12-28 | 頁數: 11 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E5%9C%8B%E6%B3%B0%E8%AD%89%E6%9C%9F%E7%A0%94%E7%A9%B6%E9%83%A8%E3%80%91%E5%AE%8F%E6%8D%B7%E7%A7%91%288086%20TT%29-%E8%B2%B7%E9%80%B2%E8%BD%89%E4%B8%AD%E7%AB%8B%28%2B12.7%25%29-%E5%BA%AB%E5%AD%98%E9%80%86%E9%A2%A8%E3%80%81%E9%9D%9C%E5%BE%85%E6%98%A5%E6%9A%96-20261228.pdf)
-
-### 【德意志銀行】：中國網路產業：2027年展望
-來源: line報告備份 | 日期: 2026-12-28 | 頁數: 21 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E5%BE%B7%E6%84%8F%E5%BF%97%E9%8A%80%E8%A1%8C%E3%80%91%EF%BC%9A%E4%B8%AD%E5%9C%8B%E7%B6%B2%E8%B7%AF%E7%94%A2%E6%A5%AD%EF%BC%9A2027%E5%B9%B4%E5%B1%95%E6%9C%9B.pdf)
-
-### 【德意志銀行】：全球汽車回顧：圖解2026年全年
-來源: line報告備份 | 日期: 2026-12-28 | 頁數: 65 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E5%BE%B7%E6%84%8F%E5%BF%97%E9%8A%80%E8%A1%8C%E3%80%91%EF%BC%9A%E5%85%A8%E7%90%83%E6%B1%BD%E8%BB%8A%E5%9B%9E%E9%A1%A7%EF%BC%9A%E5%9C%96%E8%A7%A32026%E5%B9%B4%E5%85%A8%E5%B9%B4.pdf)
-
-### 【摩根士丹利】：2027年北美軟體產業展望：開局坎坷，後市浮現機會
-來源: line報告備份 | 日期: 2026-12-28 | 頁數: 讀取失敗 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E6%91%A9%E6%A0%B9%E5%A3%AB%E4%B8%B9%E5%88%A9%E3%80%91%EF%BC%9A2027%E5%B9%B4%E5%8C%97%E7%BE%8E%E8%BB%9F%E9%AB%94%E7%94%A2%E6%A5%AD%E5%B1%95%E6%9C%9B%EF%BC%9A%E9%96%8B%E5%B1%80%E5%9D%8E%E5%9D%B7%EF%BC%8C%E5%BE%8C%E5%B8%82%E6%B5%AE%E7%8F%BE%E6%A9%9F%E6%9C%83.pdf)
-
-### 【摩根士丹利】：2027年大辯論：來年驅動股市的關鍵議題
-來源: line報告備份 | 日期: 2026-12-28 | 頁數: 77 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E6%91%A9%E6%A0%B9%E5%A3%AB%E4%B8%B9%E5%88%A9%E3%80%91%EF%BC%9A2027%E5%B9%B4%E5%A4%A7%E8%BE%AF%E8%AB%96%EF%BC%9A%E4%BE%86%E5%B9%B4%E9%A9%85%E5%8B%95%E8%82%A1%E5%B8%82%E7%9A%84%E9%97%9C%E9%8D%B5%E8%AD%B0%E9%A1%8C.pdf)
-
-### 【摩根士丹利】：2027年機器人年鑑第1卷：導論、機器人大腦與製造
-來源: line報告備份 | 日期: 2026-12-28 | 頁數: 140 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E6%91%A9%E6%A0%B9%E5%A3%AB%E4%B8%B9%E5%88%A9%E3%80%91%EF%BC%9A2027%E5%B9%B4%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%B9%B4%E9%91%91%E7%AC%AC1%E5%8D%B7%EF%BC%9A%E5%B0%8E%E8%AB%96%E3%80%81%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%A4%A7%E8%85%A6%E8%88%87%E8%A3%BD%E9%80%A0.pdf)
-
-### 【摩根士丹利】：2027年機器人年鑑第2卷：推論雲、無人機與太空
-來源: line報告備份 | 日期: 2026-12-28 | 頁數: 92 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E6%91%A9%E6%A0%B9%E5%A3%AB%E4%B8%B9%E5%88%A9%E3%80%91%EF%BC%9A2027%E5%B9%B4%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%B9%B4%E9%91%91%E7%AC%AC2%E5%8D%B7%EF%BC%9A%E6%8E%A8%E8%AB%96%E9%9B%B2%E3%80%81%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%88%87%E5%A4%AA%E7%A9%BA.pdf)
-
-### 【摩根士丹利】：2027年跨資產估值：市場長期報酬有多少？
-來源: line報告備份 | 日期: 2026-12-28 | 頁數: 32 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E6%91%A9%E6%A0%B9%E5%A3%AB%E4%B8%B9%E5%88%A9%E3%80%91%EF%BC%9A2027%E5%B9%B4%E8%B7%A8%E8%B3%87%E7%94%A2%E4%BC%B0%E5%80%BC%EF%BC%9A%E5%B8%82%E5%A0%B4%E9%95%B7%E6%9C%9F%E5%A0%B1%E9%85%AC%E6%9C%89%E5%A4%9A%E5%B0%91%EF%BC%9F.pdf)
-
-### 【摩根士丹利】：AI回檔展開，機會在哪裡？
-來源: line報告備份 | 日期: 2026-12-28 | 頁數: 25 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E6%91%A9%E6%A0%B9%E5%A3%AB%E4%B8%B9%E5%88%A9%E3%80%91%EF%BC%9AAI%E5%9B%9E%E6%AA%94%E5%B1%95%E9%96%8B%EF%BC%8C%E6%A9%9F%E6%9C%83%E5%9C%A8%E5%93%AA%E8%A3%A1%EF%BC%9F.pdf)
-
-### 【摩根士丹利】：日本量化策略：解析產業動能，超越個股趨勢
-來源: line報告備份 | 日期: 2026-12-28 | 頁數: 47 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E6%91%A9%E6%A0%B9%E5%A3%AB%E4%B8%B9%E5%88%A9%E3%80%91%EF%BC%9A%E6%97%A5%E6%9C%AC%E9%87%8F%E5%8C%96%E7%AD%96%E7%95%A5%EF%BC%9A%E8%A7%A3%E6%9E%90%E7%94%A2%E6%A5%AD%E5%8B%95%E8%83%BD%EF%BC%8C%E8%B6%85%E8%B6%8A%E5%80%8B%E8%82%A1%E8%B6%A8%E5%8B%A2.pdf)
-
-### 【摩根士丹利】：核心顯示業務低迷，先進封裝玻璃瞄準2028年
-來源: line報告備份 | 日期: 2026-12-28 | 頁數: 讀取失敗 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E6%91%A9%E6%A0%B9%E5%A3%AB%E4%B8%B9%E5%88%A9%E3%80%91%EF%BC%9A%E6%A0%B8%E5%BF%83%E9%A1%AF%E7%A4%BA%E6%A5%AD%E5%8B%99%E4%BD%8E%E8%BF%B7%EF%BC%8C%E5%85%88%E9%80%B2%E5%B0%81%E8%A3%9D%E7%8E%BB%E7%92%83%E7%9E%84%E6%BA%962028%E5%B9%B4.pdf)
-
-### 【摩根士丹利】：美國投資等級債展望：2027年轉向均衡配置，聚焦雲端巨頭發債
-來源: line報告備份 | 日期: 2026-12-28 | 頁數: 33 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E6%91%A9%E6%A0%B9%E5%A3%AB%E4%B8%B9%E5%88%A9%E3%80%91%EF%BC%9A%E7%BE%8E%E5%9C%8B%E6%8A%95%E8%B3%87%E7%AD%89%E7%B4%9A%E5%82%B5%E5%B1%95%E6%9C%9B%EF%BC%9A2027%E5%B9%B4%E8%BD%89%E5%90%91%E5%9D%87%E8%A1%A1%E9%85%8D%E7%BD%AE%EF%BC%8C%E8%81%9A%E7%84%A6%E9%9B%B2%E7%AB%AF%E5%B7%A8%E9%A0%AD%E7%99%BC%E5%82%B5.pdf)
-
-### 【摩根士丹利】：量化專題：拆解產業動能，超越個股趨勢
-來源: line報告備份 | 日期: 2026-12-28 | 頁數: 讀取失敗 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E6%91%A9%E6%A0%B9%E5%A3%AB%E4%B8%B9%E5%88%A9%E3%80%91%EF%BC%9A%E9%87%8F%E5%8C%96%E5%B0%88%E9%A1%8C%EF%BC%9A%E6%8B%86%E8%A7%A3%E7%94%A2%E6%A5%AD%E5%8B%95%E8%83%BD%EF%BC%8C%E8%B6%85%E8%B6%8A%E5%80%8B%E8%82%A1%E8%B6%A8%E5%8B%A2.pdf)
-
-### 【摩根大通】：全球市場策略：原油市場動態分析
-來源: line報告備份 | 日期: 2026-12-28 | 頁數: 35 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E6%91%A9%E6%A0%B9%E5%A4%A7%E9%80%9A%E3%80%91%EF%BC%9A%E5%85%A8%E7%90%83%E5%B8%82%E5%A0%B4%E7%AD%96%E7%95%A5%EF%BC%9A%E5%8E%9F%E6%B2%B9%E5%B8%82%E5%A0%B4%E5%8B%95%E6%85%8B%E5%88%86%E6%9E%90.pdf)
-
-### 【美銀證券】：石油產業展望：告別2026年，迎接2027年
-來源: line報告備份 | 日期: 2026-12-28 | 頁數: 36 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E7%BE%8E%E9%8A%80%E8%AD%89%E5%88%B8%E3%80%91%EF%BC%9A%E7%9F%B3%E6%B2%B9%E7%94%A2%E6%A5%AD%E5%B1%95%E6%9C%9B%EF%BC%9A%E5%91%8A%E5%88%A52026%E5%B9%B4%EF%BC%8C%E8%BF%8E%E6%8E%A52027%E5%B9%B4.pdf)
-
-### 【高盛】：IT支出調查：AI投資加速，2027年前景看好
-來源: line報告備份 | 日期: 2026-12-28 | 頁數: 35 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E9%AB%98%E7%9B%9B%E3%80%91%EF%BC%9AIT%E6%94%AF%E5%87%BA%E8%AA%BF%E6%9F%A5%EF%BC%9AAI%E6%8A%95%E8%B3%87%E5%8A%A0%E9%80%9F%EF%BC%8C2027%E5%B9%B4%E5%89%8D%E6%99%AF%E7%9C%8B%E5%A5%BD.pdf)
-
-### 【高盛】：住房與房貸監測：科技股拋售衝擊房市，借鏡過去回檔經驗
-來源: line報告備份 | 日期: 2026-12-28 | 頁數: 34 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%80%90%E9%AB%98%E7%9B%9B%E3%80%91%EF%BC%9A%E4%BD%8F%E6%88%BF%E8%88%87%E6%88%BF%E8%B2%B8%E7%9B%A3%E6%B8%AC%EF%BC%9A%E7%A7%91%E6%8A%80%E8%82%A1%E6%8B%8B%E5%94%AE%E8%A1%9D%E6%93%8A%E6%88%BF%E5%B8%82%EF%BC%8C%E5%80%9F%E9%8F%A1%E9%81%8E%E5%8E%BB%E5%9B%9E%E6%AA%94%E7%B6%93%E9%A9%97.pdf)
 
 ### 亞翔(6139,B_買進)-CTBC261228
 來源: line報告備份 | 日期: 2026-12-28 | 頁數: 13 頁
@@ -1035,38 +1511,6 @@
 ### 20261228/投資週報/晶片出口法案增添變數，但市場反彈動能延續
 來源: Yuanta (投資週報) | 日期: 2026-12-28 | 頁數: 1 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/20261228_%E6%8A%95%E8%B3%87%E9%80%B1%E5%A0%B1_%E6%99%B6%E7%89%87%E5%87%BA%E5%8F%A3%E6%B3%95%E6%A1%88%E5%A2%9E%E6%B7%BB%E8%AE%8A%E6%95%B8%EF%BC%8C%E4%BD%86%E5%B8%82%E5%A0%B4%E5%8F%8D%E5%BD%88%E5%8B%95%E8%83%BD%E5%BB%B6%E7%BA%8C.pdf)
-
-### 1319東陽 永豐
-來源: line報告備份 | 日期: 2026-12-27 | 頁數: 9 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1319%E6%9D%B1%E9%99%BD%20%E6%B0%B8%E8%B1%90.pdf)
-
-### 3563牧德 台新
-來源: line報告備份 | 日期: 2026-12-27 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/3563%E7%89%A7%E5%BE%B7%20%E5%8F%B0%E6%96%B0.pdf)
-
-### 3563牧德 第一金
-來源: line報告備份 | 日期: 2026-12-27 | 頁數: 8 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/3563%E7%89%A7%E5%BE%B7%20%E7%AC%AC%E4%B8%80%E9%87%91.pdf)
-
-### 3689湧德 台新
-來源: line報告備份 | 日期: 2026-12-27 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/3689%E6%B9%A7%E5%BE%B7%20%E5%8F%B0%E6%96%B0.pdf)
-
-### 5388中磊 群益
-來源: line報告備份 | 日期: 2026-12-27 | 頁數: 7 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/5388%E4%B8%AD%E7%A3%8A%20%E7%BE%A4%E7%9B%8A.pdf)
-
-### 5434崇越 宏遠
-來源: line報告備份 | 日期: 2026-12-27 | 頁數: 7 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/5434%E5%B4%87%E8%B6%8A%20%E5%AE%8F%E9%81%A0.pdf)
-
-### 6196帆宣 台新
-來源: line報告備份 | 日期: 2026-12-27 | 頁數: 2 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/6196%E5%B8%86%E5%AE%A3%20%E5%8F%B0%E6%96%B0.pdf)
-
-### 6863永道 台新
-來源: line報告備份 | 日期: 2026-12-27 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/6863%E6%B0%B8%E9%81%93%20%E5%8F%B0%E6%96%B0.pdf)
 
 ### 全球十大財經事件｜2026/12/28 07:50（台灣時間）
 來源: researchmail轉寄 | 日期: 2026-12-27 | 頁數: 9 頁
@@ -1168,17 +1612,9 @@
 來源: Sony FG | 日期: 2026-12-24 | 頁數: 6 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Special%20Report%20%282026-12-24%29.pdf)
 
-### 1563巧新 台新
-來源: line報告備份 | 日期: 2026-12-23 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/1563%E5%B7%A7%E6%96%B0%20%E5%8F%B0%E6%96%B0.pdf)
-
-### 2360致茂 合庫
-來源: line報告備份 | 日期: 2026-12-23 | 頁數: 6 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2360%E8%87%B4%E8%8C%82%20%E5%90%88%E5%BA%AB.pdf)
-
-### 2455全新 統一
-來源: line報告備份 | 日期: 2026-12-23 | 頁數: 7 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2455%E5%85%A8%E6%96%B0%20%E7%B5%B1%E4%B8%80.pdf)
+### Wrapping up Europe’s Pitch Book with fun facts for the festive season
+來源: ING Think | 日期: 2026-12-23 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Wrapping%20up%20Europe%E2%80%99s%20Pitch%20Book%20with%20fun%20facts%20for%20the%20festive%20season.pdf)
 
 ### 261223_gs_aspeed
 來源: line報告備份 | 日期: 2026-12-23 | 頁數: 10 頁
@@ -1191,54 +1627,6 @@
 ### 261223_gs_quantum-computing
 來源: line報告備份 | 日期: 2026-12-23 | 頁數: 8 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/261223_gs_quantum-computing.pdf)
-
-### 3167大量 台新
-來源: line報告備份 | 日期: 2026-12-23 | 頁數: 6 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/3167%E5%A4%A7%E9%87%8F%20%E5%8F%B0%E6%96%B0.pdf)
-
-### 3264欣詮 第一金
-來源: line報告備份 | 日期: 2026-12-23 | 頁數: 8 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/3264%E6%AC%A3%E8%A9%AE%20%E7%AC%AC%E4%B8%80%E9%87%91.pdf)
-
-### 3596智易 群益
-來源: line報告備份 | 日期: 2026-12-23 | 頁數: 7 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/3596%E6%99%BA%E6%98%93%20%E7%BE%A4%E7%9B%8A.pdf)
-
-### 4540全球傳動 群益
-來源: line報告備份 | 日期: 2026-12-23 | 頁數: 7 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/4540%E5%85%A8%E7%90%83%E5%82%B3%E5%8B%95%20%E7%BE%A4%E7%9B%8A.pdf)
-
-### 4563百德 第一金
-來源: line報告備份 | 日期: 2026-12-23 | 頁數: 8 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/4563%E7%99%BE%E5%BE%B7%20%E7%AC%AC%E4%B8%80%E9%87%91.pdf)
-
-### 4755三福化 永豐
-來源: line報告備份 | 日期: 2026-12-23 | 頁數: 9 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/4755%E4%B8%89%E7%A6%8F%E5%8C%96%20%E6%B0%B8%E8%B1%90.pdf)
-
-### 5274信驊 永豐
-來源: line報告備份 | 日期: 2026-12-23 | 頁數: 10 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/5274%E4%BF%A1%E9%A9%8A%20%E6%B0%B8%E8%B1%90.pdf)
-
-### 5274信驊 玉山
-來源: line報告備份 | 日期: 2026-12-23 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/5274%E4%BF%A1%E9%A9%8A%20%E7%8E%89%E5%B1%B1.pdf)
-
-### 5388中磊 富邦
-來源: line報告備份 | 日期: 2026-12-23 | 頁數: 7 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/5388%E4%B8%AD%E7%A3%8A%20%E5%AF%8C%E9%82%A6.pdf)
-
-### 6215和椿 第一金
-來源: line報告備份 | 日期: 2026-12-23 | 頁數: 8 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/6215%E5%92%8C%E6%A4%BF%20%E7%AC%AC%E4%B8%80%E9%87%91.pdf)
-
-### 6488環球晶 第一金
-來源: line報告備份 | 日期: 2026-12-23 | 頁數: 9 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/6488%E7%92%B0%E7%90%83%E6%99%B6%20%E7%AC%AC%E4%B8%80%E9%87%91.pdf)
-
-### 7769鴻勁 合庫
-來源: line報告備份 | 日期: 2026-12-23 | 頁數: 6 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/7769%E9%B4%BB%E5%8B%81%20%E5%90%88%E5%BA%AB.pdf)
 
 ### 三福化(4755,Note)-CTBC261223
 來源: line報告備份 | 日期: 2026-12-23 | 頁數: 10 頁
@@ -1320,6 +1708,10 @@
 來源: Yuanta (市場評論) | 日期: 2026-12-23 | 頁數: 4 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/20261223%E3%80%90%E6%8A%95%E7%A0%94%E5%A0%B1%E5%91%8A%E3%80%91%E5%B8%82%E5%A0%B4%E5%BF%AB%E8%A8%8A_%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E5%8D%87%E7%B4%9A%EF%BC%8CAI%E7%94%A2%E6%A5%AD%E5%88%86%E5%8C%96%E5%8A%A0%E5%8A%87.pdf)
 
+### Polish retail sales remain resilient as government shields consumers from energy shock
+來源: ING Think | 日期: 2026-12-22 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Polish%20retail%20sales%20remain%20resilient%20as%20government%20shields%20consumers%20from%20energy%20shock.pdf)
+
 ### Advanced economies I Growth is strengthening (and so is the risk of a downturn) (2026-12-22)
 來源: BNP Paribas | 日期: 2026-12-22 | 頁數: 6 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Advanced%20economies%20I%20Growth%20is%20strengthening%20%28and%20so%20is%20the%20risk%20of%20a%20downturn%29%20%282026-12-22%29.pdf)
@@ -1396,6 +1788,10 @@
 來源: Mizuho | 日期: 2026-12-22 | 頁數: 6 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2026-12-22_%EF%BC%BB%E3%81%BF%E3%81%9A%E3%81%BB%E7%B5%8C%E6%B8%88%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%88%EF%BC%BD27%E5%B9%B4%E6%98%A5%E9%97%98%E8%B3%83%E4%B8%8A%E3%81%92%E7%8E%87%E3%81%AF5%EF%BC%85%E7%B6%AD%E6%8C%81%E3%81%B8_bbc65eb6.pdf)
 
+### Polish economic activity rebounds in November as previous weakness fades
+來源: ING Think | 日期: 2026-12-21 | 頁數: 4 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Polish%20economic%20activity%20rebounds%20in%20November%20as%20previous%20weakness%20fades.pdf)
+
 ### The global economy in 2027: Higher for longer rates put the expansion to the test (2026-12-21)
 來源: BNP Paribas | 日期: 2026-12-21 | 頁數: 5 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/The%20global%20economy%20in%202027_%20Higher%20for%20longer%20rates%20put%20the%20expansion%20to%20the%20test%20%282026-12-21%29.pdf)
@@ -1423,46 +1819,6 @@
 ### 261221_ms_MLCC-ABF
 來源: line報告備份 | 日期: 2026-12-21 | 頁數: 7 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/261221_ms_MLCC-ABF.pdf)
-
-### 3362先進光 群益
-來源: line報告備份 | 日期: 2026-12-21 | 頁數: 3 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/3362%E5%85%88%E9%80%B2%E5%85%89%20%E7%BE%A4%E7%9B%8A.pdf)
-
-### 3587閎康 群益
-來源: line報告備份 | 日期: 2026-12-21 | 頁數: 3 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/3587%E9%96%8E%E5%BA%B7%20%E7%BE%A4%E7%9B%8A.pdf)
-
-### 3661世芯 康和
-來源: line報告備份 | 日期: 2026-12-21 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/3661%E4%B8%96%E8%8A%AF%20%E5%BA%B7%E5%92%8C.pdf)
-
-### 3691碩禾 永豐
-來源: line報告備份 | 日期: 2026-12-21 | 頁數: 13 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/3691%E7%A2%A9%E7%A6%BE%20%E6%B0%B8%E8%B1%90.pdf)
-
-### 6278台表科 永豐
-來源: line報告備份 | 日期: 2026-12-21 | 頁數: 7 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/6278%E5%8F%B0%E8%A1%A8%E7%A7%91%20%E6%B0%B8%E8%B1%90.pdf)
-
-### 6285啟碁 玉山
-來源: line報告備份 | 日期: 2026-12-21 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/6285%E5%95%9F%E7%A2%81%20%E7%8E%89%E5%B1%B1.pdf)
-
-### 6409旭隼 元大
-來源: line報告備份 | 日期: 2026-12-21 | 頁數: 13 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/6409%E6%97%AD%E9%9A%BC%20%E5%85%83%E5%A4%A7.pdf)
-
-### 6426統新 宏遠
-來源: line報告備份 | 日期: 2026-12-21 | 頁數: 9 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/6426%E7%B5%B1%E6%96%B0%20%E5%AE%8F%E9%81%A0.pdf)
-
-### 6719力智 永豐
-來源: line報告備份 | 日期: 2026-12-21 | 頁數: 9 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/6719%E5%8A%9B%E6%99%BA%20%E6%B0%B8%E8%B1%90.pdf)
-
-### 6949沛爾生醫 統一
-來源: line報告備份 | 日期: 2026-12-21 | 頁數: 14 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/6949%E6%B2%9B%E7%88%BE%E7%94%9F%E9%86%AB%20%E7%B5%B1%E4%B8%80.pdf)
 
 ### 【國泰證期研究部】Palantir Technologies(PLTR US)-初次評等買進(+22.4%)-以AI為種，於百業開花-20261221
 來源: line報告備份 | 日期: 2026-12-21 | 頁數: 12 頁
@@ -1520,33 +1876,9 @@
 來源: Yuanta (投資週報) | 日期: 2026-12-21 | 頁數: 1 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/20261221_%E6%8A%95%E8%B3%87%E9%80%B1%E5%A0%B1_%E9%AB%98%E5%88%A9%E7%8E%87%E7%92%B0%E5%A2%83%E5%BB%B6%E7%BA%8C%EF%BC%8C%E5%85%BC%E9%A1%A7%E7%8D%B2%E5%88%A9%E6%88%90%E9%95%B7%E8%88%87%E4%BF%A1%E7%94%A8%E5%93%81%E8%B3%AA.pdf)
 
-### 2317鴻海 群益
-來源: line報告備份 | 日期: 2026-12-20 | 頁數: 2 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2317%E9%B4%BB%E6%B5%B7%20%E7%BE%A4%E7%9B%8A.pdf)
-
-### 3689湧德 康和
-來源: line報告備份 | 日期: 2026-12-20 | 頁數: 7 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/3689%E6%B9%A7%E5%BE%B7%20%E5%BA%B7%E5%92%8C.pdf)
-
-### 6285啟碁 兆豐
-來源: line報告備份 | 日期: 2026-12-20 | 頁數: 8 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/6285%E5%95%9F%E7%A2%81%20%E5%85%86%E8%B1%90.pdf)
-
-### 6515穎崴 康和
-來源: line報告備份 | 日期: 2026-12-20 | 頁數: 5 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/6515%E7%A9%8E%E5%B4%B4%20%E5%BA%B7%E5%92%8C.pdf)
-
-### 6620漢達 國票
-來源: line報告備份 | 日期: 2026-12-20 | 頁數: 12 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/6620%E6%BC%A2%E9%81%94%20%E5%9C%8B%E7%A5%A8.pdf)
-
-### 6672騰輝電子 康和
-來源: line報告備份 | 日期: 2026-12-20 | 頁數: 7 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/6672%E9%A8%B0%E8%BC%9D%E9%9B%BB%E5%AD%90%20%E5%BA%B7%E5%92%8C.pdf)
-
-### 9802鈺齊 統一
-來源: line報告備份 | 日期: 2026-12-20 | 頁數: 10 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/9802%E9%88%BA%E9%BD%8A%20%E7%B5%B1%E4%B8%80.pdf)
+### FX Daily: Hawkish BoJ hike gives yen a chance
+來源: ING Think | 日期: 2026-12-18 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/FX%20Daily_%20Hawkish%20BoJ%20hike%20gives%20yen%20a%20chance.pdf)
 
 ### Bi-annual conference | What to expect for the global economy in 2027? (2026-12-18)
 來源: BNP Paribas | 日期: 2026-12-18 | 頁數: 4 頁
@@ -1588,6 +1920,26 @@
 來源: Wells Fargo (Economics) | 日期: 2026-12-18 | 頁數: 5 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Economics%20Week%20Ahead%20%282026-12-18%29.pdf)
 
+### Rates Spark: Ending on a high
+來源: ING Think | 日期: 2026-12-17 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Rates%20Spark_%20Ending%20on%20a%20high.pdf)
+
+### Czech National Bank review: Core inflation is the key to rate stability
+來源: ING Think | 日期: 2026-12-17 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Czech%20National%20Bank%20review_%20Core%20inflation%20is%20the%20key%20to%20rate%20stability.pdf)
+
+### Rates Spark: Not everything is aligned for a fully dovish shift
+來源: ING Think | 日期: 2026-12-17 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Rates%20Spark_%20Not%20everything%20is%20aligned%20for%20a%20fully%20dovish%20shift.pdf)
+
+### Chipmaking boom to fuel Dutch manufacturing growth in 2027
+來源: ING Think | 日期: 2026-12-17 | 頁數: 1 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Chipmaking%20boom%20to%20fuel%20Dutch%20manufacturing%20growth%20in%202027.pdf)
+
+### Dutch construction volumes to stagnate in 2027
+來源: ING Think | 日期: 2026-12-17 | 頁數: 4 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Dutch%20construction%20volumes%20to%20stagnate%20in%202027.pdf)
+
 ### 115年12月17日央行理監事會後記者會參考資料
 來源: 中央銀行 (CBC) | 日期: 2026-12-17 | 頁數: 98 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/115%E5%B9%B412%E6%9C%8817%E6%97%A5%E5%A4%AE%E8%A1%8C%E7%90%86%E7%9B%A3%E4%BA%8B%E6%9C%83%E5%BE%8C%E8%A8%98%E8%80%85%E6%9C%83%E5%8F%83%E8%80%83%E8%B3%87%E6%96%99.pdf)
@@ -1600,6 +1952,14 @@
 來源: Sony FG | 日期: 2026-12-17 | 頁數: 5 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E7%B5%8C%E6%B8%88%E3%83%BB%E9%87%91%E5%88%A9%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81%20%282026-12-17%29.pdf)
 
+### What Australia’s gold sale tells us about central bank demand
+來源: ING Think | 日期: 2026-12-16 | 頁數: 4 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/What%20Australia%E2%80%99s%20gold%20sale%20tells%20us%20about%20central%20bank%20demand.pdf)
+
+### Dutch housing market in 2027: less tight, house prices broadly stable
+來源: ING Think | 日期: 2026-12-16 | 頁數: 6 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Dutch%20housing%20market%20in%202027_%20less%20tight%2C%20house%20prices%20broadly%20stable.pdf)
+
 ### French growth: One-off factors and a decline in investment are behind the poor figures for 2026 (2026-12-16)
 來源: BNP Paribas | 日期: 2026-12-16 | 頁數: 4 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/French%20growth_%20One-off%20factors%20and%20a%20decline%20in%20investment%20are%20behind%20the%20poor%20figures%20for%202026%20%282026-12-16%29.pdf)
@@ -1607,6 +1967,10 @@
 ### Introducing Will.AI.m  - Our prototype AI central banker (2026-12-16)
 來源: DB Research | 日期: 2026-12-16 | 頁數: 7 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Introducing%20Will.AI.m%20%20-%20Our%20prototype%20AI%20central%20banker%20%282026-12-16%29.pdf)
+
+### We’ve updated our FX forecasts
+來源: ING Think | 日期: 2026-12-15 | 頁數: 8 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/We%E2%80%99ve%20updated%20our%20FX%20forecasts.pdf)
 
 ### 2027 Year Ahead Global Markets Survey (2026-12-15)
 來源: DB Research | 日期: 2026-12-15 | 頁數: 17 頁
