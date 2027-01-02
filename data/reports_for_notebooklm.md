@@ -604,13 +604,73 @@
 來源: Yuanta (投資月報) | 日期: 未知日期 | 頁數: 11 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2026%E5%B9%B410%E6%9C%88%E6%8A%95%E8%B3%87%E6%9C%88%E5%A0%B1.pdf)
 
+### US MARKETS CALL: More Panic Attacks Ahead In 2027
+來源: researchmail轉寄 | 日期: 2027-01-02 | 頁數: 10 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/US%20MARKETS%20CALL_%20More%20Panic%20Attacks%20Ahead%20In%202027.pdf)
+
 ### Claude 偷查電腦、Gemini 4 程式碼被盜，xAI 被抓包抄作業 - KP思考筆記(第75期)
 來源: researchmail轉寄 | 日期: 2027-01-02 | 頁數: 26 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Claude%20%E5%81%B7%E6%9F%A5%E9%9B%BB%E8%85%A6%E3%80%81Gemini%204%20%E7%A8%8B%E5%BC%8F%E7%A2%BC%E8%A2%AB%E7%9B%9C%EF%BC%8CxAI%20%E8%A2%AB%E6%8A%93%E5%8C%85%E6%8A%84%E4%BD%9C%E6%A5%AD%20-%20KP%E6%80%9D%E8%80%83%E7%AD%86%E8%A8%98%28%E7%AC%AC75%E6%9C%9F%29.pdf)
 
-### 新一届美国国会1月3日中午上任，民主党候任议长已放话：终结伊朗战争、暂停AI研发
+### 年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！
+來源: WallstreetCN (Global) | 日期: 2027-01-02 | 頁數: 12 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%B9%B4%E7%BB%88%E7%A4%BC%E9%81%87%EF%BC%8C%E9%80%81%E7%A4%BC%E9%A6%96%E9%80%89%E4%B8%A8%E8%BF%8E%E6%8E%A52027%EF%BC%8C%E4%B8%BA%E6%96%B0%E7%9A%84%E4%B8%80%E5%B9%B4%E7%95%99%E4%B8%80%E4%B8%AA%E8%A7%81%E9%97%BB%E5%8E%86%E7%9A%84%E4%BD%8D%E7%BD%AE%EF%BC%81.pdf)
+
+### 美军暂停过境安全支持，霍尔木兹“替代航运网”骤然承压！
+來源: WallstreetCN (Global) | 日期: 2027-01-02 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%BE%8E%E5%86%9B%E6%9A%82%E5%81%9C%E8%BF%87%E5%A2%83%E5%AE%89%E5%85%A8%E6%94%AF%E6%8C%81%EF%BC%8C%E9%9C%8D%E5%B0%94%E6%9C%A8%E5%85%B9%E2%80%9C%E6%9B%BF%E4%BB%A3%E8%88%AA%E8%BF%90%E7%BD%91%E2%80%9D%E9%AA%A4%E7%84%B6%E6%89%BF%E5%8E%8B%EF%BC%81.pdf)
+
+### 中东媒体：穆杰塔巴已身亡；英媒称伊朗最高领袖未在袭击中身亡
+來源: WallstreetCN (Global) | 日期: 2027-01-02 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E4%B8%AD%E4%B8%9C%E5%AA%92%E4%BD%93%EF%BC%9A%E7%A9%86%E6%9D%B0%E5%A1%94%E5%B7%B4%E5%B7%B2%E8%BA%AB%E4%BA%A1%EF%BC%9B%E8%8B%B1%E5%AA%92%E7%A7%B0%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E6%9C%AA%E5%9C%A8%E8%A2%AD%E5%87%BB%E4%B8%AD%E8%BA%AB%E4%BA%A1.pdf)
+
+### 美以再袭伊朗内幕：特朗普押注“最后一击”谋求撤军，暂避能源设施防海湾遭报复
+來源: WallstreetCN (Global) | 日期: 2027-01-02 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%BE%8E%E4%BB%A5%E5%86%8D%E8%A2%AD%E4%BC%8A%E6%9C%97%E5%86%85%E5%B9%95%EF%BC%9A%E7%89%B9%E6%9C%97%E6%99%AE%E6%8A%BC%E6%B3%A8%E2%80%9C%E6%9C%80%E5%90%8E%E4%B8%80%E5%87%BB%E2%80%9D%E8%B0%8B%E6%B1%82%E6%92%A4%E5%86%9B%EF%BC%8C%E6%9A%82%E9%81%BF%E8%83%BD%E6%BA%90%E8%AE%BE%E6%96%BD%E9%98%B2%E6%B5%B7%E6%B9%BE%E9%81%AD%E6%8A%A5%E5%A4%8D.pdf)
+
+### 外交部发言人就美国、以色列再次打击伊朗答记者问
+來源: WallstreetCN (Global) | 日期: 2027-01-02 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%A4%96%E4%BA%A4%E9%83%A8%E5%8F%91%E8%A8%80%E4%BA%BA%E5%B0%B1%E7%BE%8E%E5%9B%BD%E3%80%81%E4%BB%A5%E8%89%B2%E5%88%97%E5%86%8D%E6%AC%A1%E6%89%93%E5%87%BB%E4%BC%8A%E6%9C%97%E7%AD%94%E8%AE%B0%E8%80%85%E9%97%AE.pdf)
+
+### 美以发动新一轮空袭，预计将持续数天，镐山核设施遭打击，以媒称伊最高领袖已死亡
+來源: WallstreetCN (Global) | 日期: 2027-01-02 | 頁數: 4 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%BE%8E%E4%BB%A5%E5%8F%91%E5%8A%A8%E6%96%B0%E4%B8%80%E8%BD%AE%E7%A9%BA%E8%A2%AD%EF%BC%8C%E9%A2%84%E8%AE%A1%E5%B0%86%E6%8C%81%E7%BB%AD%E6%95%B0%E5%A4%A9%EF%BC%8C%E9%95%90%E5%B1%B1%E6%A0%B8%E8%AE%BE%E6%96%BD%E9%81%AD%E6%89%93%E5%87%BB%EF%BC%8C%E4%BB%A5%E5%AA%92%E7%A7%B0%E4%BC%8A%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E5%B7%B2%E6%AD%BB%E4%BA%A1.pdf)
+
+### 法国债市不再只盯勒庞？如今左右法德国债利差的，竟是这位主张削减2000亿欧元支出的戛纳市长
 來源: WallstreetCN (Global) | 日期: 2027-01-02 | 頁數: 3 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E6%96%B0%E4%B8%80%E5%B1%8A%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A1%E6%9C%883%E6%97%A5%E4%B8%AD%E5%8D%88%E4%B8%8A%E4%BB%BB%EF%BC%8C%E6%B0%91%E4%B8%BB%E5%85%9A%E5%80%99%E4%BB%BB%E8%AE%AE%E9%95%BF%E5%B7%B2%E6%94%BE%E8%AF%9D%EF%BC%9A%E7%BB%88%E7%BB%93%E4%BC%8A%E6%9C%97%E6%88%98%E4%BA%89%E3%80%81%E6%9A%82%E5%81%9CAI%E7%A0%94%E5%8F%91.pdf)
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E6%B3%95%E5%9B%BD%E5%80%BA%E5%B8%82%E4%B8%8D%E5%86%8D%E5%8F%AA%E7%9B%AF%E5%8B%92%E5%BA%9E%EF%BC%9F%E5%A6%82%E4%BB%8A%E5%B7%A6%E5%8F%B3%E6%B3%95%E5%BE%B7%E5%9B%BD%E5%80%BA%E5%88%A9%E5%B7%AE%E7%9A%84%EF%BC%8C%E7%AB%9F%E6%98%AF%E8%BF%99%E4%BD%8D%E4%B8%BB%E5%BC%A0%E5%89%8A%E5%87%8F2000%E4%BA%BF%E6%AC%A7%E5%85%83%E6%94%AF%E5%87%BA%E7%9A%84%E6%88%9B%E7%BA%B3%E5%B8%82%E9%95%BF.pdf)
+
+### 民主党接管国会，市场担心“党争僵局”，现实却可能是“共同增支”？
+來源: WallstreetCN (Global) | 日期: 2027-01-02 | 頁數: 4 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E6%B0%91%E4%B8%BB%E5%85%9A%E6%8E%A5%E7%AE%A1%E5%9B%BD%E4%BC%9A%EF%BC%8C%E5%B8%82%E5%9C%BA%E6%8B%85%E5%BF%83%E2%80%9C%E5%85%9A%E4%BA%89%E5%83%B5%E5%B1%80%E2%80%9D%EF%BC%8C%E7%8E%B0%E5%AE%9E%E5%8D%B4%E5%8F%AF%E8%83%BD%E6%98%AF%E2%80%9C%E5%85%B1%E5%90%8C%E5%A2%9E%E6%94%AF%E2%80%9D%EF%BC%9F.pdf)
+
+### 特朗普120亿美元关键矿产储备计划受挫，贸易商仅借贷运铜“试水”
+來源: WallstreetCN (Global) | 日期: 2027-01-02 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%89%B9%E6%9C%97%E6%99%AE120%E4%BA%BF%E7%BE%8E%E5%85%83%E5%85%B3%E9%94%AE%E7%9F%BF%E4%BA%A7%E5%82%A8%E5%A4%87%E8%AE%A1%E5%88%92%E5%8F%97%E6%8C%AB%EF%BC%8C%E8%B4%B8%E6%98%93%E5%95%86%E4%BB%85%E5%80%9F%E8%B4%B7%E8%BF%90%E9%93%9C%E2%80%9C%E8%AF%95%E6%B0%B4%E2%80%9D.pdf)
+
+### 伊斯兰革命卫队禁止油轮停靠波斯湾和阿曼湾石油码头
+來源: WallstreetCN (Global) | 日期: 2027-01-02 | 頁數: 2 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E4%BC%8A%E6%96%AF%E5%85%B0%E9%9D%A9%E5%91%BD%E5%8D%AB%E9%98%9F%E7%A6%81%E6%AD%A2%E6%B2%B9%E8%BD%AE%E5%81%9C%E9%9D%A0%E6%B3%A2%E6%96%AF%E6%B9%BE%E5%92%8C%E9%98%BF%E6%9B%BC%E6%B9%BE%E7%9F%B3%E6%B2%B9%E7%A0%81%E5%A4%B4.pdf)
+
+### 2027年全球人形机器人出货量翻倍？高盛预测15万台，但投行之间差异巨大
+來源: WallstreetCN (Global) | 日期: 2027-01-02 | 頁數: 3 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2027%E5%B9%B4%E5%85%A8%E7%90%83%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%87%BA%E8%B4%A7%E9%87%8F%E7%BF%BB%E5%80%8D%EF%BC%9F%E9%AB%98%E7%9B%9B%E9%A2%84%E6%B5%8B15%E4%B8%87%E5%8F%B0%EF%BC%8C%E4%BD%86%E6%8A%95%E8%A1%8C%E4%B9%8B%E9%97%B4%E5%B7%AE%E5%BC%82%E5%B7%A8%E5%A4%A7.pdf)
+
+### 驳斥“抄袭”指控！SemiAnalysis实测力挺：Grok 5绝非Claude蒸馏产物
+來源: WallstreetCN (Global) | 日期: 2027-01-02 | 頁數: 4 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E9%A9%B3%E6%96%A5%E2%80%9C%E6%8A%84%E8%A2%AD%E2%80%9D%E6%8C%87%E6%8E%A7%EF%BC%81SemiAnalysis%E5%AE%9E%E6%B5%8B%E5%8A%9B%E6%8C%BA%EF%BC%9AGrok%205%E7%BB%9D%E9%9D%9EClaude%E8%92%B8%E9%A6%8F%E4%BA%A7%E7%89%A9.pdf)
+
+### 新一届美国国会1月3日中午上任，民主党候任议长已放话：终结伊朗战争、暂停先进AI研发
+來源: WallstreetCN (Global) | 日期: 2027-01-02 | 頁數: 4 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E6%96%B0%E4%B8%80%E5%B1%8A%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A1%E6%9C%883%E6%97%A5%E4%B8%AD%E5%8D%88%E4%B8%8A%E4%BB%BB%EF%BC%8C%E6%B0%91%E4%B8%BB%E5%85%9A%E5%80%99%E4%BB%BB%E8%AE%AE%E9%95%BF%E5%B7%B2%E6%94%BE%E8%AF%9D%EF%BC%9A%E7%BB%88%E7%BB%93%E4%BC%8A%E6%9C%97%E6%88%98%E4%BA%89%E3%80%81%E6%9A%82%E5%81%9C%E5%85%88%E8%BF%9BAI%E7%A0%94%E5%8F%91.pdf)
+
+### Anthropic新规：今日起未满18岁禁用Claude
+來源: WallstreetCN (Global) | 日期: 2027-01-02 | 頁數: 5 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/Anthropic%E6%96%B0%E8%A7%84%EF%BC%9A%E4%BB%8A%E6%97%A5%E8%B5%B7%E6%9C%AA%E6%BB%A118%E5%B2%81%E7%A6%81%E7%94%A8Claude.pdf)
+
+### 美以突袭伊朗引爆新年首战！链上原油合约飙涨逾7%、比特币失守4.7万，全球市场紧盯周一开盘
+來源: WallstreetCN (Global) | 日期: 2027-01-02 | 頁數: 4 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%BE%8E%E4%BB%A5%E7%AA%81%E8%A2%AD%E4%BC%8A%E6%9C%97%E5%BC%95%E7%88%86%E6%96%B0%E5%B9%B4%E9%A6%96%E6%88%98%EF%BC%81%E9%93%BE%E4%B8%8A%E5%8E%9F%E6%B2%B9%E5%90%88%E7%BA%A6%E9%A3%99%E6%B6%A8%E9%80%BE7%25%E3%80%81%E6%AF%94%E7%89%B9%E5%B8%81%E5%A4%B1%E5%AE%884.7%E4%B8%87%EF%BC%8C%E5%85%A8%E7%90%83%E5%B8%82%E5%9C%BA%E7%B4%A7%E7%9B%AF%E5%91%A8%E4%B8%80%E5%BC%80%E7%9B%98.pdf)
 
 ### 银行松绑≠自动买债！国联民生：2027年难现“总量宽松”，美元流动性正迎来三大分流
 來源: WallstreetCN (Global) | 日期: 2027-01-02 | 頁數: 12 頁
@@ -788,10 +848,6 @@
 來源: 联合信用管理 | 日期: 2027-01-01 | 頁數: 1 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E6%AF%8F%E6%97%A5%E8%B5%84%E8%AE%AF.pdf)
 
-### 美以发动新一轮空袭，预计将持续数天，镐山核设施遭打击，以媒称伊最高领袖已死亡
-來源: WallstreetCN (Global) | 日期: 2027-01-01 | 頁數: 4 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%BE%8E%E4%BB%A5%E5%8F%91%E5%8A%A8%E6%96%B0%E4%B8%80%E8%BD%AE%E7%A9%BA%E8%A2%AD%EF%BC%8C%E9%A2%84%E8%AE%A1%E5%B0%86%E6%8C%81%E7%BB%AD%E6%95%B0%E5%A4%A9%EF%BC%8C%E9%95%90%E5%B1%B1%E6%A0%B8%E8%AE%BE%E6%96%BD%E9%81%AD%E6%89%93%E5%87%BB%EF%BC%8C%E4%BB%A5%E5%AA%92%E7%A7%B0%E4%BC%8A%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E5%B7%B2%E6%AD%BB%E4%BA%A1.pdf)
-
 ### 美国四家情报机构负责人致信国会：古巴无人机能力增强，但项目现状难以评估
 來源: WallstreetCN (Global) | 日期: 2027-01-01 | 頁數: 2 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%BE%8E%E5%9B%BD%E5%9B%9B%E5%AE%B6%E6%83%85%E6%8A%A5%E6%9C%BA%E6%9E%84%E8%B4%9F%E8%B4%A3%E4%BA%BA%E8%87%B4%E4%BF%A1%E5%9B%BD%E4%BC%9A%EF%BC%9A%E5%8F%A4%E5%B7%B4%E6%97%A0%E4%BA%BA%E6%9C%BA%E8%83%BD%E5%8A%9B%E5%A2%9E%E5%BC%BA%EF%BC%8C%E4%BD%86%E9%A1%B9%E7%9B%AE%E7%8E%B0%E7%8A%B6%E9%9A%BE%E4%BB%A5%E8%AF%84%E4%BC%B0.pdf)
@@ -859,10 +915,6 @@
 ### 特斯拉亮出第三代“擎天柱”，全程自主无遥控、手部灵巧丝滑，网友：“真实得像在骗人”
 來源: WallstreetCN (Global) | 日期: 2027-01-01 | 頁數: 9 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%89%B9%E6%96%AF%E6%8B%89%E4%BA%AE%E5%87%BA%E7%AC%AC%E4%B8%89%E4%BB%A3%E2%80%9C%E6%93%8E%E5%A4%A9%E6%9F%B1%E2%80%9D%EF%BC%8C%E5%85%A8%E7%A8%8B%E8%87%AA%E4%B8%BB%E6%97%A0%E9%81%A5%E6%8E%A7%E3%80%81%E6%89%8B%E9%83%A8%E7%81%B5%E5%B7%A7%E4%B8%9D%E6%BB%91%EF%BC%8C%E7%BD%91%E5%8F%8B%EF%BC%9A%E2%80%9C%E7%9C%9F%E5%AE%9E%E5%BE%97%E5%83%8F%E5%9C%A8%E9%AA%97%E4%BA%BA%E2%80%9D.pdf)
-
-### 年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！
-來源: WallstreetCN (Global) | 日期: 2027-01-01 | 頁數: 12 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%B9%B4%E7%BB%88%E7%A4%BC%E9%81%87%EF%BC%8C%E9%80%81%E7%A4%BC%E9%A6%96%E9%80%89%E4%B8%A8%E8%BF%8E%E6%8E%A52027%EF%BC%8C%E4%B8%BA%E6%96%B0%E7%9A%84%E4%B8%80%E5%B9%B4%E7%95%99%E4%B8%80%E4%B8%AA%E8%A7%81%E9%97%BB%E5%8E%86%E7%9A%84%E4%BD%8D%E7%BD%AE%EF%BC%81.pdf)
 
 ### 四连涨强势收官！美元2026年涨超9%，创2015年来最强年度表现
 來源: WallstreetCN (Global) | 日期: 2027-01-01 | 頁數: 5 頁
@@ -1176,22 +1228,6 @@
 來源: WallstreetCN (Global) | 日期: 2026-12-31 | 頁數: 7 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%A7%B0%E4%BA%BA%E7%B1%BB%E2%80%9C%E6%84%9A%E8%A0%A2%E2%80%9D%E2%80%9C%E5%82%BB%E5%AD%90%E2%80%9D%EF%BC%8C%E8%BF%9F%E6%97%A9%E8%A2%AB%E2%80%9CAI%E5%B7%A8%E5%A4%B4%E6%95%B2%E9%AA%A8%E5%90%B8%E9%AB%93%E2%80%9D%EF%BC%8CMeta%E9%A6%96%E5%B8%ADAI%E5%AE%98Alexandr%20Wang%E2%80%9C%E6%9A%B4%E8%AE%BA%E2%80%9D%E9%81%AD%E2%80%9C%E7%BE%A4%E6%AE%B4%E2%80%9D.pdf)
 
-### “数据灾备”崛起？网安公司Rubrik CEO：网安是一场无止境的饥饿游戏，所有人都会被攻击，重点是“多快恢复”
-來源: WallstreetCN (Global) | 日期: 2026-12-31 | 頁數: 4 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E2%80%9C%E6%95%B0%E6%8D%AE%E7%81%BE%E5%A4%87%E2%80%9D%E5%B4%9B%E8%B5%B7%EF%BC%9F%E7%BD%91%E5%AE%89%E5%85%AC%E5%8F%B8Rubrik%20CEO%EF%BC%9A%E7%BD%91%E5%AE%89%E6%98%AF%E4%B8%80%E5%9C%BA%E6%97%A0%E6%AD%A2%E5%A2%83%E7%9A%84%E9%A5%A5%E9%A5%BF%E6%B8%B8%E6%88%8F%EF%BC%8C%E6%89%80%E6%9C%89%E4%BA%BA%E9%83%BD%E4%BC%9A%E8%A2%AB%E6%94%BB%E5%87%BB%EF%BC%8C%E9%87%8D%E7%82%B9%E6%98%AF%E2%80%9C%E5%A4%9A%E5%BF%AB%E6%81%A2%E5%A4%8D%E2%80%9D.pdf)
-
-### 美国NSA点名广泛使用的P-256加密算法“太脆弱”，敦促公司尽快转向“后量子”加密
-來源: WallstreetCN (Global) | 日期: 2026-12-31 | 頁數: 2 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%BE%8E%E5%9B%BDNSA%E7%82%B9%E5%90%8D%E5%B9%BF%E6%B3%9B%E4%BD%BF%E7%94%A8%E7%9A%84P-256%E5%8A%A0%E5%AF%86%E7%AE%97%E6%B3%95%E2%80%9C%E5%A4%AA%E8%84%86%E5%BC%B1%E2%80%9D%EF%BC%8C%E6%95%A6%E4%BF%83%E5%85%AC%E5%8F%B8%E5%B0%BD%E5%BF%AB%E8%BD%AC%E5%90%91%E2%80%9C%E5%90%8E%E9%87%8F%E5%AD%90%E2%80%9D%E5%8A%A0%E5%AF%86.pdf)
-
-### 美联储纪要再度鹰歌嘹亮：几乎全体认为仍需加息，多数指出通胀回落停滞，两人曾考虑12月加息50基点
-來源: WallstreetCN (Global) | 日期: 2026-12-31 | 頁數: 6 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%BE%8E%E8%81%94%E5%82%A8%E7%BA%AA%E8%A6%81%E5%86%8D%E5%BA%A6%E9%B9%B0%E6%AD%8C%E5%98%B9%E4%BA%AE%EF%BC%9A%E5%87%A0%E4%B9%8E%E5%85%A8%E4%BD%93%E8%AE%A4%E4%B8%BA%E4%BB%8D%E9%9C%80%E5%8A%A0%E6%81%AF%EF%BC%8C%E5%A4%9A%E6%95%B0%E6%8C%87%E5%87%BA%E9%80%9A%E8%83%80%E5%9B%9E%E8%90%BD%E5%81%9C%E6%BB%9E%EF%BC%8C%E4%B8%A4%E4%BA%BA%E6%9B%BE%E8%80%83%E8%99%9112%E6%9C%88%E5%8A%A0%E6%81%AF50%E5%9F%BA%E7%82%B9.pdf)
-
-### 卸任吐真言！美参议员警告：只有债务危机才能倒逼财政改革
-來源: WallstreetCN (Global) | 日期: 2026-12-31 | 頁數: 3 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%8D%B8%E4%BB%BB%E5%90%90%E7%9C%9F%E8%A8%80%EF%BC%81%E7%BE%8E%E5%8F%82%E8%AE%AE%E5%91%98%E8%AD%A6%E5%91%8A%EF%BC%9A%E5%8F%AA%E6%9C%89%E5%80%BA%E5%8A%A1%E5%8D%B1%E6%9C%BA%E6%89%8D%E8%83%BD%E5%80%92%E9%80%BC%E8%B4%A2%E6%94%BF%E6%94%B9%E9%9D%A9.pdf)
-
 ### 2027年“两新”政策点评：换新精准收敛，财政重在提效
 來源: 国投期货 | 日期: 2026-12-30 | 頁數: 7 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2027%E5%B9%B4%E2%80%9C%E4%B8%A4%E6%96%B0%E2%80%9D%E6%94%BF%E7%AD%96%E7%82%B9%E8%AF%84%EF%BC%9A%E6%8D%A2%E6%96%B0%E7%B2%BE%E5%87%86%E6%94%B6%E6%95%9B%EF%BC%8C%E8%B4%A2%E6%94%BF%E9%87%8D%E5%9C%A8%E6%8F%90%E6%95%88.pdf)
@@ -1236,26 +1272,6 @@
 來源: researchmail轉寄 | 日期: 2026-12-30 | 頁數: 3 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/The%202nd%20step%20of%20Google%E2%80%99s%20TPU%20expansion%20apart%20from%20through%20Broadcom_Anthropic.pdf)
 
-### 一个避而不谈，一个积极支持，万斯与鲁比奥因古巴政策暗中较劲？
-來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 2 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E4%B8%80%E4%B8%AA%E9%81%BF%E8%80%8C%E4%B8%8D%E8%B0%88%EF%BC%8C%E4%B8%80%E4%B8%AA%E7%A7%AF%E6%9E%81%E6%94%AF%E6%8C%81%EF%BC%8C%E4%B8%87%E6%96%AF%E4%B8%8E%E9%B2%81%E6%AF%94%E5%A5%A5%E5%9B%A0%E5%8F%A4%E5%B7%B4%E6%94%BF%E7%AD%96%E6%9A%97%E4%B8%AD%E8%BE%83%E5%8A%B2%EF%BC%9F.pdf)
-
-### 古巴局势牵动加勒比两大航道！全球近三成LNG出货来自墨西哥湾，欧亚买家恐多付运费
-來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 2 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%8F%A4%E5%B7%B4%E5%B1%80%E5%8A%BF%E7%89%B5%E5%8A%A8%E5%8A%A0%E5%8B%92%E6%AF%94%E4%B8%A4%E5%A4%A7%E8%88%AA%E9%81%93%EF%BC%81%E5%85%A8%E7%90%83%E8%BF%91%E4%B8%89%E6%88%90LNG%E5%87%BA%E8%B4%A7%E6%9D%A5%E8%87%AA%E5%A2%A8%E8%A5%BF%E5%93%A5%E6%B9%BE%EF%BC%8C%E6%AC%A7%E4%BA%9A%E4%B9%B0%E5%AE%B6%E6%81%90%E5%A4%9A%E4%BB%98%E8%BF%90%E8%B4%B9.pdf)
-
-### AI交易担忧叠加美联储鹰派信号，美股三连跌，美光八连跌，美元涨破107，美油五连跌
-來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 8 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/AI%E4%BA%A4%E6%98%93%E6%8B%85%E5%BF%A7%E5%8F%A0%E5%8A%A0%E7%BE%8E%E8%81%94%E5%82%A8%E9%B9%B0%E6%B4%BE%E4%BF%A1%E5%8F%B7%EF%BC%8C%E7%BE%8E%E8%82%A1%E4%B8%89%E8%BF%9E%E8%B7%8C%EF%BC%8C%E7%BE%8E%E5%85%89%E5%85%AB%E8%BF%9E%E8%B7%8C%EF%BC%8C%E7%BE%8E%E5%85%83%E6%B6%A8%E7%A0%B4107%EF%BC%8C%E7%BE%8E%E6%B2%B9%E4%BA%94%E8%BF%9E%E8%B7%8C.pdf)
-
-### 称客户是“疯子”、把他们当“奶牛”挤，Gucci母公司CEO道歉，股价创十年新低
-來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 4 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E7%A7%B0%E5%AE%A2%E6%88%B7%E6%98%AF%E2%80%9C%E7%96%AF%E5%AD%90%E2%80%9D%E3%80%81%E6%8A%8A%E4%BB%96%E4%BB%AC%E5%BD%93%E2%80%9C%E5%A5%B6%E7%89%9B%E2%80%9D%E6%8C%A4%EF%BC%8CGucci%E6%AF%8D%E5%85%AC%E5%8F%B8CEO%E9%81%93%E6%AD%89%EF%BC%8C%E8%82%A1%E4%BB%B7%E5%88%9B%E5%8D%81%E5%B9%B4%E6%96%B0%E4%BD%8E.pdf)
-
-### 马斯克称已投运超120万块英伟达Blackwell，其中100万块是GB300
-來源: WallstreetCN (Global) | 日期: 2026-12-30 | 頁數: 3 頁
-[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E9%A9%AC%E6%96%AF%E5%85%8B%E7%A7%B0%E5%B7%B2%E6%8A%95%E8%BF%90%E8%B6%85120%E4%B8%87%E5%9D%97%E8%8B%B1%E4%BC%9F%E8%BE%BEBlackwell%EF%BC%8C%E5%85%B6%E4%B8%AD100%E4%B8%87%E5%9D%97%E6%98%AFGB300.pdf)
-
 ### 2027年宏观经济及资产配置展望：均衡回归中迈向复苏
 來源: 东海证券 | 日期: 2026-12-29 | 頁數: 45 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/2027%E5%B9%B4%E5%AE%8F%E8%A7%82%E7%BB%8F%E6%B5%8E%E5%8F%8A%E8%B5%84%E4%BA%A7%E9%85%8D%E7%BD%AE%E5%B1%95%E6%9C%9B%EF%BC%9A%E5%9D%87%E8%A1%A1%E5%9B%9E%E5%BD%92%E4%B8%AD%E8%BF%88%E5%90%91%E5%A4%8D%E8%8B%8F.pdf)
@@ -1279,6 +1295,10 @@
 ### 宏观策略周报：全球风险偏好修复，紧缩博弈下大类资产分化震荡
 來源: 东海期货 | 日期: 2026-12-29 | 頁數: 18 頁
 [📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E5%AE%8F%E8%A7%82%E7%AD%96%E7%95%A5%E5%91%A8%E6%8A%A5%EF%BC%9A%E5%85%A8%E7%90%83%E9%A3%8E%E9%99%A9%E5%81%8F%E5%A5%BD%E4%BF%AE%E5%A4%8D%EF%BC%8C%E7%B4%A7%E7%BC%A9%E5%8D%9A%E5%BC%88%E4%B8%8B%E5%A4%A7%E7%B1%BB%E8%B5%84%E4%BA%A7%E5%88%86%E5%8C%96%E9%9C%87%E8%8D%A1.pdf)
+
+### 每日资讯
+來源: 联合信用管理 | 日期: 2026-12-29 | 頁數: 1 頁
+[📥 查看報告](https://raw.githubusercontent.com/dylanlu0604-dot/financial-report-hub/main/all%20report%20pdf/%E6%AF%8F%E6%97%A5%E8%B5%84%E8%AE%AF.pdf)
 
 ### 每日资讯
 來源: 联合信用管理 | 日期: 2026-12-29 | 頁數: 1 頁
